@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:55:23.228Z",
+  "generatedAt": "2026-11-28T21:35:41.549Z",
   "rulesVersion": "v1",
   "summary": {
     "competitions": 211,
@@ -3973,19 +3973,19 @@
         "competitionCanonicalId": "cmp_6823c274d4a6"
       },
       {
-        "canonicalId": "team_bcbcd60d8218",
-        "clubCanonicalId": "club_0071e1ba9826",
-        "source": "jok",
-        "sourceId": "11973",
-        "sourceName": "CH CALDES RECAM LÀSER",
-        "competitionCanonicalId": "cmp_6823c274d4a6"
-      },
-      {
         "canonicalId": "team_6a2d6f508968",
         "clubCanonicalId": "club_34680237e3a0",
         "source": "jok",
         "sourceId": "11561",
         "sourceName": "UEH BARBERÀ",
+        "competitionCanonicalId": "cmp_6823c274d4a6"
+      },
+      {
+        "canonicalId": "team_bcbcd60d8218",
+        "clubCanonicalId": "club_0071e1ba9826",
+        "source": "jok",
+        "sourceId": "11973",
+        "sourceName": "CH CALDES RECAM LÀSER",
         "competitionCanonicalId": "cmp_6823c274d4a6"
       },
       {
@@ -3997,19 +3997,19 @@
         "competitionCanonicalId": "cmp_6823c274d4a6"
       },
       {
-        "canonicalId": "team_5ac3dad4108d",
-        "clubCanonicalId": "club_56d012fe8780",
-        "source": "jok",
-        "sourceId": "11169",
-        "sourceName": "BARÇA",
-        "competitionCanonicalId": "cmp_6823c274d4a6"
-      },
-      {
         "canonicalId": "team_997410e0e988",
         "clubCanonicalId": "club_b96f5bafa01e",
         "source": "jok",
         "sourceId": "11244",
         "sourceName": "CE ARENYS DE MUNT SOLARTRADEX",
+        "competitionCanonicalId": "cmp_6823c274d4a6"
+      },
+      {
+        "canonicalId": "team_5ac3dad4108d",
+        "clubCanonicalId": "club_56d012fe8780",
+        "source": "jok",
+        "sourceId": "11169",
+        "sourceName": "BARÇA",
         "competitionCanonicalId": "cmp_6823c274d4a6"
       },
       {
@@ -4101,19 +4101,19 @@
         "competitionCanonicalId": "cmp_5c953462d235"
       },
       {
-        "canonicalId": "team_bcbcd60d8218",
-        "clubCanonicalId": "club_0071e1ba9826",
-        "source": "jok",
-        "sourceId": "11974",
-        "sourceName": "CH CALDES RECAM LÀSER",
-        "competitionCanonicalId": "cmp_5c953462d235"
-      },
-      {
         "canonicalId": "team_cbcf6b58d484",
         "clubCanonicalId": "club_50fffcb1292c",
         "source": "jok",
         "sourceId": "12468",
         "sourceName": "CLUB PATÍ VOLTREGÀ",
+        "competitionCanonicalId": "cmp_5c953462d235"
+      },
+      {
+        "canonicalId": "team_bcbcd60d8218",
+        "clubCanonicalId": "club_0071e1ba9826",
+        "source": "jok",
+        "sourceId": "11974",
+        "sourceName": "CH CALDES RECAM LÀSER",
         "competitionCanonicalId": "cmp_5c953462d235"
       },
       {
@@ -4253,14 +4253,6 @@
         "competitionCanonicalId": "cmp_dc33e207f753"
       },
       {
-        "canonicalId": "team_9d09834e3cb8",
-        "clubCanonicalId": "club_01988934cfac",
-        "source": "jok",
-        "sourceId": "11292",
-        "sourceName": "MARTINELIA MANLLEU",
-        "competitionCanonicalId": "cmp_dc33e207f753"
-      },
-      {
         "canonicalId": "team_a05133977063",
         "clubCanonicalId": "club_90339fc82d07",
         "source": "jok",
@@ -4269,19 +4261,27 @@
         "competitionCanonicalId": "cmp_dc33e207f753"
       },
       {
-        "canonicalId": "team_30448f2833cb",
-        "clubCanonicalId": "club_66f4096b2eed",
-        "source": "jok",
-        "sourceId": "11844",
-        "sourceName": "CE TORRELAVIT FONT PACKAGING",
-        "competitionCanonicalId": "cmp_dc33e207f753"
-      },
-      {
         "canonicalId": "team_b62730cf815f",
         "clubCanonicalId": "club_28ac8b50657f",
         "source": "jok",
         "sourceId": "11556",
         "sourceName": "CLUB ESPORTS VENDRELL",
+        "competitionCanonicalId": "cmp_dc33e207f753"
+      },
+      {
+        "canonicalId": "team_9d09834e3cb8",
+        "clubCanonicalId": "club_01988934cfac",
+        "source": "jok",
+        "sourceId": "11292",
+        "sourceName": "MARTINELIA MANLLEU",
+        "competitionCanonicalId": "cmp_dc33e207f753"
+      },
+      {
+        "canonicalId": "team_30448f2833cb",
+        "clubCanonicalId": "club_66f4096b2eed",
+        "source": "jok",
+        "sourceId": "11844",
+        "sourceName": "CE TORRELAVIT FONT PACKAGING",
         "competitionCanonicalId": "cmp_dc33e207f753"
       },
       {
@@ -4365,14 +4365,6 @@
         "competitionCanonicalId": "cmp_0f5ad22bc021"
       },
       {
-        "canonicalId": "team_ba305ab8c00d",
-        "clubCanonicalId": "club_c06980d310b6",
-        "source": "jok",
-        "sourceId": "11587",
-        "sourceName": "HCSENTMENAT",
-        "competitionCanonicalId": "cmp_0f5ad22bc021"
-      },
-      {
         "canonicalId": "team_bed4ff88f949",
         "clubCanonicalId": "club_b523cc735bf9",
         "source": "jok",
@@ -4381,11 +4373,11 @@
         "competitionCanonicalId": "cmp_0f5ad22bc021"
       },
       {
-        "canonicalId": "team_3cd74024e62c",
-        "clubCanonicalId": "club_57f8d6362ef0",
+        "canonicalId": "team_ba305ab8c00d",
+        "clubCanonicalId": "club_c06980d310b6",
         "source": "jok",
-        "sourceId": "11761",
-        "sourceName": "CP RIUDOMS",
+        "sourceId": "11587",
+        "sourceName": "HCSENTMENAT",
         "competitionCanonicalId": "cmp_0f5ad22bc021"
       },
       {
@@ -4394,6 +4386,14 @@
         "source": "jok",
         "sourceId": "12384",
         "sourceName": "HOQUEI PATINS TONA",
+        "competitionCanonicalId": "cmp_0f5ad22bc021"
+      },
+      {
+        "canonicalId": "team_3cd74024e62c",
+        "clubCanonicalId": "club_57f8d6362ef0",
+        "source": "jok",
+        "sourceId": "11761",
+        "sourceName": "CP RIUDOMS",
         "competitionCanonicalId": "cmp_0f5ad22bc021"
       },
       {
@@ -4517,6 +4517,14 @@
         "competitionCanonicalId": "cmp_6f562d89a353"
       },
       {
+        "canonicalId": "team_546323d4e33b",
+        "clubCanonicalId": "club_f0f323c328f7",
+        "source": "jok",
+        "sourceId": "12216",
+        "sourceName": "MOLLET HC",
+        "competitionCanonicalId": "cmp_6f562d89a353"
+      },
+      {
         "canonicalId": "team_837509d2545d",
         "clubCanonicalId": "club_a990158e1918",
         "source": "jok",
@@ -4541,19 +4549,19 @@
         "competitionCanonicalId": "cmp_6f562d89a353"
       },
       {
-        "canonicalId": "team_546323d4e33b",
-        "clubCanonicalId": "club_f0f323c328f7",
-        "source": "jok",
-        "sourceId": "12216",
-        "sourceName": "MOLLET HC",
-        "competitionCanonicalId": "cmp_6f562d89a353"
-      },
-      {
         "canonicalId": "team_2eedd28bc205",
         "clubCanonicalId": "club_89683aa09243",
         "source": "jok",
         "sourceId": "11710",
         "sourceName": "CGM IGUALADA FEMENÍ HCP",
+        "competitionCanonicalId": "cmp_6f562d89a353"
+      },
+      {
+        "canonicalId": "team_42f64413a301",
+        "clubCanonicalId": "club_f39b6c045836",
+        "source": "jok",
+        "sourceId": "12338",
+        "sourceName": "REUS DEPORTIU",
         "competitionCanonicalId": "cmp_6f562d89a353"
       },
       {
@@ -4570,14 +4578,6 @@
         "source": "jok",
         "sourceId": "11939",
         "sourceName": "FENIE ENERGIA CERDANYOLA CCH",
-        "competitionCanonicalId": "cmp_6f562d89a353"
-      },
-      {
-        "canonicalId": "team_42f64413a301",
-        "clubCanonicalId": "club_f39b6c045836",
-        "source": "jok",
-        "sourceId": "12338",
-        "sourceName": "REUS DEPORTIU",
         "competitionCanonicalId": "cmp_6f562d89a353"
       },
       {
@@ -4613,6 +4613,14 @@
         "competitionCanonicalId": "cmp_dcd849dbe870"
       },
       {
+        "canonicalId": "team_39046a5bef99",
+        "clubCanonicalId": "club_dec96fc71830",
+        "source": "jok",
+        "sourceId": "11868",
+        "sourceName": "CH MATARÓ",
+        "competitionCanonicalId": "cmp_dcd849dbe870"
+      },
+      {
         "canonicalId": "team_7f57a4837008",
         "clubCanonicalId": "club_b03eee01c47a",
         "source": "jok",
@@ -4629,27 +4637,19 @@
         "competitionCanonicalId": "cmp_dcd849dbe870"
       },
       {
-        "canonicalId": "team_e68909baaaaa",
-        "clubCanonicalId": "club_660abeecc14e",
-        "source": "jok",
-        "sourceId": "12604",
-        "sourceName": "CLUB PATI VILAFRANCA AKO",
-        "competitionCanonicalId": "cmp_dcd849dbe870"
-      },
-      {
-        "canonicalId": "team_39046a5bef99",
-        "clubCanonicalId": "club_dec96fc71830",
-        "source": "jok",
-        "sourceId": "11868",
-        "sourceName": "CH MATARÓ",
-        "competitionCanonicalId": "cmp_dcd849dbe870"
-      },
-      {
         "canonicalId": "team_5225104f7767",
         "clubCanonicalId": "club_f008445dfa79",
         "source": "jok",
         "sourceId": "12159",
         "sourceName": "INNOAESTHETICS HC SANT JUST",
+        "competitionCanonicalId": "cmp_dcd849dbe870"
+      },
+      {
+        "canonicalId": "team_e68909baaaaa",
+        "clubCanonicalId": "club_660abeecc14e",
+        "source": "jok",
+        "sourceId": "12604",
+        "sourceName": "CLUB PATI VILAFRANCA AKO",
         "competitionCanonicalId": "cmp_dcd849dbe870"
       },
       {
@@ -4829,19 +4829,19 @@
         "competitionCanonicalId": "cmp_1570d0005eb5"
       },
       {
-        "canonicalId": "team_bcbcd60d8218",
-        "clubCanonicalId": "club_0071e1ba9826",
-        "source": "jok",
-        "sourceId": "11976",
-        "sourceName": "CH CALDES RECAM LÀSER",
-        "competitionCanonicalId": "cmp_1570d0005eb5"
-      },
-      {
         "canonicalId": "team_fe1bb1903faa",
         "clubCanonicalId": "club_20b3575cd154",
         "source": "jok",
         "sourceId": "12457",
         "sourceName": "CLUB HOQUEI ARENYS DE MAR",
+        "competitionCanonicalId": "cmp_1570d0005eb5"
+      },
+      {
+        "canonicalId": "team_bcbcd60d8218",
+        "clubCanonicalId": "club_0071e1ba9826",
+        "source": "jok",
+        "sourceId": "11976",
+        "sourceName": "CH CALDES RECAM LÀSER",
         "competitionCanonicalId": "cmp_1570d0005eb5"
       },
       {
@@ -4893,19 +4893,19 @@
         "competitionCanonicalId": "cmp_1570d0005eb5"
       },
       {
-        "canonicalId": "team_312bacf951b6",
-        "clubCanonicalId": "club_351ff1d79450",
-        "source": "jok",
-        "sourceId": "11937",
-        "sourceName": "CHP MARTORELL",
-        "competitionCanonicalId": "cmp_1570d0005eb5"
-      },
-      {
         "canonicalId": "team_cbdeb004c8a8",
         "clubCanonicalId": "club_0049e9203722",
         "source": "jok",
         "sourceId": "11256",
         "sourceName": "ELECTRO AD CP MASQUEFA",
+        "competitionCanonicalId": "cmp_1570d0005eb5"
+      },
+      {
+        "canonicalId": "team_312bacf951b6",
+        "clubCanonicalId": "club_351ff1d79450",
+        "source": "jok",
+        "sourceId": "11937",
+        "sourceName": "CHP MARTORELL",
         "competitionCanonicalId": "cmp_1570d0005eb5"
       },
       {
@@ -5093,19 +5093,19 @@
         "competitionCanonicalId": "cmp_24966e302533"
       },
       {
-        "canonicalId": "team_c7bc019531e8",
-        "clubCanonicalId": "club_9df98e8a3897",
-        "source": "jok",
-        "sourceId": "12014",
-        "sourceName": "CP CONGRÉS",
-        "competitionCanonicalId": "cmp_24966e302533"
-      },
-      {
         "canonicalId": "team_079c074c88ff",
         "clubCanonicalId": "club_2bfef9bcf76c",
         "source": "jok",
         "sourceId": "11536",
         "sourceName": "CLUB ESPORTIU OLESA PATÍ",
+        "competitionCanonicalId": "cmp_24966e302533"
+      },
+      {
+        "canonicalId": "team_c7bc019531e8",
+        "clubCanonicalId": "club_9df98e8a3897",
+        "source": "jok",
+        "sourceId": "12014",
+        "sourceName": "CP CONGRÉS",
         "competitionCanonicalId": "cmp_24966e302533"
       },
       {
@@ -5189,6 +5189,14 @@
         "competitionCanonicalId": "cmp_4bde56afc719"
       },
       {
+        "canonicalId": "team_b6c9dd364c14",
+        "clubCanonicalId": "club_0f290d442971",
+        "source": "jok",
+        "sourceId": "12325",
+        "sourceName": "CLUB HOQUEI SANTA PERPÈTUA",
+        "competitionCanonicalId": "cmp_4bde56afc719"
+      },
+      {
         "canonicalId": "team_5225104f7767",
         "clubCanonicalId": "club_f008445dfa79",
         "source": "jok",
@@ -5213,14 +5221,6 @@
         "competitionCanonicalId": "cmp_4bde56afc719"
       },
       {
-        "canonicalId": "team_5f700da6758e",
-        "clubCanonicalId": "club_c4412f535fd3",
-        "source": "jok",
-        "sourceId": "11491",
-        "sourceName": "ROTOTANK BIGUES I RIELLS",
-        "competitionCanonicalId": "cmp_4bde56afc719"
-      },
-      {
         "canonicalId": "team_ecf272308eed",
         "clubCanonicalId": "club_7ab1e615374b",
         "source": "jok",
@@ -5229,11 +5229,11 @@
         "competitionCanonicalId": "cmp_4bde56afc719"
       },
       {
-        "canonicalId": "team_b6c9dd364c14",
-        "clubCanonicalId": "club_0f290d442971",
+        "canonicalId": "team_5f700da6758e",
+        "clubCanonicalId": "club_c4412f535fd3",
         "source": "jok",
-        "sourceId": "12325",
-        "sourceName": "CLUB HOQUEI SANTA PERPÈTUA",
+        "sourceId": "11491",
+        "sourceName": "ROTOTANK BIGUES I RIELLS",
         "competitionCanonicalId": "cmp_4bde56afc719"
       },
       {
@@ -5365,6 +5365,14 @@
         "competitionCanonicalId": "cmp_8cf8d3bed9c4"
       },
       {
+        "canonicalId": "team_6ccab7f9f976",
+        "clubCanonicalId": "club_fb5a6053eb30",
+        "source": "jok",
+        "sourceId": "12219",
+        "sourceName": "AUTO VIGATANA PATÍ VIC A",
+        "competitionCanonicalId": "cmp_8cf8d3bed9c4"
+      },
+      {
         "canonicalId": "team_469878550e89",
         "clubCanonicalId": "club_968fefd77eb7",
         "source": "jok",
@@ -5378,14 +5386,6 @@
         "source": "jok",
         "sourceId": "11142",
         "sourceName": "CLUB PATÍ BREDA  A",
-        "competitionCanonicalId": "cmp_8cf8d3bed9c4"
-      },
-      {
-        "canonicalId": "team_6ccab7f9f976",
-        "clubCanonicalId": "club_fb5a6053eb30",
-        "source": "jok",
-        "sourceId": "12219",
-        "sourceName": "AUTO VIGATANA PATÍ VIC A",
         "competitionCanonicalId": "cmp_8cf8d3bed9c4"
       },
       {
@@ -5413,14 +5413,6 @@
         "competitionCanonicalId": "cmp_8cf8d3bed9c4"
       },
       {
-        "canonicalId": "team_5f700da6758e",
-        "clubCanonicalId": "club_c4412f535fd3",
-        "source": "jok",
-        "sourceId": "11492",
-        "sourceName": "ROTOTANK BIGUES I RIELLS",
-        "competitionCanonicalId": "cmp_8cf8d3bed9c4"
-      },
-      {
         "canonicalId": "team_1c0e28e72357",
         "clubCanonicalId": "club_e65deb9983e2",
         "source": "jok",
@@ -5434,6 +5426,14 @@
         "source": "jok",
         "sourceId": "12420",
         "sourceName": "CH RIPOLLET",
+        "competitionCanonicalId": "cmp_8cf8d3bed9c4"
+      },
+      {
+        "canonicalId": "team_5f700da6758e",
+        "clubCanonicalId": "club_c4412f535fd3",
+        "source": "jok",
+        "sourceId": "11492",
+        "sourceName": "ROTOTANK BIGUES I RIELLS",
         "competitionCanonicalId": "cmp_8cf8d3bed9c4"
       },
       {
@@ -5733,6 +5733,14 @@
         "competitionCanonicalId": "cmp_207c275e06be"
       },
       {
+        "canonicalId": "team_e4232387e178",
+        "clubCanonicalId": "club_c4a302c96af7",
+        "source": "jok",
+        "sourceId": "11510",
+        "sourceName": "OXFORD HC SALT",
+        "competitionCanonicalId": "cmp_207c275e06be"
+      },
+      {
         "canonicalId": "team_5842142ab74e",
         "clubCanonicalId": "club_71db361eaba3",
         "source": "jok",
@@ -5762,14 +5770,6 @@
         "source": "jok",
         "sourceId": "12579",
         "sourceName": "CH FIGUERES",
-        "competitionCanonicalId": "cmp_207c275e06be"
-      },
-      {
-        "canonicalId": "team_e4232387e178",
-        "clubCanonicalId": "club_c4a302c96af7",
-        "source": "jok",
-        "sourceId": "11510",
-        "sourceName": "OXFORD HC SALT",
         "competitionCanonicalId": "cmp_207c275e06be"
       },
       {
@@ -6381,6 +6381,14 @@
         "competitionCanonicalId": "cmp_308774fb083d"
       },
       {
+        "canonicalId": "team_20254ddc1646",
+        "clubCanonicalId": "club_01988934cfac",
+        "source": "jok",
+        "sourceId": "11300",
+        "sourceName": "MARTINELIA MANLLEU A",
+        "competitionCanonicalId": "cmp_308774fb083d"
+      },
+      {
         "canonicalId": "team_15ed07fba0fb",
         "clubCanonicalId": "club_7f08f153af0e",
         "source": "jok",
@@ -6394,14 +6402,6 @@
         "source": "jok",
         "sourceId": "11715",
         "sourceName": "IGUALADA FEMENÍ HCP A",
-        "competitionCanonicalId": "cmp_308774fb083d"
-      },
-      {
-        "canonicalId": "team_20254ddc1646",
-        "clubCanonicalId": "club_01988934cfac",
-        "source": "jok",
-        "sourceId": "11300",
-        "sourceName": "MARTINELIA MANLLEU A",
         "competitionCanonicalId": "cmp_308774fb083d"
       },
       {
@@ -7405,14 +7405,6 @@
         "competitionCanonicalId": "cmp_7906eca9a38d"
       },
       {
-        "canonicalId": "team_47434763c9a2",
-        "clubCanonicalId": "club_8b0b74c5676c",
-        "source": "jok",
-        "sourceId": "12185",
-        "sourceName": "CE NOIA FREIXENET",
-        "competitionCanonicalId": "cmp_7906eca9a38d"
-      },
-      {
         "canonicalId": "team_0940b56336ba",
         "clubCanonicalId": "club_f1c45ec173c5",
         "source": "jok",
@@ -7426,6 +7418,14 @@
         "source": "jok",
         "sourceId": "11908",
         "sourceName": "CPI LA SAGRERA",
+        "competitionCanonicalId": "cmp_7906eca9a38d"
+      },
+      {
+        "canonicalId": "team_47434763c9a2",
+        "clubCanonicalId": "club_8b0b74c5676c",
+        "source": "jok",
+        "sourceId": "12185",
+        "sourceName": "CE NOIA FREIXENET",
         "competitionCanonicalId": "cmp_7906eca9a38d"
       },
       {
@@ -7949,19 +7949,19 @@
         "competitionCanonicalId": "cmp_299ba31f9fd1"
       },
       {
-        "canonicalId": "team_362302a7ce5c",
-        "clubCanonicalId": "club_0071e1ba9826",
-        "source": "jok",
-        "sourceId": "11978",
-        "sourceName": "CH CALDES RECAM LÀSER A",
-        "competitionCanonicalId": "cmp_299ba31f9fd1"
-      },
-      {
         "canonicalId": "team_39046a5bef99",
         "clubCanonicalId": "club_dec96fc71830",
         "source": "jok",
         "sourceId": "11871",
         "sourceName": "CH MATARÓ",
+        "competitionCanonicalId": "cmp_299ba31f9fd1"
+      },
+      {
+        "canonicalId": "team_362302a7ce5c",
+        "clubCanonicalId": "club_0071e1ba9826",
+        "source": "jok",
+        "sourceId": "11978",
+        "sourceName": "CH CALDES RECAM LÀSER A",
         "competitionCanonicalId": "cmp_299ba31f9fd1"
       },
       {
@@ -8245,19 +8245,19 @@
         "competitionCanonicalId": "cmp_ce864f98f9b6"
       },
       {
-        "canonicalId": "team_e4c98701294b",
-        "clubCanonicalId": "club_33628bd521c2",
-        "source": "jok",
-        "sourceId": "12066",
-        "sourceName": "HC VALLS FM LOGISTIC",
-        "competitionCanonicalId": "cmp_ce864f98f9b6"
-      },
-      {
         "canonicalId": "team_0fe6e30930c9",
         "clubCanonicalId": "club_6f7d6ed1ede0",
         "source": "jok",
         "sourceId": "12646",
         "sourceName": "TRANSLOP ALCAÑIZ CLUB PATIN",
+        "competitionCanonicalId": "cmp_ce864f98f9b6"
+      },
+      {
+        "canonicalId": "team_e4c98701294b",
+        "clubCanonicalId": "club_33628bd521c2",
+        "source": "jok",
+        "sourceId": "12066",
+        "sourceName": "HC VALLS FM LOGISTIC",
         "competitionCanonicalId": "cmp_ce864f98f9b6"
       },
       {
@@ -8749,19 +8749,19 @@
         "competitionCanonicalId": "cmp_7d086aae4163"
       },
       {
-        "canonicalId": "team_7769dd8b0aae",
-        "clubCanonicalId": "club_dec96fc71830",
-        "source": "jok",
-        "sourceId": "11873",
-        "sourceName": "CH MATARÓ B",
-        "competitionCanonicalId": "cmp_7d086aae4163"
-      },
-      {
         "canonicalId": "team_b55419026bbd",
         "clubCanonicalId": "club_01988934cfac",
         "source": "jok",
         "sourceId": "11298",
         "sourceName": "MARTINELIA MANLLEU B",
+        "competitionCanonicalId": "cmp_7d086aae4163"
+      },
+      {
+        "canonicalId": "team_7769dd8b0aae",
+        "clubCanonicalId": "club_dec96fc71830",
+        "source": "jok",
+        "sourceId": "11873",
+        "sourceName": "CH MATARÓ B",
         "competitionCanonicalId": "cmp_7d086aae4163"
       },
       {
@@ -10469,19 +10469,19 @@
         "competitionCanonicalId": "cmp_e71a052751ef"
       },
       {
-        "canonicalId": "team_f7246b2b52d4",
-        "clubCanonicalId": "club_e2fc5f750b68",
-        "source": "jok",
-        "sourceId": "11388",
-        "sourceName": "SANT JOSEP DE BADALONA",
-        "competitionCanonicalId": "cmp_e71a052751ef"
-      },
-      {
         "canonicalId": "team_32249174c685",
         "clubCanonicalId": "club_681da85c95a3",
         "source": "jok",
         "sourceId": "12436",
         "sourceName": "CH RIPOLLET B",
+        "competitionCanonicalId": "cmp_e71a052751ef"
+      },
+      {
+        "canonicalId": "team_f7246b2b52d4",
+        "clubCanonicalId": "club_e2fc5f750b68",
+        "source": "jok",
+        "sourceId": "11388",
+        "sourceName": "SANT JOSEP DE BADALONA",
         "competitionCanonicalId": "cmp_e71a052751ef"
       },
       {
@@ -13301,6 +13301,14 @@
         "competitionCanonicalId": "cmp_ce56ee585a1a"
       },
       {
+        "canonicalId": "team_adcffb9ead42",
+        "clubCanonicalId": "club_0f290d442971",
+        "source": "jok",
+        "sourceId": "12381",
+        "sourceName": "CLUB HOQUEI SANTA PERPÈTUA B",
+        "competitionCanonicalId": "cmp_ce56ee585a1a"
+      },
+      {
         "canonicalId": "team_1bacff73571d",
         "clubCanonicalId": "club_c3f09e470074",
         "source": "jok",
@@ -13314,14 +13322,6 @@
         "source": "jok",
         "sourceId": "11690",
         "sourceName": "CPI SANT IGNASI B",
-        "competitionCanonicalId": "cmp_ce56ee585a1a"
-      },
-      {
-        "canonicalId": "team_adcffb9ead42",
-        "clubCanonicalId": "club_0f290d442971",
-        "source": "jok",
-        "sourceId": "12381",
-        "sourceName": "CLUB HOQUEI SANTA PERPÈTUA B",
         "competitionCanonicalId": "cmp_ce56ee585a1a"
       },
       {
@@ -13717,6 +13717,14 @@
         "competitionCanonicalId": "cmp_8d6671b08d8a"
       },
       {
+        "canonicalId": "team_6c5eb7f343c3",
+        "clubCanonicalId": "club_8d65e7707927",
+        "source": "jok",
+        "sourceId": "12309",
+        "sourceName": "CAMBRILS CH",
+        "competitionCanonicalId": "cmp_8d6671b08d8a"
+      },
+      {
         "canonicalId": "team_e383c2c5ea9a",
         "clubCanonicalId": "club_2a8bb757c162",
         "source": "jok",
@@ -13730,14 +13738,6 @@
         "source": "jok",
         "sourceId": "12566",
         "sourceName": "CP RIUDOMS D",
-        "competitionCanonicalId": "cmp_8d6671b08d8a"
-      },
-      {
-        "canonicalId": "team_6c5eb7f343c3",
-        "clubCanonicalId": "club_8d65e7707927",
-        "source": "jok",
-        "sourceId": "12309",
-        "sourceName": "CAMBRILS CH",
         "competitionCanonicalId": "cmp_8d6671b08d8a"
       },
       {
@@ -16863,20 +16863,20 @@
         "groupCanonicalId": "grp_aeaaf416f436"
       },
       {
-        "canonicalId": "team_bcbcd60d8218",
-        "clubCanonicalId": "club_0071e1ba9826",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CH CALDES RECAM LÀSER",
-        "competitionCanonicalId": "cmp_228cd19e9fee",
-        "groupCanonicalId": "grp_aeaaf416f436"
-      },
-      {
         "canonicalId": "team_6a2d6f508968",
         "clubCanonicalId": "club_34680237e3a0",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "UEH BARBERÀ",
+        "competitionCanonicalId": "cmp_228cd19e9fee",
+        "groupCanonicalId": "grp_aeaaf416f436"
+      },
+      {
+        "canonicalId": "team_bcbcd60d8218",
+        "clubCanonicalId": "club_0071e1ba9826",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CH CALDES RECAM LÀSER",
         "competitionCanonicalId": "cmp_228cd19e9fee",
         "groupCanonicalId": "grp_aeaaf416f436"
       },
@@ -16890,20 +16890,20 @@
         "groupCanonicalId": "grp_aeaaf416f436"
       },
       {
-        "canonicalId": "team_5ac3dad4108d",
-        "clubCanonicalId": "club_56d012fe8780",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "BARÇA",
-        "competitionCanonicalId": "cmp_228cd19e9fee",
-        "groupCanonicalId": "grp_aeaaf416f436"
-      },
-      {
         "canonicalId": "team_997410e0e988",
         "clubCanonicalId": "club_b96f5bafa01e",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CE ARENYS DE MUNT SOLARTRADEX",
+        "competitionCanonicalId": "cmp_228cd19e9fee",
+        "groupCanonicalId": "grp_aeaaf416f436"
+      },
+      {
+        "canonicalId": "team_5ac3dad4108d",
+        "clubCanonicalId": "club_56d012fe8780",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "BARÇA",
         "competitionCanonicalId": "cmp_228cd19e9fee",
         "groupCanonicalId": "grp_aeaaf416f436"
       },
@@ -17034,15 +17034,6 @@
         "groupCanonicalId": "grp_0a6cfd8d1137"
       },
       {
-        "canonicalId": "team_9d09834e3cb8",
-        "clubCanonicalId": "club_01988934cfac",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "MARTINELIA MANLLEU",
-        "competitionCanonicalId": "cmp_12dd8957d454",
-        "groupCanonicalId": "grp_0a6cfd8d1137"
-      },
-      {
         "canonicalId": "team_a05133977063",
         "clubCanonicalId": "club_90339fc82d07",
         "source": "fecapa",
@@ -17052,20 +17043,29 @@
         "groupCanonicalId": "grp_0a6cfd8d1137"
       },
       {
-        "canonicalId": "team_30448f2833cb",
-        "clubCanonicalId": "club_66f4096b2eed",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CE TORRELAVIT FONT PACKAGING",
-        "competitionCanonicalId": "cmp_12dd8957d454",
-        "groupCanonicalId": "grp_0a6cfd8d1137"
-      },
-      {
         "canonicalId": "team_b62730cf815f",
         "clubCanonicalId": "club_28ac8b50657f",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB ESPORTS VENDRELL",
+        "competitionCanonicalId": "cmp_12dd8957d454",
+        "groupCanonicalId": "grp_0a6cfd8d1137"
+      },
+      {
+        "canonicalId": "team_9d09834e3cb8",
+        "clubCanonicalId": "club_01988934cfac",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "MARTINELIA MANLLEU",
+        "competitionCanonicalId": "cmp_12dd8957d454",
+        "groupCanonicalId": "grp_0a6cfd8d1137"
+      },
+      {
+        "canonicalId": "team_30448f2833cb",
+        "clubCanonicalId": "club_66f4096b2eed",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CE TORRELAVIT FONT PACKAGING",
         "competitionCanonicalId": "cmp_12dd8957d454",
         "groupCanonicalId": "grp_0a6cfd8d1137"
       },
@@ -17160,15 +17160,6 @@
         "groupCanonicalId": "grp_263ce0a7c76e"
       },
       {
-        "canonicalId": "team_ba305ab8c00d",
-        "clubCanonicalId": "club_c06980d310b6",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "HCSENTMENAT",
-        "competitionCanonicalId": "cmp_12dd8957d454",
-        "groupCanonicalId": "grp_263ce0a7c76e"
-      },
-      {
         "canonicalId": "team_bed4ff88f949",
         "clubCanonicalId": "club_b523cc735bf9",
         "source": "fecapa",
@@ -17178,11 +17169,11 @@
         "groupCanonicalId": "grp_263ce0a7c76e"
       },
       {
-        "canonicalId": "team_3cd74024e62c",
-        "clubCanonicalId": "club_57f8d6362ef0",
+        "canonicalId": "team_ba305ab8c00d",
+        "clubCanonicalId": "club_c06980d310b6",
         "source": "fecapa",
         "sourceId": null,
-        "sourceName": "CP RIUDOMS",
+        "sourceName": "HCSENTMENAT",
         "competitionCanonicalId": "cmp_12dd8957d454",
         "groupCanonicalId": "grp_263ce0a7c76e"
       },
@@ -17192,6 +17183,15 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "HOQUEI PATINS TONA",
+        "competitionCanonicalId": "cmp_12dd8957d454",
+        "groupCanonicalId": "grp_263ce0a7c76e"
+      },
+      {
+        "canonicalId": "team_3cd74024e62c",
+        "clubCanonicalId": "club_57f8d6362ef0",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CP RIUDOMS",
         "competitionCanonicalId": "cmp_12dd8957d454",
         "groupCanonicalId": "grp_263ce0a7c76e"
       },
@@ -17448,20 +17448,20 @@
         "groupCanonicalId": "grp_727492ab922f"
       },
       {
-        "canonicalId": "team_bcbcd60d8218",
-        "clubCanonicalId": "club_0071e1ba9826",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CH CALDES RECAM LÀSER",
-        "competitionCanonicalId": "cmp_c2ce07fa5864",
-        "groupCanonicalId": "grp_727492ab922f"
-      },
-      {
         "canonicalId": "team_fe1bb1903faa",
         "clubCanonicalId": "club_20b3575cd154",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB HOQUEI ARENYS DE MAR",
+        "competitionCanonicalId": "cmp_c2ce07fa5864",
+        "groupCanonicalId": "grp_727492ab922f"
+      },
+      {
+        "canonicalId": "team_bcbcd60d8218",
+        "clubCanonicalId": "club_0071e1ba9826",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CH CALDES RECAM LÀSER",
         "competitionCanonicalId": "cmp_c2ce07fa5864",
         "groupCanonicalId": "grp_727492ab922f"
       },
@@ -17520,20 +17520,20 @@
         "groupCanonicalId": "grp_727492ab922f"
       },
       {
-        "canonicalId": "team_312bacf951b6",
-        "clubCanonicalId": "club_351ff1d79450",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CHP MARTORELL",
-        "competitionCanonicalId": "cmp_c2ce07fa5864",
-        "groupCanonicalId": "grp_727492ab922f"
-      },
-      {
         "canonicalId": "team_cbdeb004c8a8",
         "clubCanonicalId": "club_0049e9203722",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "ELECTRO AD CP MASQUEFA",
+        "competitionCanonicalId": "cmp_c2ce07fa5864",
+        "groupCanonicalId": "grp_727492ab922f"
+      },
+      {
+        "canonicalId": "team_312bacf951b6",
+        "clubCanonicalId": "club_351ff1d79450",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CHP MARTORELL",
         "competitionCanonicalId": "cmp_c2ce07fa5864",
         "groupCanonicalId": "grp_727492ab922f"
       },
@@ -17745,20 +17745,20 @@
         "groupCanonicalId": "grp_511e0fea518d"
       },
       {
-        "canonicalId": "team_c7bc019531e8",
-        "clubCanonicalId": "club_9df98e8a3897",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CP CONGRÉS",
-        "competitionCanonicalId": "cmp_c2ce07fa5864",
-        "groupCanonicalId": "grp_511e0fea518d"
-      },
-      {
         "canonicalId": "team_079c074c88ff",
         "clubCanonicalId": "club_2bfef9bcf76c",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB ESPORTIU OLESA PATÍ",
+        "competitionCanonicalId": "cmp_c2ce07fa5864",
+        "groupCanonicalId": "grp_511e0fea518d"
+      },
+      {
+        "canonicalId": "team_c7bc019531e8",
+        "clubCanonicalId": "club_9df98e8a3897",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CP CONGRÉS",
         "competitionCanonicalId": "cmp_c2ce07fa5864",
         "groupCanonicalId": "grp_511e0fea518d"
       },
@@ -17826,6 +17826,15 @@
         "groupCanonicalId": "grp_e4311d5db268"
       },
       {
+        "canonicalId": "team_6ccab7f9f976",
+        "clubCanonicalId": "club_fb5a6053eb30",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "AUTO VIGATANA PATÍ VIC A",
+        "competitionCanonicalId": "cmp_54b4c1bca5ce",
+        "groupCanonicalId": "grp_e4311d5db268"
+      },
+      {
         "canonicalId": "team_469878550e89",
         "clubCanonicalId": "club_968fefd77eb7",
         "source": "fecapa",
@@ -17840,15 +17849,6 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB PATÍ BREDA A",
-        "competitionCanonicalId": "cmp_54b4c1bca5ce",
-        "groupCanonicalId": "grp_e4311d5db268"
-      },
-      {
-        "canonicalId": "team_6ccab7f9f976",
-        "clubCanonicalId": "club_fb5a6053eb30",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "AUTO VIGATANA PATÍ VIC A",
         "competitionCanonicalId": "cmp_54b4c1bca5ce",
         "groupCanonicalId": "grp_e4311d5db268"
       },
@@ -17880,15 +17880,6 @@
         "groupCanonicalId": "grp_e4311d5db268"
       },
       {
-        "canonicalId": "team_5f700da6758e",
-        "clubCanonicalId": "club_c4412f535fd3",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "ROTOTANK BIGUES I RIELLS",
-        "competitionCanonicalId": "cmp_54b4c1bca5ce",
-        "groupCanonicalId": "grp_e4311d5db268"
-      },
-      {
         "canonicalId": "team_1c0e28e72357",
         "clubCanonicalId": "club_e65deb9983e2",
         "source": "fecapa",
@@ -17903,6 +17894,15 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CH RIPOLLET",
+        "competitionCanonicalId": "cmp_54b4c1bca5ce",
+        "groupCanonicalId": "grp_e4311d5db268"
+      },
+      {
+        "canonicalId": "team_5f700da6758e",
+        "clubCanonicalId": "club_c4412f535fd3",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "ROTOTANK BIGUES I RIELLS",
         "competitionCanonicalId": "cmp_54b4c1bca5ce",
         "groupCanonicalId": "grp_e4311d5db268"
       },
@@ -18240,6 +18240,15 @@
         "groupCanonicalId": "grp_3db54fdb3e6f"
       },
       {
+        "canonicalId": "team_e4232387e178",
+        "clubCanonicalId": "club_c4a302c96af7",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "OXFORD HC SALT",
+        "competitionCanonicalId": "cmp_54b4c1bca5ce",
+        "groupCanonicalId": "grp_3db54fdb3e6f"
+      },
+      {
         "canonicalId": "team_5842142ab74e",
         "clubCanonicalId": "club_71db361eaba3",
         "source": "fecapa",
@@ -18272,15 +18281,6 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CH FIGUERES",
-        "competitionCanonicalId": "cmp_54b4c1bca5ce",
-        "groupCanonicalId": "grp_3db54fdb3e6f"
-      },
-      {
-        "canonicalId": "team_e4232387e178",
-        "clubCanonicalId": "club_c4a302c96af7",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "OXFORD HC SALT",
         "competitionCanonicalId": "cmp_54b4c1bca5ce",
         "groupCanonicalId": "grp_3db54fdb3e6f"
       },
@@ -18591,20 +18591,20 @@
         "groupCanonicalId": "grp_cb3ef940d76f"
       },
       {
-        "canonicalId": "team_bcbcd60d8218",
-        "clubCanonicalId": "club_0071e1ba9826",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CH CALDES RECAM LÀSER",
-        "competitionCanonicalId": "cmp_4907e7f675c1",
-        "groupCanonicalId": "grp_cb3ef940d76f"
-      },
-      {
         "canonicalId": "team_cbcf6b58d484",
         "clubCanonicalId": "club_50fffcb1292c",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB PATÍ VOLTREGÀ",
+        "competitionCanonicalId": "cmp_4907e7f675c1",
+        "groupCanonicalId": "grp_cb3ef940d76f"
+      },
+      {
+        "canonicalId": "team_bcbcd60d8218",
+        "clubCanonicalId": "club_0071e1ba9826",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CH CALDES RECAM LÀSER",
         "competitionCanonicalId": "cmp_4907e7f675c1",
         "groupCanonicalId": "grp_cb3ef940d76f"
       },
@@ -18735,6 +18735,15 @@
         "groupCanonicalId": "grp_5063e9ab93f6"
       },
       {
+        "canonicalId": "team_546323d4e33b",
+        "clubCanonicalId": "club_f0f323c328f7",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "MOLLET HC",
+        "competitionCanonicalId": "cmp_a5e047924721",
+        "groupCanonicalId": "grp_5063e9ab93f6"
+      },
+      {
         "canonicalId": "team_837509d2545d",
         "clubCanonicalId": "club_a990158e1918",
         "source": "fecapa",
@@ -18762,20 +18771,20 @@
         "groupCanonicalId": "grp_5063e9ab93f6"
       },
       {
-        "canonicalId": "team_546323d4e33b",
-        "clubCanonicalId": "club_f0f323c328f7",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "MOLLET HC",
-        "competitionCanonicalId": "cmp_a5e047924721",
-        "groupCanonicalId": "grp_5063e9ab93f6"
-      },
-      {
         "canonicalId": "team_2eedd28bc205",
         "clubCanonicalId": "club_89683aa09243",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CGM IGUALADA FEMENÍ HCP",
+        "competitionCanonicalId": "cmp_a5e047924721",
+        "groupCanonicalId": "grp_5063e9ab93f6"
+      },
+      {
+        "canonicalId": "team_42f64413a301",
+        "clubCanonicalId": "club_f39b6c045836",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "REUS DEPORTIU",
         "competitionCanonicalId": "cmp_a5e047924721",
         "groupCanonicalId": "grp_5063e9ab93f6"
       },
@@ -18794,15 +18803,6 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "FENIE ENERGIA CERDANYOLA CCH",
-        "competitionCanonicalId": "cmp_a5e047924721",
-        "groupCanonicalId": "grp_5063e9ab93f6"
-      },
-      {
-        "canonicalId": "team_42f64413a301",
-        "clubCanonicalId": "club_f39b6c045836",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "REUS DEPORTIU",
         "competitionCanonicalId": "cmp_a5e047924721",
         "groupCanonicalId": "grp_5063e9ab93f6"
       },
@@ -18843,6 +18843,15 @@
         "groupCanonicalId": "grp_8a0f3902e8b0"
       },
       {
+        "canonicalId": "team_39046a5bef99",
+        "clubCanonicalId": "club_dec96fc71830",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CH MATARÓ",
+        "competitionCanonicalId": "cmp_a5e047924721",
+        "groupCanonicalId": "grp_8a0f3902e8b0"
+      },
+      {
         "canonicalId": "team_7f57a4837008",
         "clubCanonicalId": "club_b03eee01c47a",
         "source": "fecapa",
@@ -18861,29 +18870,20 @@
         "groupCanonicalId": "grp_8a0f3902e8b0"
       },
       {
-        "canonicalId": "team_e68909baaaaa",
-        "clubCanonicalId": "club_660abeecc14e",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CLUB PATI VILAFRANCA AKO",
-        "competitionCanonicalId": "cmp_a5e047924721",
-        "groupCanonicalId": "grp_8a0f3902e8b0"
-      },
-      {
-        "canonicalId": "team_39046a5bef99",
-        "clubCanonicalId": "club_dec96fc71830",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CH MATARÓ",
-        "competitionCanonicalId": "cmp_a5e047924721",
-        "groupCanonicalId": "grp_8a0f3902e8b0"
-      },
-      {
         "canonicalId": "team_5225104f7767",
         "clubCanonicalId": "club_f008445dfa79",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "INNOAESTHETICS HC SANT JUST",
+        "competitionCanonicalId": "cmp_a5e047924721",
+        "groupCanonicalId": "grp_8a0f3902e8b0"
+      },
+      {
+        "canonicalId": "team_e68909baaaaa",
+        "clubCanonicalId": "club_660abeecc14e",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CLUB PATI VILAFRANCA AKO",
         "competitionCanonicalId": "cmp_a5e047924721",
         "groupCanonicalId": "grp_8a0f3902e8b0"
       },
@@ -18987,6 +18987,15 @@
         "groupCanonicalId": "grp_ecbc41aa4c80"
       },
       {
+        "canonicalId": "team_b6c9dd364c14",
+        "clubCanonicalId": "club_0f290d442971",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CLUB HOQUEI SANTA PERPÈTUA",
+        "competitionCanonicalId": "cmp_13c0d811d26d",
+        "groupCanonicalId": "grp_ecbc41aa4c80"
+      },
+      {
         "canonicalId": "team_5225104f7767",
         "clubCanonicalId": "club_f008445dfa79",
         "source": "fecapa",
@@ -19014,15 +19023,6 @@
         "groupCanonicalId": "grp_ecbc41aa4c80"
       },
       {
-        "canonicalId": "team_5f700da6758e",
-        "clubCanonicalId": "club_c4412f535fd3",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "ROTOTANK BIGUES I RIELLS",
-        "competitionCanonicalId": "cmp_13c0d811d26d",
-        "groupCanonicalId": "grp_ecbc41aa4c80"
-      },
-      {
         "canonicalId": "team_ecf272308eed",
         "clubCanonicalId": "club_7ab1e615374b",
         "source": "fecapa",
@@ -19032,11 +19032,11 @@
         "groupCanonicalId": "grp_ecbc41aa4c80"
       },
       {
-        "canonicalId": "team_b6c9dd364c14",
-        "clubCanonicalId": "club_0f290d442971",
+        "canonicalId": "team_5f700da6758e",
+        "clubCanonicalId": "club_c4412f535fd3",
         "source": "fecapa",
         "sourceId": null,
-        "sourceName": "CLUB HOQUEI SANTA PERPÈTUA",
+        "sourceName": "ROTOTANK BIGUES I RIELLS",
         "competitionCanonicalId": "cmp_13c0d811d26d",
         "groupCanonicalId": "grp_ecbc41aa4c80"
       },
@@ -19680,6 +19680,15 @@
         "groupCanonicalId": "grp_4ff2c65a0f72"
       },
       {
+        "canonicalId": "team_20254ddc1646",
+        "clubCanonicalId": "club_01988934cfac",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "MARTINELIA MANLLEU A",
+        "competitionCanonicalId": "cmp_4edb847189e0",
+        "groupCanonicalId": "grp_4ff2c65a0f72"
+      },
+      {
         "canonicalId": "team_15ed07fba0fb",
         "clubCanonicalId": "club_7f08f153af0e",
         "source": "fecapa",
@@ -19694,15 +19703,6 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "IGUALADA FEMENÍ HCP A",
-        "competitionCanonicalId": "cmp_4edb847189e0",
-        "groupCanonicalId": "grp_4ff2c65a0f72"
-      },
-      {
-        "canonicalId": "team_20254ddc1646",
-        "clubCanonicalId": "club_01988934cfac",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "MARTINELIA MANLLEU A",
         "competitionCanonicalId": "cmp_4edb847189e0",
         "groupCanonicalId": "grp_4ff2c65a0f72"
       },
@@ -20742,15 +20742,6 @@
         "groupCanonicalId": "grp_a4b018c6e929"
       },
       {
-        "canonicalId": "team_47434763c9a2",
-        "clubCanonicalId": "club_8b0b74c5676c",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CE NOIA FREIXENET",
-        "competitionCanonicalId": "cmp_6b6b777ae14d",
-        "groupCanonicalId": "grp_a4b018c6e929"
-      },
-      {
         "canonicalId": "team_0940b56336ba",
         "clubCanonicalId": "club_f1c45ec173c5",
         "source": "fecapa",
@@ -20765,6 +20756,15 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CPI LA SAGRERA",
+        "competitionCanonicalId": "cmp_6b6b777ae14d",
+        "groupCanonicalId": "grp_a4b018c6e929"
+      },
+      {
+        "canonicalId": "team_47434763c9a2",
+        "clubCanonicalId": "club_8b0b74c5676c",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CE NOIA FREIXENET",
         "competitionCanonicalId": "cmp_6b6b777ae14d",
         "groupCanonicalId": "grp_a4b018c6e929"
       },
@@ -21300,20 +21300,20 @@
         "groupCanonicalId": "grp_0151b7ed4cf1"
       },
       {
-        "canonicalId": "team_362302a7ce5c",
-        "clubCanonicalId": "club_0071e1ba9826",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CH CALDES RECAM LÀSER A",
-        "competitionCanonicalId": "cmp_a0e31b25bc18",
-        "groupCanonicalId": "grp_0151b7ed4cf1"
-      },
-      {
         "canonicalId": "team_39046a5bef99",
         "clubCanonicalId": "club_dec96fc71830",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CH MATARÓ",
+        "competitionCanonicalId": "cmp_a0e31b25bc18",
+        "groupCanonicalId": "grp_0151b7ed4cf1"
+      },
+      {
+        "canonicalId": "team_362302a7ce5c",
+        "clubCanonicalId": "club_0071e1ba9826",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CH CALDES RECAM LÀSER A",
         "competitionCanonicalId": "cmp_a0e31b25bc18",
         "groupCanonicalId": "grp_0151b7ed4cf1"
       },
@@ -21633,20 +21633,20 @@
         "groupCanonicalId": "grp_82703f4f7372"
       },
       {
-        "canonicalId": "team_e4c98701294b",
-        "clubCanonicalId": "club_33628bd521c2",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "HC VALLS FM LOGISTIC",
-        "competitionCanonicalId": "cmp_3c8c107b6e70",
-        "groupCanonicalId": "grp_82703f4f7372"
-      },
-      {
         "canonicalId": "team_0fe6e30930c9",
         "clubCanonicalId": "club_6f7d6ed1ede0",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "TRANSLOP ALCAÑIZ CLUB PATIN",
+        "competitionCanonicalId": "cmp_3c8c107b6e70",
+        "groupCanonicalId": "grp_82703f4f7372"
+      },
+      {
+        "canonicalId": "team_e4c98701294b",
+        "clubCanonicalId": "club_33628bd521c2",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "HC VALLS FM LOGISTIC",
         "competitionCanonicalId": "cmp_3c8c107b6e70",
         "groupCanonicalId": "grp_82703f4f7372"
       },
@@ -22857,20 +22857,20 @@
         "groupCanonicalId": "grp_66892a953054"
       },
       {
-        "canonicalId": "team_7769dd8b0aae",
-        "clubCanonicalId": "club_dec96fc71830",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CH MATARÓ B",
-        "competitionCanonicalId": "cmp_d4814c7e07b8",
-        "groupCanonicalId": "grp_66892a953054"
-      },
-      {
         "canonicalId": "team_b55419026bbd",
         "clubCanonicalId": "club_01988934cfac",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "MARTINELIA MANLLEU B",
+        "competitionCanonicalId": "cmp_d4814c7e07b8",
+        "groupCanonicalId": "grp_66892a953054"
+      },
+      {
+        "canonicalId": "team_7769dd8b0aae",
+        "clubCanonicalId": "club_dec96fc71830",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CH MATARÓ B",
         "competitionCanonicalId": "cmp_d4814c7e07b8",
         "groupCanonicalId": "grp_66892a953054"
       },
@@ -24090,20 +24090,20 @@
         "groupCanonicalId": "grp_de16806fce35"
       },
       {
-        "canonicalId": "team_f7246b2b52d4",
-        "clubCanonicalId": "club_e2fc5f750b68",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "SANT JOSEP DE BADALONA",
-        "competitionCanonicalId": "cmp_93adee2df952",
-        "groupCanonicalId": "grp_de16806fce35"
-      },
-      {
         "canonicalId": "team_32249174c685",
         "clubCanonicalId": "club_681da85c95a3",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CH RIPOLLET B",
+        "competitionCanonicalId": "cmp_93adee2df952",
+        "groupCanonicalId": "grp_de16806fce35"
+      },
+      {
+        "canonicalId": "team_f7246b2b52d4",
+        "clubCanonicalId": "club_e2fc5f750b68",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "SANT JOSEP DE BADALONA",
         "competitionCanonicalId": "cmp_93adee2df952",
         "groupCanonicalId": "grp_de16806fce35"
       },
@@ -27537,6 +27537,15 @@
         "groupCanonicalId": "grp_2d43cc123a4a"
       },
       {
+        "canonicalId": "team_adcffb9ead42",
+        "clubCanonicalId": "club_0f290d442971",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CLUB HOQUEI SANTA PERPÈTUA B",
+        "competitionCanonicalId": "cmp_9923e6198db4",
+        "groupCanonicalId": "grp_2d43cc123a4a"
+      },
+      {
         "canonicalId": "team_1bacff73571d",
         "clubCanonicalId": "club_c3f09e470074",
         "source": "fecapa",
@@ -27551,15 +27560,6 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CPI SANT IGNASI B",
-        "competitionCanonicalId": "cmp_9923e6198db4",
-        "groupCanonicalId": "grp_2d43cc123a4a"
-      },
-      {
-        "canonicalId": "team_adcffb9ead42",
-        "clubCanonicalId": "club_0f290d442971",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CLUB HOQUEI SANTA PERPÈTUA B",
         "competitionCanonicalId": "cmp_9923e6198db4",
         "groupCanonicalId": "grp_2d43cc123a4a"
       },
@@ -28005,6 +28005,15 @@
         "groupCanonicalId": "grp_a76a32c1c6c1"
       },
       {
+        "canonicalId": "team_6c5eb7f343c3",
+        "clubCanonicalId": "club_8d65e7707927",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CAMBRILS CH",
+        "competitionCanonicalId": "cmp_f45cd000faba",
+        "groupCanonicalId": "grp_a76a32c1c6c1"
+      },
+      {
         "canonicalId": "team_e383c2c5ea9a",
         "clubCanonicalId": "club_2a8bb757c162",
         "source": "fecapa",
@@ -28019,15 +28028,6 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CP RIUDOMS D",
-        "competitionCanonicalId": "cmp_f45cd000faba",
-        "groupCanonicalId": "grp_a76a32c1c6c1"
-      },
-      {
-        "canonicalId": "team_6c5eb7f343c3",
-        "clubCanonicalId": "club_8d65e7707927",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CAMBRILS CH",
         "competitionCanonicalId": "cmp_f45cd000faba",
         "groupCanonicalId": "grp_a76a32c1c6c1"
       },
@@ -31097,16 +31097,16 @@
         "sourceName": "CLUB PATI BELL LLOC"
       },
       {
-        "canonicalId": "club_0071e1ba9826",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/237.png",
-        "sourceName": "CH CALDES RECAM LASER"
-      },
-      {
         "canonicalId": "club_34680237e3a0",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/233.png",
         "sourceName": "UEH BARBERA"
+      },
+      {
+        "canonicalId": "club_0071e1ba9826",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/237.png",
+        "sourceName": "CH CALDES RECAM LASER"
       },
       {
         "canonicalId": "club_60deb82038fd",
@@ -31115,16 +31115,16 @@
         "sourceName": "CLUB PATI VOLTREGA MASIES"
       },
       {
-        "canonicalId": "club_56d012fe8780",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/234.png",
-        "sourceName": "BARCA"
-      },
-      {
         "canonicalId": "club_b96f5bafa01e",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/232_1.png",
         "sourceName": "CE ARENYS DE MUNT SOLARTRADEX"
+      },
+      {
+        "canonicalId": "club_56d012fe8780",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/234.png",
+        "sourceName": "BARCA"
       },
       {
         "canonicalId": "club_02b6c367aada",
@@ -31295,16 +31295,16 @@
         "sourceName": "UNIO ESPORTIVA D HORTA"
       },
       {
-        "canonicalId": "club_66f4096b2eed",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/298_1.png",
-        "sourceName": "CE TORRELAVIT FONT PACKAGING"
-      },
-      {
         "canonicalId": "club_28ac8b50657f",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/332.png",
         "sourceName": "CLUB ESPORTS VENDRELL"
+      },
+      {
+        "canonicalId": "club_66f4096b2eed",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/298_1.png",
+        "sourceName": "CE TORRELAVIT FONT PACKAGING"
       },
       {
         "canonicalId": "club_4f330387958b",
@@ -31343,28 +31343,28 @@
         "sourceName": "CLUB PATI RODA"
       },
       {
-        "canonicalId": "club_c06980d310b6",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/292_1.png",
-        "sourceName": "HCSENTMENAT"
-      },
-      {
         "canonicalId": "club_b523cc735bf9",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/322.png",
         "sourceName": "CLUB PATI CALAFELL"
       },
       {
-        "canonicalId": "club_57f8d6362ef0",
+        "canonicalId": "club_c06980d310b6",
         "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/330_4.png",
-        "sourceName": "CP RIUDOMS"
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/292_1.png",
+        "sourceName": "HCSENTMENAT"
       },
       {
         "canonicalId": "club_22fce501b176",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/296.png",
         "sourceName": "HOQUEI PATINS TONA"
+      },
+      {
+        "canonicalId": "club_57f8d6362ef0",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/330_4.png",
+        "sourceName": "CP RIUDOMS"
       },
       {
         "canonicalId": "club_9a8f7fcd2e97",
@@ -31433,6 +31433,12 @@
         "sourceName": "CLUB HOQUEI ARENYS DE MAR"
       },
       {
+        "canonicalId": "club_f0f323c328f7",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/266_1.png",
+        "sourceName": "MOLLET HC"
+      },
+      {
         "canonicalId": "club_a990158e1918",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/339.png",
@@ -31449,12 +31455,6 @@
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/320_1.gif",
         "sourceName": "SHUM SELVAFIL"
-      },
-      {
-        "canonicalId": "club_f0f323c328f7",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/266_1.png",
-        "sourceName": "MOLLET HC"
       },
       {
         "canonicalId": "club_89683aa09243",
@@ -31571,16 +31571,16 @@
         "sourceName": "LLISTA BELL LLOC"
       },
       {
-        "canonicalId": "club_351ff1d79450",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/520.png",
-        "sourceName": "CHP MARTORELL"
-      },
-      {
         "canonicalId": "club_0049e9203722",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/262_2.png",
         "sourceName": "ELECTRO AD CP MASQUEFA"
+      },
+      {
+        "canonicalId": "club_351ff1d79450",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/520.png",
+        "sourceName": "CHP MARTORELL"
       },
       {
         "canonicalId": "club_512016680d47",
@@ -32657,16 +32657,16 @@
         "sourceName": "CLUB PATI BELL LLOC"
       },
       {
-        "canonicalId": "club_0071e1ba9826",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CH CALDES RECAM LASER"
-      },
-      {
         "canonicalId": "club_34680237e3a0",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "UEH BARBERA"
+      },
+      {
+        "canonicalId": "club_0071e1ba9826",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CH CALDES RECAM LASER"
       },
       {
         "canonicalId": "club_60deb82038fd",
@@ -32675,16 +32675,16 @@
         "sourceName": "CLUB PATI VOLTREGA MASIES"
       },
       {
-        "canonicalId": "club_56d012fe8780",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "BARCA"
-      },
-      {
         "canonicalId": "club_b96f5bafa01e",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CE ARENYS DE MUNT SOLARTRADEX"
+      },
+      {
+        "canonicalId": "club_56d012fe8780",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "BARCA"
       },
       {
         "canonicalId": "club_02b6c367aada",
@@ -32771,28 +32771,28 @@
         "sourceName": "CP SANT CELONI"
       },
       {
-        "canonicalId": "club_01988934cfac",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "MARTINELIA MANLLEU"
-      },
-      {
         "canonicalId": "club_90339fc82d07",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "UNIO ESPORTIVA D HORTA"
       },
       {
-        "canonicalId": "club_66f4096b2eed",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CE TORRELAVIT FONT PACKAGING"
-      },
-      {
         "canonicalId": "club_28ac8b50657f",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB ESPORTS VENDRELL"
+      },
+      {
+        "canonicalId": "club_01988934cfac",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "MARTINELIA MANLLEU"
+      },
+      {
+        "canonicalId": "club_66f4096b2eed",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CE TORRELAVIT FONT PACKAGING"
       },
       {
         "canonicalId": "club_4f330387958b",
@@ -32849,28 +32849,28 @@
         "sourceName": "CLUB PATI RODA"
       },
       {
-        "canonicalId": "club_c06980d310b6",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "HCSENTMENAT"
-      },
-      {
         "canonicalId": "club_b523cc735bf9",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB PATI CALAFELL"
       },
       {
-        "canonicalId": "club_57f8d6362ef0",
+        "canonicalId": "club_c06980d310b6",
         "source": "fecapa",
         "sourceId": null,
-        "sourceName": "CP RIUDOMS"
+        "sourceName": "HCSENTMENAT"
       },
       {
         "canonicalId": "club_22fce501b176",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "HOQUEI PATINS TONA"
+      },
+      {
+        "canonicalId": "club_57f8d6362ef0",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CP RIUDOMS"
       },
       {
         "canonicalId": "club_9a8f7fcd2e97",
@@ -33035,16 +33035,16 @@
         "sourceName": "LLISTA BELL LLOC"
       },
       {
-        "canonicalId": "club_351ff1d79450",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CHP MARTORELL"
-      },
-      {
         "canonicalId": "club_0049e9203722",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "ELECTRO AD CP MASQUEFA"
+      },
+      {
+        "canonicalId": "club_351ff1d79450",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CHP MARTORELL"
       },
       {
         "canonicalId": "club_c4a302c96af7",
@@ -99962,7 +99962,7 @@
         "canonicalId": "acta_b4572f790fd4",
         "source": "jok",
         "sourceId": "146899",
-        "sourceName": "vs",
+        "sourceName": "Unió Esportiva Dhorta vs Hc Castellar",
         "compSourceId": "4866",
         "compName": "1ª CATALANA GRUP A (2026-27)"
       },
@@ -99970,7 +99970,7 @@
         "canonicalId": "acta_c2153bc935a9",
         "source": "jok",
         "sourceId": "146900",
-        "sourceName": "vs",
+        "sourceName": "Cp Sant Celoni vs Club Esports Vendrell",
         "compSourceId": "4866",
         "compName": "1ª CATALANA GRUP A (2026-27)"
       },
@@ -99986,7 +99986,7 @@
         "canonicalId": "acta_b9c203fc4b1f",
         "source": "jok",
         "sourceId": "146902",
-        "sourceName": "vs",
+        "sourceName": "Generali Hc Palau vs Club Hoquei Vilassar",
         "compSourceId": "4866",
         "compName": "1ª CATALANA GRUP A (2026-27)"
       },
@@ -102306,7 +102306,7 @@
         "canonicalId": "acta_8171054f35f8",
         "source": "jok",
         "sourceId": "147202",
-        "sourceName": "vs",
+        "sourceName": "Chp Sant Feliu vs Club Pati Calafell",
         "compSourceId": "4867",
         "compName": "1ª CATALANA GRUP B (2026-27)"
       },
@@ -102354,7 +102354,7 @@
         "canonicalId": "acta_2129744d2eee",
         "source": "jok",
         "sourceId": "147209",
-        "sourceName": "vs",
+        "sourceName": "Cp Riudebitlles vs Hoquei Patins Tona",
         "compSourceId": "4867",
         "compName": "1ª CATALANA GRUP B (2026-27)"
       },
@@ -104234,7 +104234,7 @@
         "canonicalId": "acta_bdb46275207a",
         "source": "jok",
         "sourceId": "147475",
-        "sourceName": "vs",
+        "sourceName": "Mollet Hc vs Pons Lleida Bell-Lloc",
         "compSourceId": "4868",
         "compName": "1ª CATALANA FEMENINA GRUP A (2026-27)"
       },
@@ -104250,7 +104250,7 @@
         "canonicalId": "acta_3dceb31a1a7a",
         "source": "jok",
         "sourceId": "147477",
-        "sourceName": "vs",
+        "sourceName": "Ce Arenys De Munt Muntbikes vs Reus Deportiu",
         "compSourceId": "4868",
         "compName": "1ª CATALANA FEMENINA GRUP A (2026-27)"
       },
@@ -105466,7 +105466,7 @@
         "canonicalId": "acta_275b775600f7",
         "source": "jok",
         "sourceId": "147655",
-        "sourceName": "vs",
+        "sourceName": "Ch Mataró vs Club Pati Cubelles",
         "compSourceId": "4869",
         "compName": "1ª CATALANA FEMENINA GRUP B (2026-27)"
       },
@@ -105490,7 +105490,7 @@
         "canonicalId": "acta_8c8084614c8f",
         "source": "jok",
         "sourceId": "147658",
-        "sourceName": "vs",
+        "sourceName": "Innoaesthetics Hc Sant Just vs Rototank Bigues I Riells",
         "compSourceId": "4869",
         "compName": "1ª CATALANA FEMENINA GRUP B (2026-27)"
       },
@@ -108450,7 +108450,7 @@
         "canonicalId": "acta_bfbf1d71d89c",
         "source": "jok",
         "sourceId": "148020",
-        "sourceName": "vs",
+        "sourceName": "Hoquei Patins Tona vs Hoquei Claret",
         "compSourceId": "4871",
         "compName": "2ª CATALANA GRUP B (2026-27)"
       },
@@ -108474,7 +108474,7 @@
         "canonicalId": "acta_6bcd6e185b07",
         "source": "jok",
         "sourceId": "148024",
-        "sourceName": "vs",
+        "sourceName": "Ch Caldes Recam Làser vs Electro Ad Cp Masquefa",
         "compSourceId": "4871",
         "compName": "2ª CATALANA GRUP B (2026-27)"
       },
@@ -111162,7 +111162,7 @@
         "canonicalId": "acta_5d04df7364dd",
         "source": "jok",
         "sourceId": "148386",
-        "sourceName": "vs",
+        "sourceName": "Club Olesa Patí vs Cp Sant Celoni",
         "compSourceId": "4873",
         "compName": "2ª CATALANA GRUP D (2026-27)"
       },
@@ -112434,7 +112434,7 @@
         "canonicalId": "acta_28921f8e3588",
         "source": "jok",
         "sourceId": "154968",
-        "sourceName": "vs",
+        "sourceName": "Ch Santa Perpètua vs Shum Selvafil",
         "compSourceId": "4953",
         "compName": "2ª CATALANA FEMENINA GRUP A (2026-27)"
       },
@@ -113594,7 +113594,7 @@
         "canonicalId": "acta_bf587242aaef",
         "source": "jok",
         "sourceId": "155148",
-        "sourceName": "vs",
+        "sourceName": "Ch Castellet vs Ch Navarcles",
         "compSourceId": "4954",
         "compName": "2ª CATALANA FEMENINA GRUP B (2026-27)"
       },
@@ -115106,7 +115106,7 @@
         "canonicalId": "acta_a1348aec55ef",
         "source": "jok",
         "sourceId": "153196",
-        "sourceName": "vs",
+        "sourceName": "Ch Lloret Cafès Cornellà vs Ch Ripollet",
         "compSourceId": "4939",
         "compName": "3ª CATALANA GRUP A (2026-27)"
       },
@@ -115138,7 +115138,7 @@
         "canonicalId": "acta_5f4d9230ba90",
         "source": "jok",
         "sourceId": "153200",
-        "sourceName": "vs",
+        "sourceName": "Auto Vigatana Patí Vic A vs Ceh Sabadell",
         "compSourceId": "4939",
         "compName": "3ª CATALANA GRUP A (2026-27)"
       },
@@ -119954,7 +119954,7 @@
         "canonicalId": "acta_187fbae5dcd4",
         "source": "jok",
         "sourceId": "153845",
-        "sourceName": "vs",
+        "sourceName": "Cp Caldes C vs Oxford Hc Salt",
         "compSourceId": "4942",
         "compName": "3ª CATALANA GRUP D (2026-27)"
       },
@@ -122314,7 +122314,7 @@
         "canonicalId": "acta_d0b6f4f665bc",
         "source": "jok",
         "sourceId": "154207",
-        "sourceName": "vs",
+        "sourceName": "Unió Esportiva La Garriga vs Igualada Hc A",
         "compSourceId": "4944",
         "compName": "3ª CATALANA GRUP F (2026-27)"
       },
@@ -123802,7 +123802,7 @@
         "canonicalId": "acta_565951d7afb1",
         "source": "jok",
         "sourceId": "148852",
-        "sourceName": "vs",
+        "sourceName": "Cp Folgueroles B vs Hoquei Club Ripoll B",
         "compSourceId": "4878",
         "compName": "ALEVÍ PLATA 1 (2026-27)"
       },
@@ -123810,7 +123810,7 @@
         "canonicalId": "acta_938608b3524a",
         "source": "jok",
         "sourceId": "148853",
-        "sourceName": "vs",
+        "sourceName": "Club Hoquei Cadí vs Cp Taradell",
         "compSourceId": "4878",
         "compName": "ALEVÍ PLATA 1 (2026-27)"
       },
@@ -129378,7 +129378,7 @@
         "canonicalId": "acta_d5f2736ff1b6",
         "source": "jok",
         "sourceId": "152678",
-        "sourceName": "vs",
+        "sourceName": "Ch Caldes Recam Làser A vs Cp Sant Celoni A",
         "compSourceId": "4931",
         "compName": "ALEVÍ OR 5 (2026-27)"
       },
@@ -138250,7 +138250,7 @@
         "canonicalId": "acta_952caae8b04c",
         "source": "jok",
         "sourceId": "155464",
-        "sourceName": "vs",
+        "sourceName": "Se La Salle Bonanova A vs Ch Santa Perpètua B",
         "compSourceId": "4956",
         "compName": "BCN BENJAMÍ PLATA 4 (2026-27)"
       },
@@ -140562,7 +140562,7 @@
         "canonicalId": "acta_c1f8763c2fd3",
         "source": "jok",
         "sourceId": "161371",
-        "sourceName": "vs",
+        "sourceName": "Hc Valls Fm Logistic vs Cambrils Ch",
         "compSourceId": "5043",
         "compName": "TARRAGONA BENJAMÍ (2026-27)"
       },
@@ -153914,7 +153914,7 @@
         "canonicalId": "acta_69bc7bcfa0d4",
         "source": "jok",
         "sourceId": "159433",
-        "sourceName": "vs",
+        "sourceName": "Martinelia Manlleu A vs Cp Vila-Sana A",
         "compSourceId": "5010",
         "compName": "FEM 15 OR (2026-27)"
       },
@@ -158330,7 +158330,7 @@
         "canonicalId": "acta_2f252e06940e",
         "source": "jok",
         "sourceId": "164859",
-        "sourceName": "vs",
+        "sourceName": "Vicio Phc Sant Cugat vs Club Hoquei Vilassar",
         "compSourceId": "5099",
         "compName": "MINIFEM 2ª FASE (2026-27)"
       },
@@ -161618,7 +161618,7 @@
         "canonicalId": "acta_5211abb550af",
         "source": "jok",
         "sourceId": "149942",
-        "sourceName": "vs",
+        "sourceName": "Ch Ripollet B vs Ch Molins De Rei",
         "compSourceId": "4890",
         "compName": "INFANTIL PLATA 4 (2026-27)"
       },
@@ -165346,7 +165346,7 @@
         "canonicalId": "acta_8dc0283033ea",
         "source": "jok",
         "sourceId": "152231",
-        "sourceName": "vs",
+        "sourceName": "Unió Esportiva Dhorta A vs Ch Ripollet A",
         "compSourceId": "4923",
         "compName": "INFANTIL OR 7 (2026-27)"
       },
@@ -166378,7 +166378,7 @@
         "canonicalId": "acta_1c75fbb7de95",
         "source": "jok",
         "sourceId": "152397",
-        "sourceName": "vs",
+        "sourceName": "Mollet Hc A vs Rototank Bigues I Riells A",
         "compSourceId": "4926",
         "compName": "INFANTIL OR 10 (2026-27)"
       },
@@ -169322,7 +169322,7 @@
         "canonicalId": "acta_c94bdfdff76b",
         "source": "jok",
         "sourceId": "150790",
-        "sourceName": "vs",
+        "sourceName": "Club Pati Vilafranca Ako vs Translop Alcañiz Cp",
         "compSourceId": "4898",
         "compName": "JÚNIOR PLATA 1 (2026-27)"
       },
@@ -169946,7 +169946,7 @@
         "canonicalId": "acta_4a85e70f6096",
         "source": "jok",
         "sourceId": "150881",
-        "sourceName": "vs",
+        "sourceName": "Cp Congrés B vs Cp Manresa",
         "compSourceId": "4899",
         "compName": "JÚNIOR PLATA 2 (2026-27)"
       },
@@ -171330,7 +171330,7 @@
         "canonicalId": "acta_ba54f9e55449",
         "source": "jok",
         "sourceId": "151108",
-        "sourceName": "vs",
+        "sourceName": "Ch Mataró vs Unió Esportiva Dhorta A",
         "compSourceId": "4903",
         "compName": "JÚNIOR OR 4 (2026-27)"
       },
@@ -175426,7 +175426,7 @@
         "canonicalId": "acta_e3e48e43451c",
         "source": "jok",
         "sourceId": "150678",
-        "sourceName": "vs",
+        "sourceName": "Cp Folgueroles A vs Club Patí Roda B",
         "compSourceId": "4897",
         "compName": "JUVENIL PLATA 4 (2026-27)"
       },
@@ -176906,7 +176906,7 @@
         "canonicalId": "acta_b8853c858f07",
         "source": "jok",
         "sourceId": "151446",
-        "sourceName": "vs",
+        "sourceName": "Hoquei Banyoles vs Fenie Energia Cerdanyola Cch B",
         "compSourceId": "4909",
         "compName": "JUVENIL OR 3 (2026-27)"
       },
@@ -176914,7 +176914,7 @@
         "canonicalId": "acta_661e8563e334",
         "source": "jok",
         "sourceId": "151447",
-        "sourceName": "vs",
+        "sourceName": "Pons Lleida B vs Club Desports Vendrell A",
         "compSourceId": "4909",
         "compName": "JUVENIL OR 3 (2026-27)"
       },
@@ -194295,17 +194295,17 @@
         "compName": "PREBENJAMÍ OR LLEIDA (2026-27)"
       },
       {
-        "canonicalId": "acta_80fff85d7192",
+        "canonicalId": "acta_c89126d7a9da",
         "source": "jok",
-        "sourceId": "483350261205912229",
+        "sourceId": "483350261250211637",
         "sourceName": "vs",
         "compSourceId": "5026",
         "compName": "PREBENJAMÍ OR LLEIDA (2026-27)"
       },
       {
-        "canonicalId": "acta_c89126d7a9da",
+        "canonicalId": "acta_80fff85d7192",
         "source": "jok",
-        "sourceId": "483350261250211637",
+        "sourceId": "483350261205912229",
         "sourceName": "vs",
         "compSourceId": "5026",
         "compName": "PREBENJAMÍ OR LLEIDA (2026-27)"
