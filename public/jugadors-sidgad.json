@@ -113,11 +113,11 @@
   },
   "7627": {
     "sidgadId": "7627",
-    "name": "TERC GARRIDO CAMPOS RAUL",
+    "name": "GARRIDO CAMPOS RAUL",
     "birthDate": "27/01/1999",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": true,
-    "fetchedAt": "2026-10-24T12:27:11.735Z"
+    "fetchedAt": "2026-11-29T16:51:39.981Z"
   },
   "7629": {
     "sidgadId": "7629",
@@ -2633,11 +2633,11 @@
   },
   "9400": {
     "sidgadId": "9400",
-    "name": "TERC BAYÉS VALLS MARTI",
+    "name": "BAYÉS VALLS MARTI",
     "birthDate": "06/07/2004",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": false,
-    "fetchedAt": "2026-10-27T15:50:27.660Z"
+    "fetchedAt": "2026-11-29T16:51:40.207Z"
   },
   "9401": {
     "sidgadId": "9401",
@@ -10681,11 +10681,11 @@
   },
   "16093": {
     "sidgadId": "16093",
-    "name": "SEGCU PASTOR TEJERA AINHOA",
+    "name": "PASTOR TEJERA AINHOA",
     "birthDate": "09/03/1999",
-    "registeredTeam": null,
+    "registeredTeam": "PRIC",
     "isGK": true,
-    "fetchedAt": "2026-09-24T14:52:06.514Z"
+    "fetchedAt": "2026-11-29T16:51:40.432Z"
   },
   "16094": {
     "sidgadId": "16094",
@@ -12553,11 +12553,11 @@
   },
   "21193": {
     "sidgadId": "21193",
-    "name": "TERC GEA ALVAREZ IKER",
+    "name": "GEA ALVAREZ IKER",
     "birthDate": "03/01/2003",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": false,
-    "fetchedAt": "2026-10-04T19:54:45.652Z"
+    "fetchedAt": "2026-11-29T16:51:40.656Z"
   },
   "21210": {
     "sidgadId": "21210",
@@ -12905,11 +12905,11 @@
   },
   "21618": {
     "sidgadId": "21618",
-    "name": "SEGCU SANCHEZ SANCHEZ BLANCA",
+    "name": "SANCHEZ SANCHEZ BLANCA",
     "birthDate": "30/10/2006",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:08.032Z"
+    "fetchedAt": "2026-11-29T16:51:40.881Z"
   },
   "21620": {
     "sidgadId": "21620",
@@ -13025,11 +13025,11 @@
   },
   "21706": {
     "sidgadId": "21706",
-    "name": "SEGCU AZORIN DE CRUZ NEUS",
+    "name": "AZORIN DE CRUZ NEUS",
     "birthDate": "22/04/2005",
-    "registeredTeam": null,
+    "registeredTeam": "SEGCU",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:08.158Z"
+    "fetchedAt": "2026-11-29T16:51:41.106Z"
   },
   "21712": {
     "sidgadId": "21712",
@@ -13562,10 +13562,10 @@
   "22698": {
     "sidgadId": "22698",
     "name": "VAZQUEZ ESCRIBA LUCIA",
-    "birthDate": "02/06/2005",
-    "registeredTeam": "CPV",
+    "birthDate": "28/01/2006",
+    "registeredTeam": "PRIC",
     "isGK": false,
-    "fetchedAt": "2026-10-08T17:20:11.137Z"
+    "fetchedAt": "2026-11-29T16:51:41.330Z"
   },
   "22700": {
     "sidgadId": "22700",
@@ -14065,19 +14065,19 @@
   },
   "25388": {
     "sidgadId": "25388",
-    "name": "TERC2 DÍAZ VELASCO PEDRO",
+    "name": "DÍAZ VELASCO PEDRO",
     "birthDate": "03/03/2004",
-    "registeredTeam": null,
+    "registeredTeam": "TERC2",
     "isGK": false,
-    "fetchedAt": "2026-09-19T14:13:33.036Z"
+    "fetchedAt": "2026-11-29T16:51:41.556Z"
   },
   "25391": {
     "sidgadId": "25391",
-    "name": "TERC2 ROIG MASONS JAN",
+    "name": "ROIG MASONS JAN",
     "birthDate": "14/05/2004",
-    "registeredTeam": null,
+    "registeredTeam": "TERC2",
     "isGK": false,
-    "fetchedAt": "2026-09-19T14:13:33.171Z"
+    "fetchedAt": "2026-11-29T16:51:41.781Z"
   },
   "25392": {
     "sidgadId": "25392",
@@ -14329,11 +14329,11 @@
   },
   "25651": {
     "sidgadId": "25651",
-    "name": "TERC VIDAL SERRATS GUILLEM",
+    "name": "VIDAL SERRATS GUILLEM",
     "birthDate": "11/12/2003",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": false,
-    "fetchedAt": "2026-10-27T15:50:28.857Z"
+    "fetchedAt": "2026-11-29T16:51:42.005Z"
   },
   "25683": {
     "sidgadId": "25683",
@@ -14369,11 +14369,11 @@
   },
   "25737": {
     "sidgadId": "25737",
-    "name": "SEGC- BUSQUÉ ABELLÓ ARIADNA",
+    "name": "BUSQUÉ ABELLÓ ARIADNA",
     "birthDate": "31/05/2005",
-    "registeredTeam": null,
+    "registeredTeam": "PRIC-",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:09.035Z"
+    "fetchedAt": "2026-11-29T16:51:42.230Z"
   },
   "25739": {
     "sidgadId": "25739",
@@ -14553,11 +14553,11 @@
   },
   "26001": {
     "sidgadId": "26001",
-    "name": "TERC BRULL GARCIA JAIME",
+    "name": "BRULL GARCIA JAIME",
     "birthDate": "19/03/2004",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC2",
     "isGK": false,
-    "fetchedAt": "2026-09-12T16:48:50.032Z"
+    "fetchedAt": "2026-11-29T16:51:42.454Z"
   },
   "26007": {
     "sidgadId": "26007",
@@ -14649,11 +14649,11 @@
   },
   "26146": {
     "sidgadId": "26146",
-    "name": "SEGCU BASURTE BUENO MARIA DEL ARA",
+    "name": "BASURTE BUENO MARIA DEL ARA",
     "birthDate": "23/03/2004",
-    "registeredTeam": null,
+    "registeredTeam": "PRIC",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:09.298Z"
+    "fetchedAt": "2026-11-29T16:51:42.678Z"
   },
   "26152": {
     "sidgadId": "26152",
@@ -15281,11 +15281,11 @@
   },
   "26636": {
     "sidgadId": "26636",
-    "name": "SEGC RABADA  ALVAREZ MATEU",
+    "name": "RABADA ALVAREZ MATEU",
     "birthDate": "25/02/2005",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC",
     "isGK": false,
-    "fetchedAt": "2026-09-26T17:40:12.239Z"
+    "fetchedAt": "2026-11-29T16:51:42.904Z"
   },
   "26638": {
     "sidgadId": "26638",
@@ -15497,11 +15497,11 @@
   },
   "26948": {
     "sidgadId": "26948",
-    "name": "SUB CABRERO ATIENZAR JOAN",
+    "name": "CABRERO ATIENZAR JOAN",
     "birthDate": "07/01/2006",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC2",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:39:02.457Z"
+    "fetchedAt": "2026-11-29T16:51:43.130Z"
   },
   "26972": {
     "sidgadId": "26972",
@@ -15769,11 +15769,11 @@
   },
   "27508": {
     "sidgadId": "27508",
-    "name": "JUNU( PLA PRADES ONA",
+    "name": "PLA PRADES ONA",
     "birthDate": "01/10/2008",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:09.921Z"
+    "fetchedAt": "2026-11-29T16:51:43.355Z"
   },
   "27519": {
     "sidgadId": "27519",
@@ -16039,6 +16039,14 @@
     "isGK": false,
     "fetchedAt": "2026-11-28T21:32:00.068Z"
   },
+  "27815": {
+    "sidgadId": "27815",
+    "name": "PUJOL SELLARES NOA",
+    "birthDate": "16/01/2005",
+    "registeredTeam": "PRIC",
+    "isGK": false,
+    "fetchedAt": "2026-11-29T16:51:43.580Z"
+  },
   "27817": {
     "sidgadId": "27817",
     "name": "TERC2 SEGURA MARTINEZ JAN",
@@ -16209,11 +16217,11 @@
   },
   "28841": {
     "sidgadId": "28841",
-    "name": "SEGC2 TREMOLEDA  DALMAU ENRIC",
+    "name": "TREMOLEDA DALMAU ENRIC",
     "birthDate": "31/07/2004",
-    "registeredTeam": null,
+    "registeredTeam": "PRIC2",
     "isGK": false,
-    "fetchedAt": "2026-09-19T14:13:38.978Z"
+    "fetchedAt": "2026-11-29T16:51:43.804Z"
   },
   "28872": {
     "sidgadId": "28872",
@@ -16249,11 +16257,11 @@
   },
   "29074": {
     "sidgadId": "29074",
-    "name": "JUNU JUANES  MASO ANDREU",
+    "name": "JUANES MASO ANDREU",
     "birthDate": "14/02/2007",
-    "registeredTeam": null,
+    "registeredTeam": "PRIC",
     "isGK": false,
-    "fetchedAt": "2026-09-19T14:13:39.121Z"
+    "fetchedAt": "2026-11-29T16:51:44.029Z"
   },
   "29075": {
     "sidgadId": "29075",
@@ -16481,11 +16489,11 @@
   },
   "30223": {
     "sidgadId": "30223",
-    "name": "TERC2 GIRALT SOLANES QUIM",
+    "name": "GIRALT SOLANES QUIM",
     "birthDate": "23/12/2004",
-    "registeredTeam": null,
+    "registeredTeam": "TERC2",
     "isGK": false,
-    "fetchedAt": "2026-09-19T14:13:39.959Z"
+    "fetchedAt": "2026-11-29T16:51:44.252Z"
   },
   "30226": {
     "sidgadId": "30226",
@@ -16497,11 +16505,11 @@
   },
   "30228": {
     "sidgadId": "30228",
-    "name": "SEGC2 OLLER CORBELLA GERARD",
+    "name": "OLLER CORBELLA GERARD",
     "birthDate": "21/03/2006",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC2",
     "isGK": false,
-    "fetchedAt": "2026-10-10T23:17:27.081Z"
+    "fetchedAt": "2026-11-29T16:51:44.476Z"
   },
   "30236": {
     "sidgadId": "30236",
@@ -17223,6 +17231,14 @@
     "isGK": false,
     "fetchedAt": "2026-11-01T23:25:41.183Z"
   },
+  "30958": {
+    "sidgadId": "30958",
+    "name": "SANZ CARBÓ LAIA",
+    "birthDate": "09/02/2006",
+    "registeredTeam": "PRIC",
+    "isGK": false,
+    "fetchedAt": "2026-11-29T16:51:44.699Z"
+  },
   "30961": {
     "sidgadId": "30961",
     "name": "OKL SANTO SOLER MAURA",
@@ -17321,11 +17337,11 @@
   },
   "31138": {
     "sidgadId": "31138",
-    "name": "TERC REGÀS MOR MARC",
+    "name": "REGÀS MOR MARC",
     "birthDate": "31/05/2003",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": true,
-    "fetchedAt": "2026-10-27T15:50:29.714Z"
+    "fetchedAt": "2026-11-29T16:51:44.924Z"
   },
   "31142": {
     "sidgadId": "31142",
@@ -17873,11 +17889,11 @@
   },
   "31776": {
     "sidgadId": "31776",
-    "name": "TERC2 CAPITAN RIOS MAX",
+    "name": "CAPITAN RIOS MAX",
     "birthDate": "04/09/2006",
-    "registeredTeam": null,
+    "registeredTeam": "TERC2",
     "isGK": true,
-    "fetchedAt": "2026-10-10T23:17:29.404Z"
+    "fetchedAt": "2026-11-29T16:51:45.148Z"
   },
   "31783": {
     "sidgadId": "31783",
@@ -18185,19 +18201,19 @@
   },
   "32301": {
     "sidgadId": "32301",
-    "name": "SEGC2 CALLE TORRES FERMI",
+    "name": "CALLE TORRES FERMI",
     "birthDate": "27/11/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC2",
     "isGK": false,
-    "fetchedAt": "2026-10-14T14:59:13.603Z"
+    "fetchedAt": "2026-11-29T16:51:45.372Z"
   },
   "32306": {
     "sidgadId": "32306",
-    "name": "SEGC2 LLADO CUADRADO JAN",
+    "name": "LLADO CUADRADO JAN",
     "birthDate": "19/01/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC2",
     "isGK": false,
-    "fetchedAt": "2026-10-14T14:59:13.796Z"
+    "fetchedAt": "2026-11-29T16:51:45.597Z"
   },
   "32371": {
     "sidgadId": "32371",
@@ -18369,11 +18385,11 @@
   },
   "33031": {
     "sidgadId": "33031",
-    "name": "JUNU BANCELLS TOMAS ROGER",
+    "name": "BANCELLS TOMAS ROGER",
     "birthDate": "18/04/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-25T12:57:13.458Z"
+    "fetchedAt": "2026-11-29T16:51:45.823Z"
   },
   "33035": {
     "sidgadId": "33035",
@@ -19049,11 +19065,11 @@
   },
   "34918": {
     "sidgadId": "34918",
-    "name": "TERC CASTELLÀ SALA PAU",
+    "name": "CASTELLÀ SALA PAU",
     "birthDate": "14/03/2007",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": true,
-    "fetchedAt": "2026-10-14T14:59:14.184Z"
+    "fetchedAt": "2026-11-29T16:51:46.048Z"
   },
   "34927": {
     "sidgadId": "34927",
@@ -19161,11 +19177,11 @@
   },
   "35046": {
     "sidgadId": "35046",
-    "name": "SEGCU SERRA ASENSIO MARIA",
+    "name": "SERRA ASENSIO MARIA",
     "birthDate": "02/12/2005",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:14.226Z"
+    "fetchedAt": "2026-11-29T16:51:46.271Z"
   },
   "35058": {
     "sidgadId": "35058",
@@ -19241,11 +19257,11 @@
   },
   "35100": {
     "sidgadId": "35100",
-    "name": "TERC2 POSADA RODRÍGUEZ NICOLÁS",
+    "name": "POSADA RODRÍGUEZ NICOLÁS",
     "birthDate": "25/03/2005",
-    "registeredTeam": null,
+    "registeredTeam": "TERC2",
     "isGK": false,
-    "fetchedAt": "2026-09-19T14:13:46.257Z"
+    "fetchedAt": "2026-11-29T16:51:46.496Z"
   },
   "35101": {
     "sidgadId": "35101",
@@ -19385,11 +19401,11 @@
   },
   "35261": {
     "sidgadId": "35261",
-    "name": "PRIC SERRA CERVERA ANDREA",
+    "name": "SERRA CERVERA ANDREA",
     "birthDate": "01/01/2005",
-    "registeredTeam": null,
+    "registeredTeam": "PRIC",
     "isGK": false,
-    "fetchedAt": "2026-08-26T10:42:29.281Z"
+    "fetchedAt": "2026-11-29T16:51:46.799Z"
   },
   "35262": {
     "sidgadId": "35262",
@@ -19489,11 +19505,11 @@
   },
   "35445": {
     "sidgadId": "35445",
-    "name": "TERC2 LIÉBANA GUTIÉRREZ BIEL",
+    "name": "LIÉBANA GUTIÉRREZ BIEL",
     "birthDate": "01/10/2006",
-    "registeredTeam": null,
+    "registeredTeam": "TERC2",
     "isGK": false,
-    "fetchedAt": "2026-10-24T22:16:27.385Z"
+    "fetchedAt": "2026-11-29T16:51:47.023Z"
   },
   "35457": {
     "sidgadId": "35457",
@@ -19529,11 +19545,11 @@
   },
   "35497": {
     "sidgadId": "35497",
-    "name": "TERC VILARÓ SERRADESANFERM GIL",
+    "name": "VILARÓ SERRADESANFERM GIL",
     "birthDate": "11/12/2006",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": false,
-    "fetchedAt": "2026-10-24T12:27:14.704Z"
+    "fetchedAt": "2026-11-29T16:51:47.258Z"
   },
   "35513": {
     "sidgadId": "35513",
@@ -19585,11 +19601,11 @@
   },
   "35554": {
     "sidgadId": "35554",
-    "name": "JUNU EGEA PASCUAL MARTI",
+    "name": "EGEA PASCUAL MARTI",
     "birthDate": "18/08/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC",
     "isGK": false,
-    "fetchedAt": "2026-08-15T14:22:34.475Z"
+    "fetchedAt": "2026-11-29T16:51:47.482Z"
   },
   "35555": {
     "sidgadId": "35555",
@@ -19609,11 +19625,11 @@
   },
   "35563": {
     "sidgadId": "35563",
-    "name": "JUNA ISART ALMIRALL POL",
+    "name": "ISART ALMIRALL POL",
     "birthDate": "20/12/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC",
     "isGK": false,
-    "fetchedAt": "2026-09-11T14:14:43.369Z"
+    "fetchedAt": "2026-11-29T16:51:47.705Z"
   },
   "35592": {
     "sidgadId": "35592",
@@ -20033,11 +20049,11 @@
   },
   "36163": {
     "sidgadId": "36163",
-    "name": "TERC SANCHEZ BENET HÈCTOR",
+    "name": "SANCHEZ BENET HÈCTOR",
     "birthDate": "09/04/2007",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": true,
-    "fetchedAt": "2026-10-17T19:01:21.741Z"
+    "fetchedAt": "2026-11-29T16:51:47.930Z"
   },
   "36195": {
     "sidgadId": "36195",
@@ -20049,11 +20065,11 @@
   },
   "36211": {
     "sidgadId": "36211",
-    "name": "JUNU CRESPO ROMERO LLUC",
+    "name": "CRESPO ROMERO LLUC",
     "birthDate": "18/03/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-11T18:38:36.958Z"
+    "fetchedAt": "2026-11-29T16:51:48.154Z"
   },
   "36212": {
     "sidgadId": "36212",
@@ -20129,11 +20145,11 @@
   },
   "36338": {
     "sidgadId": "36338",
-    "name": "JUNU CORTS RIBERA ADRIA",
+    "name": "CORTS RIBERA ADRIA",
     "birthDate": "23/03/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:41.593Z"
+    "fetchedAt": "2026-11-29T16:51:48.379Z"
   },
   "36358": {
     "sidgadId": "36358",
@@ -20233,11 +20249,11 @@
   },
   "36584": {
     "sidgadId": "36584",
-    "name": "JUNU BALAT JORDANA PAU",
+    "name": "BALAT JORDANA PAU",
     "birthDate": "14/12/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:42.375Z"
+    "fetchedAt": "2026-11-29T16:51:48.606Z"
   },
   "36585": {
     "sidgadId": "36585",
@@ -20297,11 +20313,11 @@
   },
   "36657": {
     "sidgadId": "36657",
-    "name": "JUNU( AGELL LEON MARINA",
+    "name": "AGELL LEON MARINA",
     "birthDate": "03/06/2008",
-    "registeredTeam": null,
+    "registeredTeam": "PRIC",
     "isGK": false,
-    "fetchedAt": "2026-09-26T17:40:19.968Z"
+    "fetchedAt": "2026-11-29T16:51:48.831Z"
   },
   "36704": {
     "sidgadId": "36704",
@@ -20313,11 +20329,11 @@
   },
   "36724": {
     "sidgadId": "36724",
-    "name": "JUNU SALA TEIXIDOR ARNAU",
+    "name": "SALA TEIXIDOR ARNAU",
     "birthDate": "20/04/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:42.846Z"
+    "fetchedAt": "2026-11-29T16:51:49.055Z"
   },
   "36726": {
     "sidgadId": "36726",
@@ -20353,11 +20369,11 @@
   },
   "36746": {
     "sidgadId": "36746",
-    "name": "JUNC IRIBARREN CALLEJA GUERAU",
+    "name": "IRIBARREN CALLEJA GUERAU",
     "birthDate": "15/12/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNC",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:43.042Z"
+    "fetchedAt": "2026-11-29T16:51:49.279Z"
   },
   "36747": {
     "sidgadId": "36747",
@@ -20385,11 +20401,11 @@
   },
   "36764": {
     "sidgadId": "36764",
-    "name": "JUNU SERRA SALA NIL",
+    "name": "SERRA SALA NIL",
     "birthDate": "04/05/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:43.238Z"
+    "fetchedAt": "2026-11-29T16:51:49.505Z"
   },
   "36776": {
     "sidgadId": "36776",
@@ -20433,11 +20449,11 @@
   },
   "36785": {
     "sidgadId": "36785",
-    "name": "JUNA SUAREZ MONTOYA GUILLEM",
+    "name": "SUAREZ MONTOYA GUILLEM",
     "birthDate": "27/05/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:43.434Z"
+    "fetchedAt": "2026-11-29T16:51:49.729Z"
   },
   "36786": {
     "sidgadId": "36786",
@@ -20545,11 +20561,11 @@
   },
   "37009": {
     "sidgadId": "37009",
-    "name": "JUNU CULLELL COROMINAS DAVID",
+    "name": "CULLELL COROMINAS DAVID",
     "birthDate": "23/03/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC",
     "isGK": false,
-    "fetchedAt": "2026-09-11T14:14:45.675Z"
+    "fetchedAt": "2026-11-29T16:51:49.956Z"
   },
   "37013": {
     "sidgadId": "37013",
@@ -20705,19 +20721,19 @@
   },
   "37601": {
     "sidgadId": "37601",
-    "name": "JUVA PRAT  CELMA JAUME",
+    "name": "PRAT CELMA JAUME",
     "birthDate": "02/08/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:48.388Z"
+    "fetchedAt": "2026-11-29T16:51:50.183Z"
   },
   "37603": {
     "sidgadId": "37603",
-    "name": "JUVA TERRADELLAS  RIBERA JOEL",
+    "name": "TERRADELLAS RIBERA JOEL",
     "birthDate": "22/02/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-26T12:41:29.147Z"
+    "fetchedAt": "2026-11-29T16:51:50.408Z"
   },
   "37604": {
     "sidgadId": "37604",
@@ -20785,11 +20801,11 @@
   },
   "38148": {
     "sidgadId": "38148",
-    "name": "JUNU DE PABLO MORON MARC",
+    "name": "DE PABLO MORON MARC",
     "birthDate": "09/07/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T19:01:22.433Z"
+    "fetchedAt": "2026-11-29T16:51:50.631Z"
   },
   "38228": {
     "sidgadId": "38228",
@@ -20817,11 +20833,11 @@
   },
   "38406": {
     "sidgadId": "38406",
-    "name": "JUNU DUQUE MALLAFRE ANIOL",
+    "name": "DUQUE MALLAFRE ANIOL",
     "birthDate": "19/03/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-14T14:59:15.174Z"
+    "fetchedAt": "2026-11-29T16:51:50.856Z"
   },
   "38618": {
     "sidgadId": "38618",
@@ -21017,11 +21033,11 @@
   },
   "39129": {
     "sidgadId": "39129",
-    "name": "SEGC2 AGUERRI VADILLO JAN",
+    "name": "AGUERRI VADILLO JAN",
     "birthDate": "22/03/2006",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC2",
     "isGK": false,
-    "fetchedAt": "2026-10-10T23:17:30.760Z"
+    "fetchedAt": "2026-11-29T16:51:51.079Z"
   },
   "39138": {
     "sidgadId": "39138",
@@ -21409,11 +21425,11 @@
   },
   "39295": {
     "sidgadId": "39295",
-    "name": "JUNU GARCIA TORT ARNAU",
+    "name": "GARCIA TORT ARNAU",
     "birthDate": "13/02/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-19T16:55:00.548Z"
+    "fetchedAt": "2026-11-29T16:51:51.306Z"
   },
   "39296": {
     "sidgadId": "39296",
@@ -21449,11 +21465,11 @@
   },
   "39302": {
     "sidgadId": "39302",
-    "name": "JUNU LUNA CALAF ABEL",
+    "name": "LUNA CALAF ABEL",
     "birthDate": "21/09/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC",
     "isGK": false,
-    "fetchedAt": "2026-09-11T14:14:47.354Z"
+    "fetchedAt": "2026-11-29T16:51:51.534Z"
   },
   "39303": {
     "sidgadId": "39303",
@@ -21649,19 +21665,19 @@
   },
   "39421": {
     "sidgadId": "39421",
-    "name": "JUVA SISCART MUNTANÉ JOFRE",
+    "name": "SISCART MUNTANÉ JOFRE",
     "birthDate": "08/01/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": true,
-    "fetchedAt": "2026-09-26T17:40:22.058Z"
+    "fetchedAt": "2026-11-29T16:51:51.759Z"
   },
   "39423": {
     "sidgadId": "39423",
-    "name": "TERC ESCUDERO PUIG JUAN MANUEL",
+    "name": "ESCUDERO PUIG JUAN MANUEL",
     "birthDate": "22/12/2004",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": true,
-    "fetchedAt": "2026-09-27T15:34:13.008Z"
+    "fetchedAt": "2026-11-29T16:51:51.985Z"
   },
   "39426": {
     "sidgadId": "39426",
@@ -21713,11 +21729,11 @@
   },
   "39453": {
     "sidgadId": "39453",
-    "name": "TERC2 RUEDA DÍAZ JOAN",
+    "name": "RUEDA DÍAZ JOAN",
     "birthDate": "14/07/2005",
-    "registeredTeam": null,
+    "registeredTeam": "TERC2",
     "isGK": false,
-    "fetchedAt": "2026-09-28T09:57:17.666Z"
+    "fetchedAt": "2026-11-29T16:51:52.208Z"
   },
   "39458": {
     "sidgadId": "39458",
@@ -21785,11 +21801,11 @@
   },
   "39512": {
     "sidgadId": "39512",
-    "name": "SEGC GIRGAS  TEJON BERNAT",
+    "name": "GIRGAS TEJON BERNAT",
     "birthDate": "06/05/2005",
-    "registeredTeam": null,
+    "registeredTeam": "PRIC",
     "isGK": true,
-    "fetchedAt": "2026-09-26T12:41:30.107Z"
+    "fetchedAt": "2026-11-29T16:51:52.433Z"
   },
   "39514": {
     "sidgadId": "39514",
@@ -21985,11 +22001,11 @@
   },
   "39582": {
     "sidgadId": "39582",
-    "name": "TERC COMPTE CIRERA MARIO",
+    "name": "COMPTE CIRERA MARIO",
     "birthDate": "03/04/2007",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": true,
-    "fetchedAt": "2026-10-28T16:34:36.132Z"
+    "fetchedAt": "2026-11-29T16:51:52.656Z"
   },
   "39583": {
     "sidgadId": "39583",
@@ -22041,11 +22057,11 @@
   },
   "39600": {
     "sidgadId": "39600",
-    "name": "TERC LOZANO MORA LLORENÇ",
+    "name": "LOZANO MORA LLORENÇ",
     "birthDate": "16/03/2007",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": true,
-    "fetchedAt": "2026-09-28T09:57:18.230Z"
+    "fetchedAt": "2026-11-29T16:51:52.880Z"
   },
   "39601": {
     "sidgadId": "39601",
@@ -22065,11 +22081,11 @@
   },
   "39607": {
     "sidgadId": "39607",
-    "name": "JUNU( MONTURIOL RAMOS JANA",
+    "name": "MONTURIOL RAMOS JANA",
     "birthDate": "11/04/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:16.203Z"
+    "fetchedAt": "2026-11-29T16:51:53.104Z"
   },
   "39612": {
     "sidgadId": "39612",
@@ -22177,19 +22193,19 @@
   },
   "39694": {
     "sidgadId": "39694",
-    "name": "JUNA DEL AMOR TORRENS JORDI",
+    "name": "DEL AMOR TORRENS JORDI",
     "birthDate": "04/06/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": true,
-    "fetchedAt": "2026-10-25T14:51:45.787Z"
+    "fetchedAt": "2026-11-29T16:51:53.330Z"
   },
   "39696": {
     "sidgadId": "39696",
-    "name": "JUNA DEL AMOR TORRENS GERARD",
+    "name": "DEL AMOR TORRENS GERARD",
     "birthDate": "04/06/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:45.984Z"
+    "fetchedAt": "2026-11-29T16:51:53.554Z"
   },
   "39698": {
     "sidgadId": "39698",
@@ -22201,19 +22217,19 @@
   },
   "39700": {
     "sidgadId": "39700",
-    "name": "JUNA FONT ROMERO MARÇAL",
+    "name": "FONT ROMERO MARÇAL",
     "birthDate": "05/09/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:46.375Z"
+    "fetchedAt": "2026-11-29T16:51:53.779Z"
   },
   "39702": {
     "sidgadId": "39702",
-    "name": "JUNA SOLE FORNS BERNAT",
+    "name": "SOLE FORNS BERNAT",
     "birthDate": "10/02/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:46.570Z"
+    "fetchedAt": "2026-11-29T16:51:54.005Z"
   },
   "39706": {
     "sidgadId": "39706",
@@ -22257,11 +22273,11 @@
   },
   "39741": {
     "sidgadId": "39741",
-    "name": "JUNB ROJALS SEBASTIA JAN",
+    "name": "ROJALS SEBASTIA JAN",
     "birthDate": "05/01/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNB",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:46.767Z"
+    "fetchedAt": "2026-11-29T16:51:54.230Z"
   },
   "39746": {
     "sidgadId": "39746",
@@ -22345,11 +22361,11 @@
   },
   "39849": {
     "sidgadId": "39849",
-    "name": "TERC2 BALDO FORNIES BIEL",
+    "name": "BALDO FORNIES BIEL",
     "birthDate": "22/12/2007",
-    "registeredTeam": null,
+    "registeredTeam": "TERC2",
     "isGK": false,
-    "fetchedAt": "2026-09-28T09:57:19.249Z"
+    "fetchedAt": "2026-11-29T16:51:54.453Z"
   },
   "39854": {
     "sidgadId": "39854",
@@ -22401,11 +22417,11 @@
   },
   "39884": {
     "sidgadId": "39884",
-    "name": "SEGC- CRUZ BLAS AINOA",
+    "name": "CRUZ BLAS AINOA",
     "birthDate": "10/10/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-10-08T17:20:20.413Z"
+    "fetchedAt": "2026-11-29T16:51:54.681Z"
   },
   "39889": {
     "sidgadId": "39889",
@@ -22721,11 +22737,11 @@
   },
   "40105": {
     "sidgadId": "40105",
-    "name": "JUNU( FIGUEROLA MARTÍNEZ GRETA",
+    "name": "FIGUEROLA MARTÍNEZ GRETA",
     "birthDate": "25/01/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:16.458Z"
+    "fetchedAt": "2026-11-29T16:51:54.906Z"
   },
   "40106": {
     "sidgadId": "40106",
@@ -22753,11 +22769,11 @@
   },
   "40112": {
     "sidgadId": "40112",
-    "name": "JUNU( RAMIREZ BUSQUETS JANA",
+    "name": "RAMIREZ BUSQUETS JANA",
     "birthDate": "03/04/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:16.585Z"
+    "fetchedAt": "2026-11-29T16:51:55.131Z"
   },
   "40126": {
     "sidgadId": "40126",
@@ -22793,11 +22809,11 @@
   },
   "40182": {
     "sidgadId": "40182",
-    "name": "TERC SANGLAS TRASSERRA ANIOL",
+    "name": "SANGLAS TRASSERRA ANIOL",
     "birthDate": "21/03/2007",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": false,
-    "fetchedAt": "2026-10-10T16:08:06.652Z"
+    "fetchedAt": "2026-11-29T16:51:55.354Z"
   },
   "40185": {
     "sidgadId": "40185",
@@ -22889,11 +22905,11 @@
   },
   "40405": {
     "sidgadId": "40405",
-    "name": "JUNU VAZQUEZ CARDENAS BIEL",
+    "name": "VAZQUEZ CARDENAS BIEL",
     "birthDate": "25/02/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-27T15:34:15.388Z"
+    "fetchedAt": "2026-11-29T16:51:55.578Z"
   },
   "40426": {
     "sidgadId": "40426",
@@ -23025,19 +23041,19 @@
   },
   "40586": {
     "sidgadId": "40586",
-    "name": "JUNU PALLARES ALEGRE ERIC",
+    "name": "PALLARES ALEGRE ERIC",
     "birthDate": "01/10/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-28T09:57:21.323Z"
+    "fetchedAt": "2026-11-29T16:51:55.804Z"
   },
   "40590": {
     "sidgadId": "40590",
-    "name": "SEGCU ALVAREZ VILA ABRIL",
+    "name": "ALVAREZ VILA ABRIL",
     "birthDate": "03/04/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGCU",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:16.833Z"
+    "fetchedAt": "2026-11-29T16:51:56.027Z"
   },
   "40645": {
     "sidgadId": "40645",
@@ -23129,11 +23145,11 @@
   },
   "40766": {
     "sidgadId": "40766",
-    "name": "JUNU MIRALDA COLL PEP",
+    "name": "MIRALDA COLL PEP",
     "birthDate": "05/03/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-13T17:30:34.895Z"
+    "fetchedAt": "2026-11-29T16:51:56.251Z"
   },
   "40767": {
     "sidgadId": "40767",
@@ -23481,11 +23497,11 @@
   },
   "41091": {
     "sidgadId": "41091",
-    "name": "JUNU ALGUACIL ARROYO PAU",
+    "name": "ALGUACIL ARROYO PAU",
     "birthDate": "13/12/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-28T09:57:21.888Z"
+    "fetchedAt": "2026-11-29T16:51:56.475Z"
   },
   "41092": {
     "sidgadId": "41092",
@@ -23537,11 +23553,11 @@
   },
   "41155": {
     "sidgadId": "41155",
-    "name": "JUNC DE LA CRUZ HORMIGO JOEL",
+    "name": "DE LA CRUZ HORMIGO JOEL",
     "birthDate": "25/04/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNC",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:47.749Z"
+    "fetchedAt": "2026-11-29T16:51:56.698Z"
   },
   "41156": {
     "sidgadId": "41156",
@@ -23673,11 +23689,11 @@
   },
   "41349": {
     "sidgadId": "41349",
-    "name": "JUNC CARNE CARRASCO JOAN",
+    "name": "CARNE CARRASCO JOAN",
     "birthDate": "08/09/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNC",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:48.141Z"
+    "fetchedAt": "2026-11-29T16:51:56.922Z"
   },
   "41387": {
     "sidgadId": "41387",
@@ -23737,19 +23753,19 @@
   },
   "41645": {
     "sidgadId": "41645",
-    "name": "JUNU VINYES PI BIEL",
+    "name": "VINYES PI BIEL",
     "birthDate": "16/08/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T19:01:23.700Z"
+    "fetchedAt": "2026-11-29T16:51:57.147Z"
   },
   "41647": {
     "sidgadId": "41647",
-    "name": "TERC2 COROMINAS CULLELL MARC",
+    "name": "COROMINAS CULLELL MARC",
     "birthDate": "02/04/2006",
-    "registeredTeam": null,
+    "registeredTeam": "TERC2",
     "isGK": false,
-    "fetchedAt": "2026-10-27T15:50:32.803Z"
+    "fetchedAt": "2026-11-29T16:51:57.370Z"
   },
   "41699": {
     "sidgadId": "41699",
@@ -23817,19 +23833,19 @@
   },
   "42012": {
     "sidgadId": "42012",
-    "name": "JUNC MARTIN SANNICOLAS QUEROL",
+    "name": "MARTIN SANNICOLAS QUEROL",
     "birthDate": "04/09/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNC",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:48.532Z"
+    "fetchedAt": "2026-11-29T16:51:57.594Z"
   },
   "42013": {
     "sidgadId": "42013",
-    "name": "JUNC FERNANDEZ SUBI ALEX",
+    "name": "FERNANDEZ SUBI ALEX",
     "birthDate": "25/08/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNC",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:48.729Z"
+    "fetchedAt": "2026-11-29T16:51:57.820Z"
   },
   "42037": {
     "sidgadId": "42037",
@@ -23849,11 +23865,11 @@
   },
   "42086": {
     "sidgadId": "42086",
-    "name": "JUNU DEMIQUELS  BARTRINA ERIC",
+    "name": "DEMIQUELS BARTRINA ERIC",
     "birthDate": "24/01/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-26T12:41:31.607Z"
+    "fetchedAt": "2026-11-29T16:51:58.044Z"
   },
   "42296": {
     "sidgadId": "42296",
@@ -24193,11 +24209,11 @@
   },
   "43646": {
     "sidgadId": "43646",
-    "name": "JUNA ALSINA HERNANDO MARC",
+    "name": "ALSINA HERNANDO MARC",
     "birthDate": "21/04/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": false,
-    "fetchedAt": "2026-10-01T16:59:15.993Z"
+    "fetchedAt": "2026-11-29T16:51:58.269Z"
   },
   "43657": {
     "sidgadId": "43657",
@@ -24321,11 +24337,11 @@
   },
   "43718": {
     "sidgadId": "43718",
-    "name": "JUVU ACEBAL BONAS JAN LETIAN",
+    "name": "ACEBAL BONAS JAN LETIAN",
     "birthDate": "08/06/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-28T08:38:37.838Z"
+    "fetchedAt": "2026-11-29T16:51:58.492Z"
   },
   "43719": {
     "sidgadId": "43719",
@@ -24529,11 +24545,11 @@
   },
   "43775": {
     "sidgadId": "43775",
-    "name": "JUNA ALBIOL VIZCAINO MARC",
+    "name": "ALBIOL VIZCAINO MARC",
     "birthDate": "14/03/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": false,
-    "fetchedAt": "2026-10-01T16:59:16.552Z"
+    "fetchedAt": "2026-11-29T16:51:58.718Z"
   },
   "43776": {
     "sidgadId": "43776",
@@ -24553,11 +24569,11 @@
   },
   "43790": {
     "sidgadId": "43790",
-    "name": "JUNC BATLLE MORELL NESTOR",
+    "name": "BATLLE MORELL NESTOR",
     "birthDate": "18/06/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNC",
     "isGK": false,
-    "fetchedAt": "2026-10-17T19:01:24.134Z"
+    "fetchedAt": "2026-11-29T16:51:58.943Z"
   },
   "43791": {
     "sidgadId": "43791",
@@ -24705,11 +24721,11 @@
   },
   "43842": {
     "sidgadId": "43842",
-    "name": "TERC FRUCTUOSO BARCONS XAVIER",
+    "name": "FRUCTUOSO BARCONS XAVIER",
     "birthDate": "27/03/2007",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": false,
-    "fetchedAt": "2026-09-28T09:57:23.017Z"
+    "fetchedAt": "2026-11-29T16:51:59.168Z"
   },
   "43850": {
     "sidgadId": "43850",
@@ -24801,11 +24817,11 @@
   },
   "43881": {
     "sidgadId": "43881",
-    "name": "JUNU CARRERA SOLANO ALBERT",
+    "name": "CARRERA SOLANO ALBERT",
     "birthDate": "11/10/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-28T09:57:23.774Z"
+    "fetchedAt": "2026-11-29T16:51:59.390Z"
   },
   "43883": {
     "sidgadId": "43883",
@@ -25273,11 +25289,11 @@
   },
   "44115": {
     "sidgadId": "44115",
-    "name": "JUVA CAVA MARIMÓN JAUME",
+    "name": "CAVA MARIMÓN JAUME",
     "birthDate": "03/11/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:53.247Z"
+    "fetchedAt": "2026-11-29T16:51:59.614Z"
   },
   "44119": {
     "sidgadId": "44119",
@@ -25329,11 +25345,11 @@
   },
   "44144": {
     "sidgadId": "44144",
-    "name": "JUNU( ROBERT AVILÉS JOANA",
+    "name": "ROBERT AVILÉS JOANA",
     "birthDate": "03/02/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU(",
     "isGK": true,
-    "fetchedAt": "2026-09-24T14:52:18.920Z"
+    "fetchedAt": "2026-11-29T16:51:59.837Z"
   },
   "44147": {
     "sidgadId": "44147",
@@ -25377,11 +25393,11 @@
   },
   "44155": {
     "sidgadId": "44155",
-    "name": "JUVU PIÑOL I FONOLL JOAN",
+    "name": "PIÑOL I FONOLL JOAN",
     "birthDate": "17/02/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNB",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:53.421Z"
+    "fetchedAt": "2026-11-29T16:52:00.064Z"
   },
   "44156": {
     "sidgadId": "44156",
@@ -25409,19 +25425,19 @@
   },
   "44192": {
     "sidgadId": "44192",
-    "name": "SEGCU MOLERO RODRIGUEZ NAYRA",
+    "name": "MOLERO RODRIGUEZ NAYRA",
     "birthDate": "14/07/2005",
-    "registeredTeam": null,
+    "registeredTeam": "SEGCU",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:19.169Z"
+    "fetchedAt": "2026-11-29T16:52:00.288Z"
   },
   "44194": {
     "sidgadId": "44194",
-    "name": "JUNU CAPARROS LORENTE SERGI",
+    "name": "CAPARROS LORENTE SERGI",
     "birthDate": "02/06/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-27T15:50:33.318Z"
+    "fetchedAt": "2026-11-29T16:52:00.522Z"
   },
   "44196": {
     "sidgadId": "44196",
@@ -25553,11 +25569,11 @@
   },
   "44276": {
     "sidgadId": "44276",
-    "name": "PRIC ALONSO LOBATO TANIA",
+    "name": "ALONSO LOBATO TANIA",
     "birthDate": "23/05/2002",
-    "registeredTeam": null,
+    "registeredTeam": "PRIC",
     "isGK": false,
-    "fetchedAt": "2026-10-08T17:20:22.493Z"
+    "fetchedAt": "2026-11-29T16:52:00.747Z"
   },
   "44291": {
     "sidgadId": "44291",
@@ -25633,11 +25649,11 @@
   },
   "44364": {
     "sidgadId": "44364",
-    "name": "JUNC TORROELLA PEREZ GUILLEM",
+    "name": "TORROELLA PEREZ GUILLEM",
     "birthDate": "05/01/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNC",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:50.301Z"
+    "fetchedAt": "2026-11-29T16:52:00.972Z"
   },
   "44377": {
     "sidgadId": "44377",
@@ -25769,11 +25785,11 @@
   },
   "44480": {
     "sidgadId": "44480",
-    "name": "JUNA ARBONES RAMOS LEO",
+    "name": "ARBONES RAMOS LEO",
     "birthDate": "28/06/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": false,
-    "fetchedAt": "2026-10-14T14:59:16.533Z"
+    "fetchedAt": "2026-11-29T16:52:01.196Z"
   },
   "44481": {
     "sidgadId": "44481",
@@ -25793,19 +25809,19 @@
   },
   "44484": {
     "sidgadId": "44484",
-    "name": "SEGC- LAZARO TRIANNI MARIA",
+    "name": "LAZARO TRIANNI MARIA",
     "birthDate": "02/02/2006",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": true,
-    "fetchedAt": "2026-09-24T14:52:19.668Z"
+    "fetchedAt": "2026-11-29T16:52:01.419Z"
   },
   "44498": {
     "sidgadId": "44498",
-    "name": "SEGC- PARRA PORCUNA MIREIA",
+    "name": "PARRA PORCUNA MIREIA",
     "birthDate": "15/12/2006",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:19.794Z"
+    "fetchedAt": "2026-11-29T16:52:01.643Z"
   },
   "44499": {
     "sidgadId": "44499",
@@ -25817,27 +25833,27 @@
   },
   "44500": {
     "sidgadId": "44500",
-    "name": "SEGC- ENRIQUEZ BARRERO LAIA",
+    "name": "ENRIQUEZ BARRERO LAIA",
     "birthDate": "20/03/2006",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:19.918Z"
+    "fetchedAt": "2026-11-29T16:52:01.872Z"
   },
   "44507": {
     "sidgadId": "44507",
-    "name": "JUVA DE LA PRIETA RODRIGUEZ POL",
+    "name": "DE LA PRIETA RODRIGUEZ POL",
     "birthDate": "24/03/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:54.112Z"
+    "fetchedAt": "2026-11-29T16:52:02.095Z"
   },
   "44508": {
     "sidgadId": "44508",
-    "name": "TERC2 COSTA FERRER JORDI",
+    "name": "COSTA FERRER JORDI",
     "birthDate": "05/11/2007",
-    "registeredTeam": null,
+    "registeredTeam": "TERC2",
     "isGK": false,
-    "fetchedAt": "2026-10-17T19:01:24.981Z"
+    "fetchedAt": "2026-11-29T16:52:02.320Z"
   },
   "44511": {
     "sidgadId": "44511",
@@ -25849,11 +25865,11 @@
   },
   "44528": {
     "sidgadId": "44528",
-    "name": "JUNB ARNAU RUIZ MARTI",
+    "name": "ARNAU RUIZ MARTI",
     "birthDate": "28/04/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNB",
     "isGK": false,
-    "fetchedAt": "2026-10-01T16:59:18.739Z"
+    "fetchedAt": "2026-11-29T16:52:02.546Z"
   },
   "44536": {
     "sidgadId": "44536",
@@ -26033,11 +26049,11 @@
   },
   "44625": {
     "sidgadId": "44625",
-    "name": "JUNA CALVETE MARTÍNEZ OSCAR",
+    "name": "CALVETE MARTÍNEZ OSCAR",
     "birthDate": "26/08/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": true,
-    "fetchedAt": "2026-10-17T14:06:26.201Z"
+    "fetchedAt": "2026-11-29T16:52:02.771Z"
   },
   "44630": {
     "sidgadId": "44630",
@@ -26137,11 +26153,11 @@
   },
   "44680": {
     "sidgadId": "44680",
-    "name": "JUNU LARA CASOLIVE ORIOL",
+    "name": "LARA CASOLIVE ORIOL",
     "birthDate": "05/06/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-27T15:50:33.490Z"
+    "fetchedAt": "2026-11-29T16:52:02.996Z"
   },
   "44698": {
     "sidgadId": "44698",
@@ -26305,11 +26321,11 @@
   },
   "44845": {
     "sidgadId": "44845",
-    "name": "INFU( TELLA FERRÉ GEMMA",
+    "name": "TELLA FERRÉ GEMMA",
     "birthDate": "07/03/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVU(",
     "isGK": false,
-    "fetchedAt": "2026-09-25T15:08:25.977Z"
+    "fetchedAt": "2026-11-29T16:52:03.220Z"
   },
   "44846": {
     "sidgadId": "44846",
@@ -26609,11 +26625,11 @@
   },
   "45192": {
     "sidgadId": "45192",
-    "name": "JUNU COLOME OBREGON XAVI",
+    "name": "COLOME OBREGON XAVI",
     "birthDate": "30/12/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-25T12:57:15.268Z"
+    "fetchedAt": "2026-11-29T16:52:03.447Z"
   },
   "45205": {
     "sidgadId": "45205",
@@ -26793,11 +26809,11 @@
   },
   "45523": {
     "sidgadId": "45523",
-    "name": "INFA MENCIÓ SOLÉS MARC",
+    "name": "MENCIÓ SOLÉS MARC",
     "birthDate": "13/05/2012",
-    "registeredTeam": null,
+    "registeredTeam": "INFA",
     "isGK": true,
-    "fetchedAt": "2026-10-29T16:51:25.532Z"
+    "fetchedAt": "2026-11-29T16:52:03.670Z"
   },
   "45528": {
     "sidgadId": "45528",
@@ -27025,11 +27041,11 @@
   },
   "45845": {
     "sidgadId": "45845",
-    "name": "JUVB GARCIA-MORENO FERNANDEZ MARTIN",
+    "name": "GARCIA-MORENO FERNANDEZ MARTIN",
     "birthDate": "26/12/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNB",
     "isGK": false,
-    "fetchedAt": "2026-09-28T08:38:41.602Z"
+    "fetchedAt": "2026-11-29T16:52:03.893Z"
   },
   "45846": {
     "sidgadId": "45846",
@@ -27049,27 +27065,27 @@
   },
   "45849": {
     "sidgadId": "45849",
-    "name": "JUVB ROCA PALASI POL",
+    "name": "ROCA PALASI POL",
     "birthDate": "11/04/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNB",
     "isGK": false,
-    "fetchedAt": "2026-09-28T08:38:41.773Z"
+    "fetchedAt": "2026-11-29T16:52:04.117Z"
   },
   "45851": {
     "sidgadId": "45851",
-    "name": "JUVB MIRO ALONSO SERGI",
+    "name": "MIRO ALONSO SERGI",
     "birthDate": "17/11/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNB",
     "isGK": false,
-    "fetchedAt": "2026-09-28T08:38:41.953Z"
+    "fetchedAt": "2026-11-29T16:52:04.341Z"
   },
   "45866": {
     "sidgadId": "45866",
-    "name": "JUNU( VELO PONCE CARLA",
+    "name": "VELO PONCE CARLA",
     "birthDate": "08/04/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:20.675Z"
+    "fetchedAt": "2026-11-29T16:52:04.564Z"
   },
   "45879": {
     "sidgadId": "45879",
@@ -27417,11 +27433,11 @@
   },
   "47063": {
     "sidgadId": "47063",
-    "name": "JUNB TOMÀS RODRÍGUEZ GUILLEM",
+    "name": "TOMÀS RODRÍGUEZ GUILLEM",
     "birthDate": "20/02/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNB",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:52.972Z"
+    "fetchedAt": "2026-11-29T16:52:04.788Z"
   },
   "47072": {
     "sidgadId": "47072",
@@ -27585,11 +27601,11 @@
   },
   "47843": {
     "sidgadId": "47843",
-    "name": "JUVU TIBAU MASET LIAM",
+    "name": "TIBAU MASET LIAM",
     "birthDate": "19/06/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:56.248Z"
+    "fetchedAt": "2026-11-29T16:52:05.014Z"
   },
   "47851": {
     "sidgadId": "47851",
@@ -27609,11 +27625,11 @@
   },
   "47863": {
     "sidgadId": "47863",
-    "name": "JUVU CERVERA MAÑEZ ALEX",
+    "name": "CERVERA MAÑEZ ALEX",
     "birthDate": "06/08/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:56.421Z"
+    "fetchedAt": "2026-11-29T16:52:05.237Z"
   },
   "47891": {
     "sidgadId": "47891",
@@ -27977,11 +27993,11 @@
   },
   "48417": {
     "sidgadId": "48417",
-    "name": "JUNU MONTOYA POUS JAN",
+    "name": "MONTOYA POUS JAN",
     "birthDate": "17/04/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:53.561Z"
+    "fetchedAt": "2026-11-29T16:52:05.461Z"
   },
   "48418": {
     "sidgadId": "48418",
@@ -28369,11 +28385,11 @@
   },
   "48559": {
     "sidgadId": "48559",
-    "name": "JUNC COMPTE JOVELL GUIFRÉ",
+    "name": "COMPTE JOVELL GUIFRÉ",
     "birthDate": "26/12/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNC",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:54.348Z"
+    "fetchedAt": "2026-11-29T16:52:05.684Z"
   },
   "48565": {
     "sidgadId": "48565",
@@ -28761,11 +28777,11 @@
   },
   "48741": {
     "sidgadId": "48741",
-    "name": "JUNU MATEOS ARMENGOL PAU",
+    "name": "MATEOS ARMENGOL PAU",
     "birthDate": "01/04/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": true,
-    "fetchedAt": "2026-10-27T15:50:34.177Z"
+    "fetchedAt": "2026-11-29T16:52:05.908Z"
   },
   "48743": {
     "sidgadId": "48743",
@@ -28793,11 +28809,11 @@
   },
   "48761": {
     "sidgadId": "48761",
-    "name": "JUVU GALLEGO VAZQUEZ ALAN",
+    "name": "GALLEGO VAZQUEZ ALAN",
     "birthDate": "19/06/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVU",
     "isGK": false,
-    "fetchedAt": "2026-10-04T15:41:47.948Z"
+    "fetchedAt": "2026-11-29T16:52:06.132Z"
   },
   "48762": {
     "sidgadId": "48762",
@@ -28897,11 +28913,11 @@
   },
   "48858": {
     "sidgadId": "48858",
-    "name": "JUNC MOLET IZQUIERDO SERGI",
+    "name": "MOLET IZQUIERDO SERGI",
     "birthDate": "10/06/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNC",
     "isGK": true,
-    "fetchedAt": "2026-10-01T16:59:19.504Z"
+    "fetchedAt": "2026-11-29T16:52:06.355Z"
   },
   "48859": {
     "sidgadId": "48859",
@@ -28929,11 +28945,11 @@
   },
   "48868": {
     "sidgadId": "48868",
-    "name": "JUVA ARCE MORENO GERARD",
+    "name": "ARCE MORENO GERARD",
     "birthDate": "16/07/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-10-10T14:12:42.594Z"
+    "fetchedAt": "2026-11-29T16:52:06.580Z"
   },
   "48869": {
     "sidgadId": "48869",
@@ -28945,11 +28961,11 @@
   },
   "48872": {
     "sidgadId": "48872",
-    "name": "JUVA SALVADOR LOPEZ ALEIX",
+    "name": "SALVADOR LOPEZ ALEIX",
     "birthDate": "04/03/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:35.038Z"
+    "fetchedAt": "2026-11-29T16:52:06.806Z"
   },
   "48873": {
     "sidgadId": "48873",
@@ -29145,11 +29161,11 @@
   },
   "49018": {
     "sidgadId": "49018",
-    "name": "JUVU BOHORQUEZ LOZANO AIDAN",
+    "name": "BOHORQUEZ LOZANO AIDAN",
     "birthDate": "07/03/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVU",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:35.409Z"
+    "fetchedAt": "2026-11-29T16:52:07.030Z"
   },
   "49023": {
     "sidgadId": "49023",
@@ -29385,11 +29401,11 @@
   },
   "49161": {
     "sidgadId": "49161",
-    "name": "SEGC MONTANER ZOTES ÀLEX",
+    "name": "MONTANER ZOTES ÀLEX",
     "birthDate": "20/07/2006",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC",
     "isGK": false,
-    "fetchedAt": "2026-08-16T11:21:08.199Z"
+    "fetchedAt": "2026-11-29T16:52:07.254Z"
   },
   "49171": {
     "sidgadId": "49171",
@@ -29409,11 +29425,11 @@
   },
   "49175": {
     "sidgadId": "49175",
-    "name": "JUVU TERUEL BUISAN FERRAN",
+    "name": "TERUEL BUISAN FERRAN",
     "birthDate": "22/04/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-28T08:38:48.021Z"
+    "fetchedAt": "2026-11-29T16:52:07.478Z"
   },
   "49176": {
     "sidgadId": "49176",
@@ -29433,11 +29449,11 @@
   },
   "49179": {
     "sidgadId": "49179",
-    "name": "JUVU RIBAS SALES GABRIEL",
+    "name": "RIBAS SALES GABRIEL",
     "birthDate": "26/09/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-28T08:38:48.365Z"
+    "fetchedAt": "2026-11-29T16:52:07.704Z"
   },
   "49181": {
     "sidgadId": "49181",
@@ -29465,11 +29481,11 @@
   },
   "49213": {
     "sidgadId": "49213",
-    "name": "JUNB RAMIREZ MONTANERO GERARD",
+    "name": "RAMIREZ MONTANERO GERARD",
     "birthDate": "14/03/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNB",
     "isGK": false,
-    "fetchedAt": "2026-10-01T16:59:20.075Z"
+    "fetchedAt": "2026-11-29T16:52:07.930Z"
   },
   "49215": {
     "sidgadId": "49215",
@@ -29481,11 +29497,11 @@
   },
   "49217": {
     "sidgadId": "49217",
-    "name": "JUNC GILABERT GARCIA ALEX",
+    "name": "GILABERT GARCIA ALEX",
     "birthDate": "14/09/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNC",
     "isGK": false,
-    "fetchedAt": "2026-10-13T17:30:38.153Z"
+    "fetchedAt": "2026-11-29T16:52:08.155Z"
   },
   "49219": {
     "sidgadId": "49219",
@@ -29513,11 +29529,11 @@
   },
   "49251": {
     "sidgadId": "49251",
-    "name": "JUVU VILA GRACIA MARC",
+    "name": "VILA GRACIA MARC",
     "birthDate": "16/05/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-28T08:38:48.537Z"
+    "fetchedAt": "2026-11-29T16:52:08.379Z"
   },
   "49258": {
     "sidgadId": "49258",
@@ -29537,11 +29553,11 @@
   },
   "49260": {
     "sidgadId": "49260",
-    "name": "JUVD PORTET PALOMAS ARNAU",
+    "name": "PORTET PALOMAS ARNAU",
     "birthDate": "27/01/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:58.145Z"
+    "fetchedAt": "2026-11-29T16:52:08.604Z"
   },
   "49261": {
     "sidgadId": "49261",
@@ -29553,19 +29569,19 @@
   },
   "49263": {
     "sidgadId": "49263",
-    "name": "JUVB FUENTES CASADO ALEIX",
+    "name": "FUENTES CASADO ALEIX",
     "birthDate": "10/01/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:58.316Z"
+    "fetchedAt": "2026-11-29T16:52:08.828Z"
   },
   "49264": {
     "sidgadId": "49264",
-    "name": "JUVB VIERA MORENO MAX",
+    "name": "VIERA MORENO MAX",
     "birthDate": "19/07/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVB",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:36.522Z"
+    "fetchedAt": "2026-11-29T16:52:09.054Z"
   },
   "49268": {
     "sidgadId": "49268",
@@ -29609,19 +29625,19 @@
   },
   "49295": {
     "sidgadId": "49295",
-    "name": "JUVD MÚNERA BORRULL NIL",
+    "name": "MÚNERA BORRULL NIL",
     "birthDate": "03/10/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:58.487Z"
+    "fetchedAt": "2026-11-29T16:52:09.280Z"
   },
   "49296": {
     "sidgadId": "49296",
     "name": "POCH GARCIA ERIC",
     "birthDate": "16/07/2010",
-    "registeredTeam": "IHC",
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-10-28T16:34:38.951Z"
+    "fetchedAt": "2026-11-29T16:52:09.505Z"
   },
   "49302": {
     "sidgadId": "49302",
@@ -29753,11 +29769,11 @@
   },
   "49375": {
     "sidgadId": "49375",
-    "name": "JUVA PERACAULA ALMIRALL NIL",
+    "name": "PERACAULA ALMIRALL NIL",
     "birthDate": "28/03/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:59.199Z"
+    "fetchedAt": "2026-11-29T16:52:09.730Z"
   },
   "49376": {
     "sidgadId": "49376",
@@ -30033,11 +30049,11 @@
   },
   "49551": {
     "sidgadId": "49551",
-    "name": "JUVB ALARCÓN OLIVERAS ANDREU",
+    "name": "ALARCÓN OLIVERAS ANDREU",
     "birthDate": "24/07/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNB",
     "isGK": false,
-    "fetchedAt": "2026-09-28T08:38:50.249Z"
+    "fetchedAt": "2026-11-29T16:52:09.954Z"
   },
   "49560": {
     "sidgadId": "49560",
@@ -30073,19 +30089,19 @@
   },
   "49572": {
     "sidgadId": "49572",
-    "name": "JUVC ZANÓN MATARRODONA ALEIX",
+    "name": "ZANÓN MATARRODONA ALEIX",
     "birthDate": "10/04/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:59.717Z"
+    "fetchedAt": "2026-11-29T16:52:10.180Z"
   },
   "49575": {
     "sidgadId": "49575",
-    "name": "JUVU( CAÑABATE SIANÉS MARTINA",
+    "name": "CAÑABATE SIANÉS MARTINA",
     "birthDate": "24/09/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU(",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:23.506Z"
+    "fetchedAt": "2026-11-29T16:52:10.483Z"
   },
   "49578": {
     "sidgadId": "49578",
@@ -30097,11 +30113,11 @@
   },
   "49580": {
     "sidgadId": "49580",
-    "name": "JUVA AGÜERA BOZHIDAROVA ERIC",
+    "name": "AGÜERA BOZHIDAROVA ERIC",
     "birthDate": "07/05/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNA",
     "isGK": false,
-    "fetchedAt": "2026-09-13T22:10:23.606Z"
+    "fetchedAt": "2026-11-29T16:52:10.708Z"
   },
   "49584": {
     "sidgadId": "49584",
@@ -30113,11 +30129,11 @@
   },
   "49605": {
     "sidgadId": "49605",
-    "name": "JUVU SENDRA GRAU ALEIX",
+    "name": "SENDRA GRAU ALEIX",
     "birthDate": "14/06/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:32:59.891Z"
+    "fetchedAt": "2026-11-29T16:52:10.932Z"
   },
   "49612": {
     "sidgadId": "49612",
@@ -30265,11 +30281,11 @@
   },
   "49805": {
     "sidgadId": "49805",
-    "name": "INFA ESCOBAR ARRIETA PELAYO",
+    "name": "ESCOBAR ARRIETA PELAYO",
     "birthDate": "27/01/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": true,
-    "fetchedAt": "2026-09-26T19:33:30.150Z"
+    "fetchedAt": "2026-11-29T16:52:11.157Z"
   },
   "49825": {
     "sidgadId": "49825",
@@ -30353,11 +30369,11 @@
   },
   "49991": {
     "sidgadId": "49991",
-    "name": "JUVA MOLERO RODRIGUEZ VEGA",
+    "name": "MOLERO RODRIGUEZ VEGA",
     "birthDate": "29/09/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:23.762Z"
+    "fetchedAt": "2026-11-29T16:52:11.382Z"
   },
   "50003": {
     "sidgadId": "50003",
@@ -30417,11 +30433,11 @@
   },
   "50122": {
     "sidgadId": "50122",
-    "name": "JUVU SERRA  PINADELL ISAAC",
+    "name": "SERRA PINADELL ISAAC",
     "birthDate": "09/04/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-13T22:10:24.155Z"
+    "fetchedAt": "2026-11-29T16:52:11.607Z"
   },
   "50138": {
     "sidgadId": "50138",
@@ -30665,11 +30681,11 @@
   },
   "50453": {
     "sidgadId": "50453",
-    "name": "JUNU( ZAPATER TOMÁS PATRICIA",
+    "name": "ZAPATER TOMÁS PATRICIA",
     "birthDate": "29/08/2008",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:23.885Z"
+    "fetchedAt": "2026-11-29T16:52:11.832Z"
   },
   "50474": {
     "sidgadId": "50474",
@@ -30713,11 +30729,11 @@
   },
   "50499": {
     "sidgadId": "50499",
-    "name": "TERC MONÉS\tTRIBÓ MARTI",
+    "name": "MONÉS TRIBÓ MARTI",
     "birthDate": "19/11/2005",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": false,
-    "fetchedAt": "2026-10-27T15:50:34.699Z"
+    "fetchedAt": "2026-11-29T16:52:12.057Z"
   },
   "50698": {
     "sidgadId": "50698",
@@ -30753,11 +30769,11 @@
   },
   "51035": {
     "sidgadId": "51035",
-    "name": "ALEA ORTEGA ROMAN LUCAS",
+    "name": "ORTEGA ROMAN LUCAS",
     "birthDate": "22/05/2014",
-    "registeredTeam": null,
+    "registeredTeam": "ALEA",
     "isGK": false,
-    "fetchedAt": "2026-10-29T16:51:26.691Z"
+    "fetchedAt": "2026-11-29T16:52:12.281Z"
   },
   "51346": {
     "sidgadId": "51346",
@@ -30769,11 +30785,11 @@
   },
   "51347": {
     "sidgadId": "51347",
-    "name": "JUNU BANCELLS  ROCA LLUC",
+    "name": "BANCELLS ROCA LLUC",
     "birthDate": "31/08/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": true,
-    "fetchedAt": "2026-10-10T23:17:33.280Z"
+    "fetchedAt": "2026-11-29T16:52:12.505Z"
   },
   "51349": {
     "sidgadId": "51349",
@@ -30817,11 +30833,11 @@
   },
   "51394": {
     "sidgadId": "51394",
-    "name": "JUVC COLLADO CADENAS POL",
+    "name": "COLLADO CADENAS POL",
     "birthDate": "08/04/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": true,
-    "fetchedAt": "2026-09-27T13:33:00.234Z"
+    "fetchedAt": "2026-11-29T16:52:12.728Z"
   },
   "51417": {
     "sidgadId": "51417",
@@ -30937,11 +30953,11 @@
   },
   "51499": {
     "sidgadId": "51499",
-    "name": "INFA SERRA MESAS JOFRE",
+    "name": "SERRA MESAS JOFRE",
     "birthDate": "30/10/2012",
-    "registeredTeam": null,
+    "registeredTeam": "INFA",
     "isGK": false,
-    "fetchedAt": "2026-10-29T16:51:26.888Z"
+    "fetchedAt": "2026-11-29T16:52:12.953Z"
   },
   "51500": {
     "sidgadId": "51500",
@@ -31153,11 +31169,11 @@
   },
   "52253": {
     "sidgadId": "52253",
-    "name": "INFB CANALETA BASI MARÇAL",
+    "name": "CANALETA BASI MARÇAL",
     "birthDate": "10/09/2013",
-    "registeredTeam": null,
+    "registeredTeam": "INFB",
     "isGK": false,
-    "fetchedAt": "2026-10-29T16:51:27.275Z"
+    "fetchedAt": "2026-11-29T16:52:13.178Z"
   },
   "52254": {
     "sidgadId": "52254",
@@ -31209,11 +31225,11 @@
   },
   "52391": {
     "sidgadId": "52391",
-    "name": "JUVC TEIXÉ CLARENA CARME",
+    "name": "TEIXÉ CLARENA CARME",
     "birthDate": "17/03/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVC",
     "isGK": true,
-    "fetchedAt": "2026-10-16T14:43:38.451Z"
+    "fetchedAt": "2026-11-29T16:52:13.401Z"
   },
   "52414": {
     "sidgadId": "52414",
@@ -31281,11 +31297,11 @@
   },
   "52519": {
     "sidgadId": "52519",
-    "name": "INFA SURROCA PRADO NIL",
+    "name": "SURROCA PRADO NIL",
     "birthDate": "27/04/2012",
-    "registeredTeam": null,
+    "registeredTeam": "INFA",
     "isGK": false,
-    "fetchedAt": "2026-10-29T16:51:27.858Z"
+    "fetchedAt": "2026-11-29T16:52:13.625Z"
   },
   "52572": {
     "sidgadId": "52572",
@@ -31297,11 +31313,11 @@
   },
   "52573": {
     "sidgadId": "52573",
-    "name": "ALEA CASAS ORTIZ ALEX",
+    "name": "CASAS ORTIZ ALEX",
     "birthDate": "20/03/2014",
-    "registeredTeam": null,
+    "registeredTeam": "ALEA",
     "isGK": false,
-    "fetchedAt": "2026-10-29T16:51:28.128Z"
+    "fetchedAt": "2026-11-29T16:52:13.849Z"
   },
   "52583": {
     "sidgadId": "52583",
@@ -31417,11 +31433,11 @@
   },
   "53219": {
     "sidgadId": "53219",
-    "name": "TERC PANIAGUA\tNUÑEZ CARLES",
+    "name": "PANIAGUA NUÑEZ CARLES",
     "birthDate": "14/07/2007",
-    "registeredTeam": null,
+    "registeredTeam": "TERC",
     "isGK": false,
-    "fetchedAt": "2026-10-27T15:50:35.119Z"
+    "fetchedAt": "2026-11-29T16:52:14.073Z"
   },
   "53222": {
     "sidgadId": "53222",
@@ -31475,9 +31491,9 @@
     "sidgadId": "53253",
     "name": "ANDREO ALCOBA ADRIA",
     "birthDate": "23/06/2010",
-    "registeredTeam": "IHC",
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-10-28T16:34:39.555Z"
+    "fetchedAt": "2026-11-29T16:52:14.297Z"
   },
   "53254": {
     "sidgadId": "53254",
@@ -31601,11 +31617,11 @@
   },
   "53298": {
     "sidgadId": "53298",
-    "name": "INFA SAMPERA COMAS DAMIÀ",
+    "name": "SAMPERA COMAS DAMIÀ",
     "birthDate": "19/01/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-09-26T19:33:31.186Z"
+    "fetchedAt": "2026-11-29T16:52:14.520Z"
   },
   "53300": {
     "sidgadId": "53300",
@@ -31649,11 +31665,11 @@
   },
   "53312": {
     "sidgadId": "53312",
-    "name": "JUVU PELAEZ REIG ARNAU",
+    "name": "PELAEZ REIG ARNAU",
     "birthDate": "16/03/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVU",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:39.009Z"
+    "fetchedAt": "2026-11-29T16:52:14.744Z"
   },
   "53313": {
     "sidgadId": "53313",
@@ -31993,11 +32009,11 @@
   },
   "53402": {
     "sidgadId": "53402",
-    "name": "JUNU RAMON BERTOMEU MAX",
+    "name": "RAMON BERTOMEU MAX",
     "birthDate": "09/11/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T17:48:22.996Z"
+    "fetchedAt": "2026-11-29T16:52:14.967Z"
   },
   "53405": {
     "sidgadId": "53405",
@@ -32489,11 +32505,11 @@
   },
   "53617": {
     "sidgadId": "53617",
-    "name": "JUVC LLORACH URPI RAFA",
+    "name": "LLORACH URPI RAFA",
     "birthDate": "27/07/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVC",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:41.418Z"
+    "fetchedAt": "2026-11-29T16:52:15.193Z"
   },
   "53618": {
     "sidgadId": "53618",
@@ -32745,11 +32761,11 @@
   },
   "53740": {
     "sidgadId": "53740",
-    "name": "JUVC ELVIRA MARTÍNEZ ERIC",
+    "name": "ELVIRA MARTÍNEZ ERIC",
     "birthDate": "12/11/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVC",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:41.973Z"
+    "fetchedAt": "2026-11-29T16:52:15.416Z"
   },
   "53741": {
     "sidgadId": "53741",
@@ -32761,11 +32777,11 @@
   },
   "53742": {
     "sidgadId": "53742",
-    "name": "JUVB( PORRAS PETROVA GEORGINA",
+    "name": "PORRAS PETROVA GEORGINA",
     "birthDate": "22/12/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVB(",
     "isGK": true,
-    "fetchedAt": "2026-09-30T16:21:51.830Z"
+    "fetchedAt": "2026-11-29T16:52:15.642Z"
   },
   "53744": {
     "sidgadId": "53744",
@@ -32809,19 +32825,19 @@
   },
   "53770": {
     "sidgadId": "53770",
-    "name": "JUVC BONET RECIO TON",
+    "name": "BONET RECIO TON",
     "birthDate": "08/09/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVC",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:42.157Z"
+    "fetchedAt": "2026-11-29T16:52:15.865Z"
   },
   "53779": {
     "sidgadId": "53779",
     "name": "ROVIRA CASAS JULITA",
     "birthDate": "28/09/2010",
-    "registeredTeam": "CPV",
+    "registeredTeam": "JUVU(",
     "isGK": false,
-    "fetchedAt": "2026-09-19T12:17:11.566Z"
+    "fetchedAt": "2026-11-29T16:52:16.089Z"
   },
   "53780": {
     "sidgadId": "53780",
@@ -32873,11 +32889,11 @@
   },
   "53838": {
     "sidgadId": "53838",
-    "name": "SEGC- LOPEZ DE VIÑASPRE HIDALGO CARMEN",
+    "name": "LOPEZ DE VIÑASPRE HIDALGO CARMEN",
     "birthDate": "03/07/2007",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-10-08T17:20:25.157Z"
+    "fetchedAt": "2026-11-29T16:52:16.313Z"
   },
   "53843": {
     "sidgadId": "53843",
@@ -32945,11 +32961,11 @@
   },
   "53882": {
     "sidgadId": "53882",
-    "name": "JUVA CARRERA MONTENEGRO BIEL",
+    "name": "CARRERA MONTENEGRO BIEL",
     "birthDate": "15/12/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:42.898Z"
+    "fetchedAt": "2026-11-29T16:52:16.537Z"
   },
   "53886": {
     "sidgadId": "53886",
@@ -32961,11 +32977,11 @@
   },
   "53890": {
     "sidgadId": "53890",
-    "name": "INFU FERNANDEZ GUZMAN MARIA",
+    "name": "FERNANDEZ GUZMAN MARIA",
     "birthDate": "09/01/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVU(",
     "isGK": false,
-    "fetchedAt": "2026-09-27T19:59:09.695Z"
+    "fetchedAt": "2026-11-29T16:52:16.760Z"
   },
   "53891": {
     "sidgadId": "53891",
@@ -33049,19 +33065,19 @@
   },
   "53912": {
     "sidgadId": "53912",
-    "name": "JUVA BOIX COLOMÉ ALBERT",
+    "name": "BOIX COLOMÉ ALBERT",
     "birthDate": "26/04/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-10-27T15:50:35.291Z"
+    "fetchedAt": "2026-11-29T16:52:16.985Z"
   },
   "53915": {
     "sidgadId": "53915",
-    "name": "INFA MOYA GARRIGA JAN",
+    "name": "MOYA GARRIGA JAN",
     "birthDate": "10/11/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVB",
     "isGK": false,
-    "fetchedAt": "2026-09-26T19:33:31.875Z"
+    "fetchedAt": "2026-11-29T16:52:17.210Z"
   },
   "53921": {
     "sidgadId": "53921",
@@ -33081,27 +33097,27 @@
   },
   "53923": {
     "sidgadId": "53923",
-    "name": "INFA REBOLLO SABADELL ADRIÀ",
+    "name": "REBOLLO SABADELL ADRIÀ",
     "birthDate": "09/10/2012",
-    "registeredTeam": null,
+    "registeredTeam": "INFA",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:43.083Z"
+    "fetchedAt": "2026-11-29T16:52:17.434Z"
   },
   "53927": {
     "sidgadId": "53927",
-    "name": "JUVD SÁNCHEZ PAVÓN POL",
+    "name": "SÁNCHEZ PAVÓN POL",
     "birthDate": "02/07/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVD",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:43.268Z"
+    "fetchedAt": "2026-11-29T16:52:17.657Z"
   },
   "53928": {
     "sidgadId": "53928",
-    "name": "JUVB( MILLAN BLÁZQUEZ IRENE",
+    "name": "MILLAN BLÁZQUEZ IRENE",
     "birthDate": "28/07/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVB(",
     "isGK": false,
-    "fetchedAt": "2026-09-24T14:52:25.702Z"
+    "fetchedAt": "2026-11-29T16:52:17.883Z"
   },
   "53929": {
     "sidgadId": "53929",
@@ -33177,11 +33193,11 @@
   },
   "53952": {
     "sidgadId": "53952",
-    "name": "JUVU BESALÚ SKREBTSOV DANIL",
+    "name": "BESALÚ SKREBTSOV DANIL",
     "birthDate": "24/11/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVU",
     "isGK": false,
-    "fetchedAt": "2026-09-26T12:41:33.984Z"
+    "fetchedAt": "2026-11-29T16:52:18.106Z"
   },
   "53953": {
     "sidgadId": "53953",
@@ -33241,11 +33257,11 @@
   },
   "53981": {
     "sidgadId": "53981",
-    "name": "JUVB FUSTE ARUMI GIL",
+    "name": "FUSTE ARUMI GIL",
     "birthDate": "07/09/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVB",
     "isGK": false,
-    "fetchedAt": "2026-10-15T14:50:09.704Z"
+    "fetchedAt": "2026-11-29T16:52:18.332Z"
   },
   "53982": {
     "sidgadId": "53982",
@@ -33265,11 +33281,11 @@
   },
   "53987": {
     "sidgadId": "53987",
-    "name": "INFB BARCELO CULEBRAS JOFRE",
+    "name": "BARCELO CULEBRAS JOFRE",
     "birthDate": "07/07/2013",
-    "registeredTeam": null,
+    "registeredTeam": "INFB",
     "isGK": false,
-    "fetchedAt": "2026-10-29T16:51:29.378Z"
+    "fetchedAt": "2026-11-29T16:52:18.555Z"
   },
   "53999": {
     "sidgadId": "53999",
@@ -33305,11 +33321,11 @@
   },
   "54005": {
     "sidgadId": "54005",
-    "name": "JUVB DE BUSTOS RUIZ ARNAU",
+    "name": "DE BUSTOS RUIZ ARNAU",
     "birthDate": "28/04/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:33:01.355Z"
+    "fetchedAt": "2026-11-29T16:52:18.781Z"
   },
   "54013": {
     "sidgadId": "54013",
@@ -33353,19 +33369,19 @@
   },
   "54019": {
     "sidgadId": "54019",
-    "name": "JUVA CASTILLO VILLANUEVA ABEL",
+    "name": "CASTILLO VILLANUEVA ABEL",
     "birthDate": "11/05/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-10-27T15:50:35.804Z"
+    "fetchedAt": "2026-11-29T16:52:19.006Z"
   },
   "54020": {
     "sidgadId": "54020",
-    "name": "JUVB BACH SIMON FERRAN",
+    "name": "BACH SIMON FERRAN",
     "birthDate": "08/02/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-09-27T13:33:01.698Z"
+    "fetchedAt": "2026-11-29T16:52:19.230Z"
   },
   "54021": {
     "sidgadId": "54021",
@@ -33417,19 +33433,19 @@
   },
   "54036": {
     "sidgadId": "54036",
-    "name": "JUVC BALDRIS NIN OT",
+    "name": "BALDRIS NIN OT",
     "birthDate": "20/08/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVC",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:43.823Z"
+    "fetchedAt": "2026-11-29T16:52:19.452Z"
   },
   "54037": {
     "sidgadId": "54037",
-    "name": "JUVC PUJADAS POSTIGO BIEL",
+    "name": "PUJADAS POSTIGO BIEL",
     "birthDate": "06/10/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVC",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:30.343Z"
+    "fetchedAt": "2026-11-29T16:52:19.675Z"
   },
   "54040": {
     "sidgadId": "54040",
@@ -33449,11 +33465,11 @@
   },
   "54044": {
     "sidgadId": "54044",
-    "name": "JUVC MARTINEZ BELTRAN RICARD",
+    "name": "MARTINEZ BELTRAN RICARD",
     "birthDate": "03/03/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVC",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:44.194Z"
+    "fetchedAt": "2026-11-29T16:52:19.898Z"
   },
   "54046": {
     "sidgadId": "54046",
@@ -33497,11 +33513,11 @@
   },
   "54087": {
     "sidgadId": "54087",
-    "name": "ALEA CASANOVAS PASTELLS DÍDAC",
+    "name": "CASANOVAS PASTELLS DÍDAC",
     "birthDate": "17/06/2014",
-    "registeredTeam": null,
+    "registeredTeam": "ALEA",
     "isGK": false,
-    "fetchedAt": "2026-10-29T16:51:29.572Z"
+    "fetchedAt": "2026-11-29T16:52:20.123Z"
   },
   "54088": {
     "sidgadId": "54088",
@@ -33521,19 +33537,19 @@
   },
   "54103": {
     "sidgadId": "54103",
-    "name": "JUVU GUTIERREZ LLAURADÓ ORIOL",
+    "name": "GUTIERREZ LLAURADÓ ORIOL",
     "birthDate": "08/01/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVU",
     "isGK": false,
-    "fetchedAt": "2026-09-28T18:05:12.489Z"
+    "fetchedAt": "2026-11-29T16:52:20.348Z"
   },
   "54104": {
     "sidgadId": "54104",
-    "name": "JUVU GUTIERREZ LLAURADÓ BIEL",
+    "name": "GUTIERREZ LLAURADÓ BIEL",
     "birthDate": "08/01/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVU",
     "isGK": false,
-    "fetchedAt": "2026-09-28T18:05:12.680Z"
+    "fetchedAt": "2026-11-29T16:52:20.572Z"
   },
   "54105": {
     "sidgadId": "54105",
@@ -33553,35 +33569,35 @@
   },
   "54107": {
     "sidgadId": "54107",
-    "name": "JUVC SALA SALOMÓ PAU",
+    "name": "SALA SALOMÓ PAU",
     "birthDate": "30/06/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVC",
     "isGK": false,
-    "fetchedAt": "2026-10-10T14:12:45.666Z"
+    "fetchedAt": "2026-11-29T16:52:20.796Z"
   },
   "54109": {
     "sidgadId": "54109",
-    "name": "JUVC LLAURADO VARELA MAGI",
+    "name": "LLAURADO VARELA MAGI",
     "birthDate": "11/05/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVC",
     "isGK": false,
-    "fetchedAt": "2026-10-10T14:12:45.838Z"
+    "fetchedAt": "2026-11-29T16:52:21.021Z"
   },
   "54119": {
     "sidgadId": "54119",
-    "name": "JUVB GIRONÈS RAMOS MARCOS",
+    "name": "GIRONÈS RAMOS MARCOS",
     "birthDate": "03/10/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVB",
     "isGK": false,
-    "fetchedAt": "2026-10-10T14:12:46.007Z"
+    "fetchedAt": "2026-11-29T16:52:21.246Z"
   },
   "54148": {
     "sidgadId": "54148",
-    "name": "JUVA TOUS LÓPEZ PAU",
+    "name": "TOUS LÓPEZ PAU",
     "birthDate": "25/06/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": false,
-    "fetchedAt": "2026-09-06T21:59:36.090Z"
+    "fetchedAt": "2026-11-29T16:52:21.470Z"
   },
   "54149": {
     "sidgadId": "54149",
@@ -33705,19 +33721,19 @@
   },
   "54218": {
     "sidgadId": "54218",
-    "name": "INFA ANTAS BLAZQUEZ SIMÓ",
+    "name": "ANTAS BLAZQUEZ SIMÓ",
     "birthDate": "03/02/2013",
-    "registeredTeam": null,
+    "registeredTeam": "INFA",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:31.745Z"
+    "fetchedAt": "2026-11-29T16:52:21.693Z"
   },
   "54220": {
     "sidgadId": "54220",
-    "name": "ALEA HERNANDEZ COLOMER MIQUEL",
+    "name": "HERNANDEZ COLOMER MIQUEL",
     "birthDate": "11/05/2014",
-    "registeredTeam": null,
+    "registeredTeam": "ALEA",
     "isGK": false,
-    "fetchedAt": "2026-10-29T16:51:29.766Z"
+    "fetchedAt": "2026-11-29T16:52:21.917Z"
   },
   "54221": {
     "sidgadId": "54221",
@@ -33729,11 +33745,11 @@
   },
   "54223": {
     "sidgadId": "54223",
-    "name": "ALEA LINARES RODRIGUEZ SERGI",
+    "name": "LINARES RODRIGUEZ SERGI",
     "birthDate": "25/09/2014",
-    "registeredTeam": null,
+    "registeredTeam": "ALEA",
     "isGK": false,
-    "fetchedAt": "2026-10-29T16:51:29.959Z"
+    "fetchedAt": "2026-11-29T16:52:22.140Z"
   },
   "54225": {
     "sidgadId": "54225",
@@ -33769,11 +33785,11 @@
   },
   "54243": {
     "sidgadId": "54243",
-    "name": "INFA CLOFENT FRANCISCO OLEGUER",
+    "name": "CLOFENT FRANCISCO OLEGUER",
     "birthDate": "11/02/2012",
-    "registeredTeam": null,
+    "registeredTeam": "INFA",
     "isGK": false,
-    "fetchedAt": "2026-10-16T14:43:44.565Z"
+    "fetchedAt": "2026-11-29T16:52:22.364Z"
   },
   "54244": {
     "sidgadId": "54244",
@@ -33873,11 +33889,11 @@
   },
   "54302": {
     "sidgadId": "54302",
-    "name": "JUNC ARJONA NOGUERA IAN",
+    "name": "ARJONA NOGUERA IAN",
     "birthDate": "10/06/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNC",
     "isGK": false,
-    "fetchedAt": "2026-10-25T14:51:57.682Z"
+    "fetchedAt": "2026-11-29T16:52:22.588Z"
   },
   "54305": {
     "sidgadId": "54305",
@@ -33921,19 +33937,19 @@
   },
   "54311": {
     "sidgadId": "54311",
-    "name": "INFB PUIG PEREZ BIEL",
+    "name": "PUIG PEREZ BIEL",
     "birthDate": "08/12/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVB",
     "isGK": false,
-    "fetchedAt": "2026-09-27T19:59:10.556Z"
+    "fetchedAt": "2026-11-29T16:52:22.813Z"
   },
   "54313": {
     "sidgadId": "54313",
-    "name": "JUVB SANAHUJA SALVADÓ ADRIÀ",
+    "name": "SANAHUJA SALVADÓ ADRIÀ",
     "birthDate": "12/10/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUV-",
     "isGK": false,
-    "fetchedAt": "2026-09-28T18:05:14.036Z"
+    "fetchedAt": "2026-11-29T16:52:23.038Z"
   },
   "54314": {
     "sidgadId": "54314",
@@ -33993,11 +34009,11 @@
   },
   "54328": {
     "sidgadId": "54328",
-    "name": "JUVA FONSECA IZQUIERDO VICTOR",
+    "name": "FONSECA IZQUIERDO VICTOR",
     "birthDate": "05/05/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-10-10T20:28:10.008Z"
+    "fetchedAt": "2026-11-29T16:52:23.261Z"
   },
   "54329": {
     "sidgadId": "54329",
@@ -34009,11 +34025,11 @@
   },
   "54335": {
     "sidgadId": "54335",
-    "name": "JUVU LOPEZ QUEROL ARNAU",
+    "name": "LOPEZ QUEROL ARNAU",
     "birthDate": "08/10/2009",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU",
     "isGK": true,
-    "fetchedAt": "2026-09-28T08:38:57.860Z"
+    "fetchedAt": "2026-11-29T16:52:23.487Z"
   },
   "54339": {
     "sidgadId": "54339",
@@ -34033,11 +34049,11 @@
   },
   "54362": {
     "sidgadId": "54362",
-    "name": "JUVA MARCE SENTIS MARC",
+    "name": "MARCE SENTIS MARC",
     "birthDate": "12/06/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": true,
-    "fetchedAt": "2026-09-27T13:33:02.388Z"
+    "fetchedAt": "2026-11-29T16:52:23.711Z"
   },
   "54367": {
     "sidgadId": "54367",
@@ -34049,11 +34065,11 @@
   },
   "54372": {
     "sidgadId": "54372",
-    "name": "JUVB TURRION DE SIMON MARC",
+    "name": "TURRION DE SIMON MARC",
     "birthDate": "17/07/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVB",
     "isGK": true,
-    "fetchedAt": "2026-10-16T14:43:45.646Z"
+    "fetchedAt": "2026-11-29T16:52:23.935Z"
   },
   "54380": {
     "sidgadId": "54380",
@@ -34185,11 +34201,11 @@
   },
   "54486": {
     "sidgadId": "54486",
-    "name": "JUVU( GALLEGO IGLESIAS NOA",
+    "name": "GALLEGO IGLESIAS NOA",
     "birthDate": "29/06/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVU(",
     "isGK": false,
-    "fetchedAt": "2026-10-09T16:56:39.517Z"
+    "fetchedAt": "2026-11-29T16:52:24.158Z"
   },
   "54501": {
     "sidgadId": "54501",
@@ -34209,11 +34225,11 @@
   },
   "54508": {
     "sidgadId": "54508",
-    "name": "JUVU ADAM ORTIZ JAN",
+    "name": "ADAM ORTIZ JAN",
     "birthDate": "30/03/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVU",
     "isGK": false,
-    "fetchedAt": "2026-10-15T14:50:10.865Z"
+    "fetchedAt": "2026-11-29T16:52:24.381Z"
   },
   "54509": {
     "sidgadId": "54509",
@@ -34361,11 +34377,11 @@
   },
   "54597": {
     "sidgadId": "54597",
-    "name": "JUVU ASENSIO JO BIEL",
+    "name": "ASENSIO JO BIEL",
     "birthDate": "13/04/2010",
-    "registeredTeam": null,
+    "registeredTeam": "JUVA",
     "isGK": false,
-    "fetchedAt": "2026-09-26T12:41:34.341Z"
+    "fetchedAt": "2026-11-29T16:52:24.607Z"
   },
   "54604": {
     "sidgadId": "54604",
@@ -34473,11 +34489,11 @@
   },
   "54708": {
     "sidgadId": "54708",
-    "name": "INFA SANCHEZ SALVACHUA OIER",
+    "name": "SANCHEZ SALVACHUA OIER",
     "birthDate": "04/04/2011",
-    "registeredTeam": null,
+    "registeredTeam": "JUVB",
     "isGK": false,
-    "fetchedAt": "2026-09-26T19:33:32.391Z"
+    "fetchedAt": "2026-11-29T16:52:24.832Z"
   },
   "54739": {
     "sidgadId": "54739",
@@ -94685,6 +94701,306 @@
     "156403",
     "156409",
     "156406",
-    "156408"
+    "156408",
+    "146895",
+    "147473",
+    "147476",
+    "147659",
+    "148387",
+    "148388",
+    "154963",
+    "154967",
+    "155149",
+    "153197",
+    "153198",
+    "153437",
+    "153754",
+    "153846",
+    "154206",
+    "150933",
+    "150941",
+    "150940",
+    "150998",
+    "151054",
+    "151110",
+    "151164",
+    "151279",
+    "150786",
+    "150788",
+    "150880",
+    "150877",
+    "151332",
+    "151444",
+    "151501",
+    "151500",
+    "151613",
+    "151670",
+    "151726",
+    "151724",
+    "151780",
+    "151781",
+    "151837",
+    "150252",
+    "150321",
+    "150438",
+    "150436",
+    "150559",
+    "150560",
+    "150680",
+    "151894",
+    "151892",
+    "152007",
+    "152006",
+    "152061",
+    "152118",
+    "152117",
+    "152172",
+    "152229",
+    "152342",
+    "152398",
+    "149671",
+    "149670",
+    "149669",
+    "149763",
+    "149852",
+    "149932",
+    "149946",
+    "149944",
+    "150035",
+    "157927",
+    "157928",
+    "158015",
+    "158013",
+    "153106",
+    "153105",
+    "152481",
+    "152567",
+    "152622",
+    "152623",
+    "152625",
+    "152676",
+    "152732",
+    "152735",
+    "152789",
+    "152957",
+    "148854",
+    "148851",
+    "148943",
+    "148944",
+    "149036",
+    "149032",
+    "149034",
+    "149031",
+    "149126",
+    "149123",
+    "149214",
+    "149217",
+    "149310",
+    "149308",
+    "159223",
+    "159228",
+    "159224",
+    "149484",
+    "149490",
+    "159287",
+    "156136",
+    "158291",
+    "158296",
+    "158290",
+    "157029",
+    "157028",
+    "157033",
+    "159431",
+    "159435",
+    "159432",
+    "159427",
+    "159428",
+    "157241",
+    "158504",
+    "158499",
+    "158506",
+    "158507",
+    "157560",
+    "157562",
+    "157567",
+    "157559",
+    "158706",
+    "158705",
+    "158704",
+    "158703",
+    "158708",
+    "159738",
+    "159736",
+    "159748",
+    "159737",
+    "159741",
+    "159747",
+    "164856",
+    "164857",
+    "164860",
+    "154370",
+    "154369",
+    "154482",
+    "154481",
+    "154480",
+    "154537",
+    "154536",
+    "154592",
+    "154591",
+    "154745",
+    "154746",
+    "154862",
+    "155346",
+    "155586",
+    "155587",
+    "155667",
+    "155725",
+    "155780",
+    "155781",
+    "158078",
+    "158135",
+    "158191",
+    "156042",
+    "156043",
+    "156292",
+    "156297",
+    "156417",
+    "156415",
+    "156412",
+    "156418",
+    "156416",
+    "156414",
+    "156459",
+    "156462",
+    "156461",
+    "156463",
+    "156464",
+    "156474",
+    "156468",
+    "156470",
+    "156472",
+    "156471",
+    "156479",
+    "156475",
+    "156478",
+    "156481",
+    "156476",
+    "156484",
+    "156489",
+    "156490",
+    "156485",
+    "156487",
+    "156493",
+    "156496",
+    "156492",
+    "156491",
+    "156497",
+    "156501",
+    "156504",
+    "156505",
+    "156500",
+    "156502",
+    "156506",
+    "156512",
+    "156513",
+    "156507",
+    "156509",
+    "156508",
+    "156522",
+    "156516",
+    "156519",
+    "156521",
+    "156517",
+    "156527",
+    "156526",
+    "156524",
+    "156523",
+    "156529",
+    "156534",
+    "156535",
+    "156538",
+    "156532",
+    "156536",
+    "156600",
+    "156602",
+    "156601",
+    "156604",
+    "156605",
+    "156603",
+    "156609",
+    "156607",
+    "156608",
+    "156614",
+    "156613",
+    "156612",
+    "156617",
+    "156615",
+    "156616",
+    "156640",
+    "156656",
+    "156658",
+    "156657",
+    "156660",
+    "156659",
+    "156661",
+    "156635",
+    "156665",
+    "156664",
+    "156668",
+    "156669",
+    "156670",
+    "156671",
+    "156673",
+    "156672",
+    "156691",
+    "156699",
+    "156705",
+    "156712",
+    "156713",
+    "156714",
+    "156717",
+    "156716",
+    "156720",
+    "156726",
+    "156724",
+    "156729",
+    "156727",
+    "156768",
+    "156770",
+    "156769",
+    "156773",
+    "156772",
+    "156771",
+    "156775",
+    "156776",
+    "156777",
+    "156780",
+    "156782",
+    "156781",
+    "156785",
+    "156783",
+    "156784",
+    "161301",
+    "161340",
+    "161342",
+    "161337",
+    "161335",
+    "161343",
+    "161348",
+    "161350",
+    "161352",
+    "161345",
+    "161347",
+    "161351",
+    "161346",
+    "161357",
+    "161358",
+    "161353",
+    "161355",
+    "161361",
+    "161360",
+    "161363",
+    "161370",
+    "161362"
   ]
 }
