@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:39:10.212Z",
+  "generatedAt": "2026-12-03T12:22:15.895Z",
   "rulesVersion": "v1",
   "summary": {
     "competitions": 211,
@@ -3989,6 +3989,14 @@
         "competitionCanonicalId": "cmp_6823c274d4a6"
       },
       {
+        "canonicalId": "team_5ac3dad4108d",
+        "clubCanonicalId": "club_56d012fe8780",
+        "source": "jok",
+        "sourceId": "11169",
+        "sourceName": "BARÇA",
+        "competitionCanonicalId": "cmp_6823c274d4a6"
+      },
+      {
         "canonicalId": "team_0cfc755586c6",
         "clubCanonicalId": "club_60deb82038fd",
         "source": "jok",
@@ -4002,14 +4010,6 @@
         "source": "jok",
         "sourceId": "11244",
         "sourceName": "CE ARENYS DE MUNT SOLARTRADEX",
-        "competitionCanonicalId": "cmp_6823c274d4a6"
-      },
-      {
-        "canonicalId": "team_5ac3dad4108d",
-        "clubCanonicalId": "club_56d012fe8780",
-        "source": "jok",
-        "sourceId": "11169",
-        "sourceName": "BARÇA",
         "competitionCanonicalId": "cmp_6823c274d4a6"
       },
       {
@@ -4365,19 +4365,19 @@
         "competitionCanonicalId": "cmp_0f5ad22bc021"
       },
       {
-        "canonicalId": "team_bed4ff88f949",
-        "clubCanonicalId": "club_b523cc735bf9",
-        "source": "jok",
-        "sourceId": "12493",
-        "sourceName": "CLUB PATI CALAFELL",
-        "competitionCanonicalId": "cmp_0f5ad22bc021"
-      },
-      {
         "canonicalId": "team_ba305ab8c00d",
         "clubCanonicalId": "club_c06980d310b6",
         "source": "jok",
         "sourceId": "11587",
         "sourceName": "HCSENTMENAT",
+        "competitionCanonicalId": "cmp_0f5ad22bc021"
+      },
+      {
+        "canonicalId": "team_bed4ff88f949",
+        "clubCanonicalId": "club_b523cc735bf9",
+        "source": "jok",
+        "sourceId": "12493",
+        "sourceName": "CLUB PATI CALAFELL",
         "competitionCanonicalId": "cmp_0f5ad22bc021"
       },
       {
@@ -16013,19 +16013,19 @@
         "competitionCanonicalId": "cmp_50d3166cf4cf"
       },
       {
-        "canonicalId": "team_d57df4848aab",
-        "clubCanonicalId": "club_f84156c4f197",
-        "source": "jok",
-        "sourceId": null,
-        "sourceName": "GEIEG",
-        "competitionCanonicalId": "cmp_50d3166cf4cf"
-      },
-      {
         "canonicalId": "team_ed0c4904b059",
         "clubCanonicalId": "club_35fb23f91c41",
         "source": "jok",
         "sourceId": null,
         "sourceName": "CLUB HOQUEI PREMIA A",
+        "competitionCanonicalId": "cmp_50d3166cf4cf"
+      },
+      {
+        "canonicalId": "team_d57df4848aab",
+        "clubCanonicalId": "club_f84156c4f197",
+        "source": "jok",
+        "sourceId": null,
+        "sourceName": "GEIEG",
         "competitionCanonicalId": "cmp_50d3166cf4cf"
       },
       {
@@ -16085,19 +16085,19 @@
         "competitionCanonicalId": "cmp_f31ecb0b1875"
       },
       {
-        "canonicalId": "team_f8acef34497e",
-        "clubCanonicalId": "club_beeaf4175f3b",
-        "source": "jok",
-        "sourceId": null,
-        "sourceName": "CLUB PATÍ MALGRAT GRUP ESCOBAR A",
-        "competitionCanonicalId": "cmp_f31ecb0b1875"
-      },
-      {
         "canonicalId": "team_e8b378c3de97",
         "clubCanonicalId": "club_beeaf4175f3b",
         "source": "jok",
         "sourceId": null,
         "sourceName": "CLUB PATÍ MALGRAT GRUP ESCOBAR B",
+        "competitionCanonicalId": "cmp_f31ecb0b1875"
+      },
+      {
+        "canonicalId": "team_f8acef34497e",
+        "clubCanonicalId": "club_beeaf4175f3b",
+        "source": "jok",
+        "sourceId": null,
+        "sourceName": "CLUB PATÍ MALGRAT GRUP ESCOBAR A",
         "competitionCanonicalId": "cmp_f31ecb0b1875"
       },
       {
@@ -16881,6 +16881,15 @@
         "groupCanonicalId": "grp_aeaaf416f436"
       },
       {
+        "canonicalId": "team_5ac3dad4108d",
+        "clubCanonicalId": "club_56d012fe8780",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "BARÇA",
+        "competitionCanonicalId": "cmp_228cd19e9fee",
+        "groupCanonicalId": "grp_aeaaf416f436"
+      },
+      {
         "canonicalId": "team_0cfc755586c6",
         "clubCanonicalId": "club_60deb82038fd",
         "source": "fecapa",
@@ -16895,15 +16904,6 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CE ARENYS DE MUNT SOLARTRADEX",
-        "competitionCanonicalId": "cmp_228cd19e9fee",
-        "groupCanonicalId": "grp_aeaaf416f436"
-      },
-      {
-        "canonicalId": "team_5ac3dad4108d",
-        "clubCanonicalId": "club_56d012fe8780",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "BARÇA",
         "competitionCanonicalId": "cmp_228cd19e9fee",
         "groupCanonicalId": "grp_aeaaf416f436"
       },
@@ -17160,20 +17160,20 @@
         "groupCanonicalId": "grp_263ce0a7c76e"
       },
       {
-        "canonicalId": "team_bed4ff88f949",
-        "clubCanonicalId": "club_b523cc735bf9",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CLUB PATI CALAFELL",
-        "competitionCanonicalId": "cmp_12dd8957d454",
-        "groupCanonicalId": "grp_263ce0a7c76e"
-      },
-      {
         "canonicalId": "team_ba305ab8c00d",
         "clubCanonicalId": "club_c06980d310b6",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "HCSENTMENAT",
+        "competitionCanonicalId": "cmp_12dd8957d454",
+        "groupCanonicalId": "grp_263ce0a7c76e"
+      },
+      {
+        "canonicalId": "team_bed4ff88f949",
+        "clubCanonicalId": "club_b523cc735bf9",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CLUB PATI CALAFELL",
         "competitionCanonicalId": "cmp_12dd8957d454",
         "groupCanonicalId": "grp_263ce0a7c76e"
       },
@@ -30786,20 +30786,20 @@
         "groupCanonicalId": "grp_dc80833720f3"
       },
       {
-        "canonicalId": "team_d57df4848aab",
-        "clubCanonicalId": "club_f84156c4f197",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "GEIEG",
-        "competitionCanonicalId": "cmp_50d3166cf4cf",
-        "groupCanonicalId": "grp_dc80833720f3"
-      },
-      {
         "canonicalId": "team_ed0c4904b059",
         "clubCanonicalId": "club_35fb23f91c41",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB HOQUEI PREMIA A",
+        "competitionCanonicalId": "cmp_50d3166cf4cf",
+        "groupCanonicalId": "grp_dc80833720f3"
+      },
+      {
+        "canonicalId": "team_d57df4848aab",
+        "clubCanonicalId": "club_f84156c4f197",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "GEIEG",
         "competitionCanonicalId": "cmp_50d3166cf4cf",
         "groupCanonicalId": "grp_dc80833720f3"
       },
@@ -30867,20 +30867,20 @@
         "groupCanonicalId": "grp_5e4babf54fec"
       },
       {
-        "canonicalId": "team_f8acef34497e",
-        "clubCanonicalId": "club_beeaf4175f3b",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CLUB PATÍ MALGRAT GRUP ESCOBAR A",
-        "competitionCanonicalId": "cmp_f31ecb0b1875",
-        "groupCanonicalId": "grp_5e4babf54fec"
-      },
-      {
         "canonicalId": "team_e8b378c3de97",
         "clubCanonicalId": "club_beeaf4175f3b",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB PATÍ MALGRAT GRUP ESCOBAR B",
+        "competitionCanonicalId": "cmp_f31ecb0b1875",
+        "groupCanonicalId": "grp_5e4babf54fec"
+      },
+      {
+        "canonicalId": "team_f8acef34497e",
+        "clubCanonicalId": "club_beeaf4175f3b",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CLUB PATÍ MALGRAT GRUP ESCOBAR A",
         "competitionCanonicalId": "cmp_f31ecb0b1875",
         "groupCanonicalId": "grp_5e4babf54fec"
       },
@@ -31109,6 +31109,12 @@
         "sourceName": "UEH BARBERA"
       },
       {
+        "canonicalId": "club_56d012fe8780",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/234.png",
+        "sourceName": "BARCA"
+      },
+      {
         "canonicalId": "club_60deb82038fd",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/304.png",
@@ -31119,12 +31125,6 @@
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/232_1.png",
         "sourceName": "CE ARENYS DE MUNT SOLARTRADEX"
-      },
-      {
-        "canonicalId": "club_56d012fe8780",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/234.png",
-        "sourceName": "BARCA"
       },
       {
         "canonicalId": "club_02b6c367aada",
@@ -31343,16 +31343,16 @@
         "sourceName": "CLUB PATI RODA"
       },
       {
-        "canonicalId": "club_b523cc735bf9",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/322.png",
-        "sourceName": "CLUB PATI CALAFELL"
-      },
-      {
         "canonicalId": "club_c06980d310b6",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/292_1.png",
         "sourceName": "HCSENTMENAT"
+      },
+      {
+        "canonicalId": "club_b523cc735bf9",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/322.png",
+        "sourceName": "CLUB PATI CALAFELL"
       },
       {
         "canonicalId": "club_22fce501b176",
@@ -32669,6 +32669,12 @@
         "sourceName": "UEH BARBERA"
       },
       {
+        "canonicalId": "club_56d012fe8780",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "BARCA"
+      },
+      {
         "canonicalId": "club_60deb82038fd",
         "source": "fecapa",
         "sourceId": null,
@@ -32679,12 +32685,6 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CE ARENYS DE MUNT SOLARTRADEX"
-      },
-      {
-        "canonicalId": "club_56d012fe8780",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "BARCA"
       },
       {
         "canonicalId": "club_02b6c367aada",
@@ -32849,16 +32849,16 @@
         "sourceName": "CLUB PATI RODA"
       },
       {
-        "canonicalId": "club_b523cc735bf9",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CLUB PATI CALAFELL"
-      },
-      {
         "canonicalId": "club_c06980d310b6",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "HCSENTMENAT"
+      },
+      {
+        "canonicalId": "club_b523cc735bf9",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CLUB PATI CALAFELL"
       },
       {
         "canonicalId": "club_22fce501b176",
@@ -102398,7 +102398,7 @@
         "canonicalId": "acta_87efe7ec66f5",
         "source": "jok",
         "sourceId": "147213",
-        "sourceName": "vs",
+        "sourceName": "Hcsentmenat vs Ch Lloret Fitel Network",
         "compSourceId": "4867",
         "compName": "1ª CATALANA GRUP B (2026-27)"
       },
@@ -165750,7 +165750,7 @@
         "canonicalId": "acta_a95db9ac401e",
         "source": "jok",
         "sourceId": "152291",
-        "sourceName": "vs",
+        "sourceName": "Vicio Sant Cugat B vs Ch Mataró A",
         "compSourceId": "4924",
         "compName": "INFANTIL OR 8 (2026-27)"
       },
@@ -181022,7 +181022,7 @@
         "canonicalId": "acta_a43257dc06e3",
         "source": "jok",
         "sourceId": "146526",
-        "sourceName": "vs",
+        "sourceName": "Barça vs Joi Moner Sant Ramon",
         "compSourceId": "4864",
         "compName": "NACIONAL CATALANA MASCULINA (2026-27)"
       },
