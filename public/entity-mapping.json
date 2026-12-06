@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:16:26.092Z",
+  "generatedAt": "2026-12-06T21:42:39.911Z",
   "rulesVersion": "v1",
   "summary": {
     "competitions": 209,
@@ -4239,19 +4239,19 @@
         "competitionCanonicalId": "cmp_dc33e207f753"
       },
       {
-        "canonicalId": "team_30448f2833cb",
-        "clubCanonicalId": "club_66f4096b2eed",
-        "source": "jok",
-        "sourceId": "11844",
-        "sourceName": "CE TORRELAVIT FONT PACKAGING",
-        "competitionCanonicalId": "cmp_dc33e207f753"
-      },
-      {
         "canonicalId": "team_b62730cf815f",
         "clubCanonicalId": "club_28ac8b50657f",
         "source": "jok",
         "sourceId": "11556",
         "sourceName": "CLUB ESPORTS VENDRELL",
+        "competitionCanonicalId": "cmp_dc33e207f753"
+      },
+      {
+        "canonicalId": "team_30448f2833cb",
+        "clubCanonicalId": "club_66f4096b2eed",
+        "source": "jok",
+        "sourceId": "11844",
+        "sourceName": "CE TORRELAVIT FONT PACKAGING",
         "competitionCanonicalId": "cmp_dc33e207f753"
       },
       {
@@ -16942,20 +16942,20 @@
         "groupCanonicalId": "grp_0a6cfd8d1137"
       },
       {
-        "canonicalId": "team_30448f2833cb",
-        "clubCanonicalId": "club_66f4096b2eed",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CE TORRELAVIT FONT PACKAGING",
-        "competitionCanonicalId": "cmp_12dd8957d454",
-        "groupCanonicalId": "grp_0a6cfd8d1137"
-      },
-      {
         "canonicalId": "team_b62730cf815f",
         "clubCanonicalId": "club_28ac8b50657f",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB ESPORTS VENDRELL",
+        "competitionCanonicalId": "cmp_12dd8957d454",
+        "groupCanonicalId": "grp_0a6cfd8d1137"
+      },
+      {
+        "canonicalId": "team_30448f2833cb",
+        "clubCanonicalId": "club_66f4096b2eed",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CE TORRELAVIT FONT PACKAGING",
         "competitionCanonicalId": "cmp_12dd8957d454",
         "groupCanonicalId": "grp_0a6cfd8d1137"
       },
@@ -31185,16 +31185,16 @@
         "sourceName": "UNIO ESPORTIVA D HORTA"
       },
       {
-        "canonicalId": "club_66f4096b2eed",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/298_1.png",
-        "sourceName": "CE TORRELAVIT FONT PACKAGING"
-      },
-      {
         "canonicalId": "club_28ac8b50657f",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/332.png",
         "sourceName": "CLUB ESPORTS VENDRELL"
+      },
+      {
+        "canonicalId": "club_66f4096b2eed",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/298_1.png",
+        "sourceName": "CE TORRELAVIT FONT PACKAGING"
       },
       {
         "canonicalId": "club_9df98e8a3897",
@@ -32667,16 +32667,16 @@
         "sourceName": "UNIO ESPORTIVA D HORTA"
       },
       {
-        "canonicalId": "club_66f4096b2eed",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CE TORRELAVIT FONT PACKAGING"
-      },
-      {
         "canonicalId": "club_28ac8b50657f",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB ESPORTS VENDRELL"
+      },
+      {
+        "canonicalId": "club_66f4096b2eed",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CE TORRELAVIT FONT PACKAGING"
       },
       {
         "canonicalId": "club_9df98e8a3897",
@@ -99944,7 +99944,7 @@
         "canonicalId": "acta_be5d706ef5f4",
         "source": "jok",
         "sourceId": "146909",
-        "sourceName": "vs",
+        "sourceName": "Club Esports Vendrell vs Unió Esportiva Dhorta",
         "compSourceId": "4866",
         "compName": "1ª CATALANA GRUP A (2026-27)"
       },
@@ -170304,7 +170304,7 @@
         "canonicalId": "acta_88206da3821f",
         "source": "jok",
         "sourceId": "151058",
-        "sourceName": "vs",
+        "sourceName": "Reus Deportiu A A vs Igualada Hc B",
         "compSourceId": "4902",
         "compName": "JÚNIOR OR 3 (2026-27)"
       },
