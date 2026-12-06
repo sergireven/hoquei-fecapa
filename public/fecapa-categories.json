@@ -1,7 +1,7 @@
 {
   "ok": true,
   "source": "sidgad_api",
-  "fetchedAt": "2026-12-06T21:40:35.963Z",
+  "fetchedAt": "2026-12-06T23:06:36.037Z",
   "liveMode": true,
   "validate4452": false,
   "liveUsed": true,
@@ -42988,17 +42988,6 @@
               },
               {
                 "jornada": 10,
-                "home": "CH LES FRANQUESES",
-                "away": "CLUB PATÍ MALGRAT GRUP ESCOBAR",
-                "date": "12-12-2026",
-                "time": "10:00",
-                "homeScore": null,
-                "awayScore": null,
-                "played": false,
-                "source": "fecapa"
-              },
-              {
-                "jornada": 10,
                 "home": "CHP SANT FELIU",
                 "away": "CLUB PATÍ RODA",
                 "date": "12-12-2026",
@@ -43025,6 +43014,17 @@
                 "away": "CLUB HOQUEI SANTA PERPÈTUA",
                 "date": "13-12-2026",
                 "time": "16:30",
+                "homeScore": null,
+                "awayScore": null,
+                "played": false,
+                "source": "fecapa"
+              },
+              {
+                "jornada": 10,
+                "home": "CH LES FRANQUESES",
+                "away": "CLUB PATÍ MALGRAT GRUP ESCOBAR",
+                "date": "13-12-2026",
+                "time": "18:15",
                 "homeScore": null,
                 "awayScore": null,
                 "played": false,
@@ -89310,7 +89310,7 @@
                 "home": "CHP MCDONALD'S AMPOSTA",
                 "away": "IGUALADA HC E",
                 "date": "13-12-2026",
-                "time": "16:00",
+                "time": "12:30",
                 "homeScore": null,
                 "awayScore": null,
                 "played": false,
