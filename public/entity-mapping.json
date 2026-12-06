@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:59:36.667Z",
+  "generatedAt": "2026-12-06T19:16:26.092Z",
   "rulesVersion": "v1",
   "summary": {
     "competitions": 209,
@@ -4063,6 +4063,14 @@
         "competitionCanonicalId": "cmp_5c953462d235"
       },
       {
+        "canonicalId": "team_cbcf6b58d484",
+        "clubCanonicalId": "club_50fffcb1292c",
+        "source": "jok",
+        "sourceId": "12468",
+        "sourceName": "CLUB PATÍ VOLTREGÀ",
+        "competitionCanonicalId": "cmp_5c953462d235"
+      },
+      {
         "canonicalId": "team_3e8efb2a5a3b",
         "clubCanonicalId": "club_748dcaedf46a",
         "source": "jok",
@@ -4076,14 +4084,6 @@
         "source": "jok",
         "sourceId": "11974",
         "sourceName": "CH CALDES RECAM LÀSER",
-        "competitionCanonicalId": "cmp_5c953462d235"
-      },
-      {
-        "canonicalId": "team_cbcf6b58d484",
-        "clubCanonicalId": "club_50fffcb1292c",
-        "source": "jok",
-        "sourceId": "12468",
-        "sourceName": "CLUB PATÍ VOLTREGÀ",
         "competitionCanonicalId": "cmp_5c953462d235"
       },
       {
@@ -5495,6 +5495,14 @@
         "competitionCanonicalId": "cmp_bcd6984e8bf9"
       },
       {
+        "canonicalId": "team_c784455d25c7",
+        "clubCanonicalId": "club_e86290f47380",
+        "source": "jok",
+        "sourceId": "12291",
+        "sourceName": "VICIO PHC SANT CUGAT",
+        "competitionCanonicalId": "cmp_bcd6984e8bf9"
+      },
+      {
         "canonicalId": "team_eb80c0e1ee59",
         "clubCanonicalId": "club_a9e51cdef1a1",
         "source": "jok",
@@ -5508,14 +5516,6 @@
         "source": "jok",
         "sourceId": "12305",
         "sourceName": "CAMBRILS CH",
-        "competitionCanonicalId": "cmp_bcd6984e8bf9"
-      },
-      {
-        "canonicalId": "team_c784455d25c7",
-        "clubCanonicalId": "club_e86290f47380",
-        "source": "jok",
-        "sourceId": "12291",
-        "sourceName": "VICIO PHC SANT CUGAT",
         "competitionCanonicalId": "cmp_bcd6984e8bf9"
       },
       {
@@ -6111,19 +6111,19 @@
         "competitionCanonicalId": "cmp_1f28c898fd62"
       },
       {
-        "canonicalId": "team_2666888dc22c",
-        "clubCanonicalId": "club_c4a302c96af7",
-        "source": "jok",
-        "sourceId": "11519",
-        "sourceName": "OXFORD HC SALT A",
-        "competitionCanonicalId": "cmp_7b54695ad216"
-      },
-      {
         "canonicalId": "team_2ed53925bb5b",
         "clubCanonicalId": "club_f07db7532937",
         "source": "jok",
         "sourceId": "11956",
         "sourceName": "FENIE ENERGIA CERDANYOLA CCH B",
+        "competitionCanonicalId": "cmp_7b54695ad216"
+      },
+      {
+        "canonicalId": "team_2666888dc22c",
+        "clubCanonicalId": "club_c4a302c96af7",
+        "source": "jok",
+        "sourceId": "11519",
+        "sourceName": "OXFORD HC SALT A",
         "competitionCanonicalId": "cmp_7b54695ad216"
       },
       {
@@ -9783,19 +9783,19 @@
         "competitionCanonicalId": "cmp_906041754f3a"
       },
       {
-        "canonicalId": "team_0cfd70f0b201",
-        "clubCanonicalId": "club_f2b0cbf9a074",
-        "source": "jok",
-        "sourceId": "11348",
-        "sourceName": "FUTBOL CLUB MARTINENC  A",
-        "competitionCanonicalId": "cmp_906041754f3a"
-      },
-      {
         "canonicalId": "team_15283c1e2763",
         "clubCanonicalId": "club_b666bdcb2c7c",
         "source": "jok",
         "sourceId": "12343",
         "sourceName": "REUS DEPORTIU A A",
+        "competitionCanonicalId": "cmp_906041754f3a"
+      },
+      {
+        "canonicalId": "team_0cfd70f0b201",
+        "clubCanonicalId": "club_f2b0cbf9a074",
+        "source": "jok",
+        "sourceId": "11348",
+        "sourceName": "FUTBOL CLUB MARTINENC  A",
         "competitionCanonicalId": "cmp_906041754f3a"
       },
       {
@@ -17896,6 +17896,15 @@
         "groupCanonicalId": "grp_016de624a276"
       },
       {
+        "canonicalId": "team_c784455d25c7",
+        "clubCanonicalId": "club_e86290f47380",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "VICIO PHC SANT CUGAT",
+        "competitionCanonicalId": "cmp_54b4c1bca5ce",
+        "groupCanonicalId": "grp_016de624a276"
+      },
+      {
         "canonicalId": "team_eb80c0e1ee59",
         "clubCanonicalId": "club_a9e51cdef1a1",
         "source": "fecapa",
@@ -17910,15 +17919,6 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CAMBRILS CH",
-        "competitionCanonicalId": "cmp_54b4c1bca5ce",
-        "groupCanonicalId": "grp_016de624a276"
-      },
-      {
-        "canonicalId": "team_c784455d25c7",
-        "clubCanonicalId": "club_e86290f47380",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "VICIO PHC SANT CUGAT",
         "competitionCanonicalId": "cmp_54b4c1bca5ce",
         "groupCanonicalId": "grp_016de624a276"
       },
@@ -18472,6 +18472,15 @@
         "groupCanonicalId": "grp_cb3ef940d76f"
       },
       {
+        "canonicalId": "team_cbcf6b58d484",
+        "clubCanonicalId": "club_50fffcb1292c",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CLUB PATÍ VOLTREGÀ",
+        "competitionCanonicalId": "cmp_4907e7f675c1",
+        "groupCanonicalId": "grp_cb3ef940d76f"
+      },
+      {
         "canonicalId": "team_3e8efb2a5a3b",
         "clubCanonicalId": "club_748dcaedf46a",
         "source": "fecapa",
@@ -18486,15 +18495,6 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CH CALDES RECAM LÀSER",
-        "competitionCanonicalId": "cmp_4907e7f675c1",
-        "groupCanonicalId": "grp_cb3ef940d76f"
-      },
-      {
-        "canonicalId": "team_cbcf6b58d484",
-        "clubCanonicalId": "club_50fffcb1292c",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CLUB PATÍ VOLTREGÀ",
         "competitionCanonicalId": "cmp_4907e7f675c1",
         "groupCanonicalId": "grp_cb3ef940d76f"
       },
@@ -19174,20 +19174,20 @@
         "groupCanonicalId": "grp_25d6788ce063"
       },
       {
-        "canonicalId": "team_2666888dc22c",
-        "clubCanonicalId": "club_c4a302c96af7",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "OXFORD HC SALT A",
-        "competitionCanonicalId": "cmp_d7547f9b65d3",
-        "groupCanonicalId": "grp_f32cc0dd6a18"
-      },
-      {
         "canonicalId": "team_2ed53925bb5b",
         "clubCanonicalId": "club_f07db7532937",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "FENIE ENERGIA CERDANYOLA CCH B",
+        "competitionCanonicalId": "cmp_d7547f9b65d3",
+        "groupCanonicalId": "grp_f32cc0dd6a18"
+      },
+      {
+        "canonicalId": "team_2666888dc22c",
+        "clubCanonicalId": "club_c4a302c96af7",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "OXFORD HC SALT A",
         "competitionCanonicalId": "cmp_d7547f9b65d3",
         "groupCanonicalId": "grp_f32cc0dd6a18"
       },
@@ -23242,20 +23242,20 @@
         "groupCanonicalId": "grp_0681571a87d6"
       },
       {
-        "canonicalId": "team_0cfd70f0b201",
-        "clubCanonicalId": "club_f2b0cbf9a074",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "FUTBOL CLUB MARTINENC A",
-        "competitionCanonicalId": "cmp_80eaa59dcf1a",
-        "groupCanonicalId": "grp_0681571a87d6"
-      },
-      {
         "canonicalId": "team_15283c1e2763",
         "clubCanonicalId": "club_b666bdcb2c7c",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "REUS DEPORTIU A A",
+        "competitionCanonicalId": "cmp_80eaa59dcf1a",
+        "groupCanonicalId": "grp_0681571a87d6"
+      },
+      {
+        "canonicalId": "team_0cfd70f0b201",
+        "clubCanonicalId": "club_f2b0cbf9a074",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "FUTBOL CLUB MARTINENC A",
         "competitionCanonicalId": "cmp_80eaa59dcf1a",
         "groupCanonicalId": "grp_0681571a87d6"
       },
@@ -31077,16 +31077,16 @@
         "sourceName": "AMETLLER ORIGEN CP VILAFRANCA"
       },
       {
-        "canonicalId": "club_748dcaedf46a",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/692_2.png",
-        "sourceName": "PATI VIC"
-      },
-      {
         "canonicalId": "club_50fffcb1292c",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/304.png",
         "sourceName": "CLUB PATI VOLTREGA"
+      },
+      {
+        "canonicalId": "club_748dcaedf46a",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/692_2.png",
+        "sourceName": "PATI VIC"
       },
       {
         "canonicalId": "club_c4a302c96af7",
@@ -116992,7 +116992,7 @@
         "canonicalId": "acta_22ea2ae2dbb6",
         "source": "jok",
         "sourceId": "153444",
-        "sourceName": "vs",
+        "sourceName": "Club Pati Cubelles vs Vicio Phc Sant Cugat",
         "compSourceId": "4940",
         "compName": "3ª CATALANA GRUP B (2026-27)"
       },
@@ -149648,7 +149648,7 @@
         "canonicalId": "acta_56d35005fe26",
         "source": "jok",
         "sourceId": "158315",
-        "sourceName": "vs",
+        "sourceName": "Fenie Energia Cerdanyola Cch B vs Ch Olot",
         "compSourceId": "5000",
         "compName": "FEM 17 OR (2026-27)"
       },
@@ -164832,7 +164832,7 @@
         "canonicalId": "acta_0a57cde6421f",
         "source": "jok",
         "sourceId": "152179",
-        "sourceName": "vs",
+        "sourceName": "Reus Deportiu A A vs Futbol Club Martinenc A",
         "compSourceId": "4922",
         "compName": "INFANTIL OR 6 (2026-27)"
       },
@@ -171232,7 +171232,7 @@
         "canonicalId": "acta_eb0537d3fcca",
         "source": "jok",
         "sourceId": "151225",
-        "sourceName": "vs",
+        "sourceName": "Ch Juneda vs Ch Caldes Recam Làser B",
         "compSourceId": "4905",
         "compName": "JÚNIOR OR 6 (2026-27)"
       },
@@ -181288,7 +181288,7 @@
         "canonicalId": "acta_8fbb0b415c29",
         "source": "jok",
         "sourceId": "146651",
-        "sourceName": "vs",
+        "sourceName": "Club Patí Voltregà vs Igualada Femení Grupo Guzmán",
         "compSourceId": "4865",
         "compName": "NACIONAL CATALANA FEMENINA (2026-27)"
       },

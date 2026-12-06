@@ -2886,7 +2886,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-04-18",
-        "time": "18:00",
+        "time": "18:30",
         "played": false
       },
       {
@@ -7448,6 +7448,20 @@
       },
       {
         "pos": 2,
+        "team": "CLUB PATÍ VOLTREGÀ",
+        "teamId": null,
+        "pts": 23,
+        "pj": 11,
+        "pg": 7,
+        "pe": 2,
+        "pp": 2,
+        "gf": 46,
+        "gc": 17,
+        "gav": 29,
+        "pen": 0
+      },
+      {
+        "pos": 3,
         "team": "PATÍ VIC",
         "teamId": null,
         "pts": 22,
@@ -7461,7 +7475,7 @@
         "pen": 0
       },
       {
-        "pos": 3,
+        "pos": 4,
         "team": "CH CALDES RECAM LÀSER",
         "teamId": null,
         "pts": 22,
@@ -7472,20 +7486,6 @@
         "gf": 39,
         "gc": 32,
         "gav": 7,
-        "pen": 0
-      },
-      {
-        "pos": 4,
-        "team": "CLUB PATÍ VOLTREGÀ",
-        "teamId": null,
-        "pts": 20,
-        "pj": 10,
-        "pg": 6,
-        "pe": 2,
-        "pp": 2,
-        "gf": 42,
-        "gc": 15,
-        "gav": 27,
         "pen": 0
       },
       {
@@ -7591,13 +7591,13 @@
         "team": "IGUALADA FEMENÍ GRUPO GUZMÁN",
         "teamId": null,
         "pts": 12,
-        "pj": 10,
+        "pj": 11,
         "pg": 3,
         "pe": 3,
-        "pp": 4,
-        "gf": 23,
-        "gc": 28,
-        "gav": -5,
+        "pp": 5,
+        "gf": 25,
+        "gc": 32,
+        "gav": -7,
         "pen": 0
       },
       {
@@ -7675,6 +7675,20 @@
         },
         {
           "pos": 2,
+          "team": "CLUB PATÍ VOLTREGÀ",
+          "teamId": null,
+          "pts": 23,
+          "pj": 11,
+          "pg": 7,
+          "pe": 2,
+          "pp": 2,
+          "gf": 46,
+          "gc": 17,
+          "gav": 29,
+          "pen": 0
+        },
+        {
+          "pos": 3,
           "team": "PATÍ VIC",
           "teamId": null,
           "pts": 22,
@@ -7688,7 +7702,7 @@
           "pen": 0
         },
         {
-          "pos": 3,
+          "pos": 4,
           "team": "CH CALDES RECAM LÀSER",
           "teamId": null,
           "pts": 22,
@@ -7699,20 +7713,6 @@
           "gf": 39,
           "gc": 32,
           "gav": 7,
-          "pen": 0
-        },
-        {
-          "pos": 4,
-          "team": "CLUB PATÍ VOLTREGÀ",
-          "teamId": null,
-          "pts": 20,
-          "pj": 10,
-          "pg": 6,
-          "pe": 2,
-          "pp": 2,
-          "gf": 42,
-          "gc": 15,
-          "gav": 27,
           "pen": 0
         },
         {
@@ -7818,13 +7818,13 @@
           "team": "IGUALADA FEMENÍ GRUPO GUZMÁN",
           "teamId": null,
           "pts": 12,
-          "pj": 10,
+          "pj": 11,
           "pg": 3,
           "pe": 3,
-          "pp": 4,
-          "gf": 23,
-          "gc": 28,
-          "gav": -5,
+          "pp": 5,
+          "gf": 25,
+          "gc": 32,
+          "gav": -7,
           "pen": 0
         },
         {
@@ -7903,6 +7903,20 @@
         },
         {
           "pos": 2,
+          "team": "CLUB PATÍ VOLTREGÀ",
+          "teamId": null,
+          "pts": 23,
+          "pj": 11,
+          "pg": 7,
+          "pe": 2,
+          "pp": 2,
+          "gf": 46,
+          "gc": 17,
+          "gav": 29,
+          "pen": 0
+        },
+        {
+          "pos": 3,
           "team": "PATÍ VIC",
           "teamId": null,
           "pts": 22,
@@ -7916,7 +7930,7 @@
           "pen": 0
         },
         {
-          "pos": 3,
+          "pos": 4,
           "team": "CH CALDES RECAM LÀSER",
           "teamId": null,
           "pts": 22,
@@ -7927,20 +7941,6 @@
           "gf": 39,
           "gc": 32,
           "gav": 7,
-          "pen": 0
-        },
-        {
-          "pos": 4,
-          "team": "CLUB PATÍ VOLTREGÀ",
-          "teamId": null,
-          "pts": 20,
-          "pj": 10,
-          "pg": 6,
-          "pe": 2,
-          "pp": 2,
-          "gf": 42,
-          "gc": 15,
-          "gav": 27,
           "pen": 0
         },
         {
@@ -8046,13 +8046,13 @@
           "team": "IGUALADA FEMENÍ GRUPO GUZMÁN",
           "teamId": null,
           "pts": 12,
-          "pj": 10,
+          "pj": 11,
           "pg": 3,
           "pe": 3,
-          "pp": 4,
-          "gf": 23,
-          "gc": 28,
-          "gav": -5,
+          "pp": 5,
+          "gf": 25,
+          "gc": 32,
+          "gav": -7,
           "pen": 0
         },
         {
@@ -44861,11 +44861,11 @@
         "homeId": "12195",
         "away": "VICIO PHC SANT CUGAT",
         "awayId": "12291",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 1,
+        "awayScore": 6,
         "date": "2026-12-06",
         "time": "17:00",
-        "played": false
+        "played": true
       },
       {
         "idp": "153448",
@@ -55707,6 +55707,20 @@
       },
       {
         "pos": 6,
+        "team": "VICIO PHC SANT CUGAT",
+        "teamId": null,
+        "pts": 19,
+        "pj": 11,
+        "pg": 6,
+        "pe": 1,
+        "pp": 4,
+        "gf": 38,
+        "gc": 44,
+        "gav": -6,
+        "pen": 0
+      },
+      {
+        "pos": 7,
         "team": "CLUB PATÍ MONJOS A",
         "teamId": null,
         "pts": 18,
@@ -55720,7 +55734,7 @@
         "pen": 0
       },
       {
-        "pos": 7,
+        "pos": 8,
         "team": "CAMBRILS CH",
         "teamId": null,
         "pts": 18,
@@ -55731,20 +55745,6 @@
         "gf": 32,
         "gc": 29,
         "gav": 3,
-        "pen": 0
-      },
-      {
-        "pos": 8,
-        "team": "VICIO PHC SANT CUGAT",
-        "teamId": null,
-        "pts": 16,
-        "pj": 10,
-        "pg": 5,
-        "pe": 1,
-        "pp": 4,
-        "gf": 32,
-        "gc": 43,
-        "gav": -11,
         "pen": 0
       },
       {
@@ -55780,13 +55780,13 @@
         "team": "CLUB PATI CUBELLES",
         "teamId": null,
         "pts": 12,
-        "pj": 10,
+        "pj": 11,
         "pg": 4,
         "pe": 0,
-        "pp": 6,
-        "gf": 37,
-        "gc": 54,
-        "gav": -17,
+        "pp": 7,
+        "gf": 38,
+        "gc": 60,
+        "gav": -22,
         "pen": 0
       },
       {
@@ -56888,6 +56888,20 @@
         },
         {
           "pos": 6,
+          "team": "VICIO PHC SANT CUGAT",
+          "teamId": null,
+          "pts": 19,
+          "pj": 11,
+          "pg": 6,
+          "pe": 1,
+          "pp": 4,
+          "gf": 38,
+          "gc": 44,
+          "gav": -6,
+          "pen": 0
+        },
+        {
+          "pos": 7,
           "team": "CLUB PATÍ MONJOS A",
           "teamId": null,
           "pts": 18,
@@ -56901,7 +56915,7 @@
           "pen": 0
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "CAMBRILS CH",
           "teamId": null,
           "pts": 18,
@@ -56912,20 +56926,6 @@
           "gf": 32,
           "gc": 29,
           "gav": 3,
-          "pen": 0
-        },
-        {
-          "pos": 8,
-          "team": "VICIO PHC SANT CUGAT",
-          "teamId": null,
-          "pts": 16,
-          "pj": 10,
-          "pg": 5,
-          "pe": 1,
-          "pp": 4,
-          "gf": 32,
-          "gc": 43,
-          "gav": -11,
           "pen": 0
         },
         {
@@ -56961,13 +56961,13 @@
           "team": "CLUB PATI CUBELLES",
           "teamId": null,
           "pts": 12,
-          "pj": 10,
+          "pj": 11,
           "pg": 4,
           "pe": 0,
-          "pp": 6,
-          "gf": 37,
-          "gc": 54,
-          "gav": -17,
+          "pp": 7,
+          "gf": 38,
+          "gc": 60,
+          "gav": -22,
           "pen": 0
         },
         {
@@ -58078,6 +58078,20 @@
         },
         {
           "pos": 6,
+          "team": "VICIO PHC SANT CUGAT",
+          "teamId": null,
+          "pts": 19,
+          "pj": 11,
+          "pg": 6,
+          "pe": 1,
+          "pp": 4,
+          "gf": 38,
+          "gc": 44,
+          "gav": -6,
+          "pen": 0
+        },
+        {
+          "pos": 7,
           "team": "CLUB PATÍ MONJOS A",
           "teamId": null,
           "pts": 18,
@@ -58091,7 +58105,7 @@
           "pen": 0
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "CAMBRILS CH",
           "teamId": null,
           "pts": 18,
@@ -58102,20 +58116,6 @@
           "gf": 32,
           "gc": 29,
           "gav": 3,
-          "pen": 0
-        },
-        {
-          "pos": 8,
-          "team": "VICIO PHC SANT CUGAT",
-          "teamId": null,
-          "pts": 16,
-          "pj": 10,
-          "pg": 5,
-          "pe": 1,
-          "pp": 4,
-          "gf": 32,
-          "gc": 43,
-          "gav": -11,
           "pen": 0
         },
         {
@@ -58151,13 +58151,13 @@
           "team": "CLUB PATI CUBELLES",
           "teamId": null,
           "pts": 12,
-          "pj": 10,
+          "pj": 11,
           "pg": 4,
           "pe": 0,
-          "pp": 6,
-          "gf": 37,
-          "gc": 54,
-          "gav": -17,
+          "pp": 7,
+          "gf": 38,
+          "gc": 60,
+          "gav": -22,
           "pen": 0
         },
         {
@@ -62276,11 +62276,11 @@
         "homeId": "12485",
         "away": "CH CALDES RECAM LÀSER B",
         "awayId": "11979",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 1,
+        "awayScore": 10,
         "date": "2026-12-06",
         "time": "17:30",
-        "played": false
+        "played": true
       },
       {
         "idp": "151228",
@@ -63688,14 +63688,14 @@
         "pos": 3,
         "team": "CH CALDES RECAM LÀSER B",
         "teamId": null,
-        "pts": 10,
-        "pj": 7,
-        "pg": 3,
+        "pts": 13,
+        "pj": 8,
+        "pg": 4,
         "pe": 1,
         "pp": 3,
-        "gf": 28,
-        "gc": 23,
-        "gav": 5,
+        "gf": 38,
+        "gc": 24,
+        "gav": 14,
         "pen": 0
       },
       {
@@ -63717,13 +63717,13 @@
         "team": "CH JUNEDA",
         "teamId": null,
         "pts": 5,
-        "pj": 7,
+        "pj": 8,
         "pg": 1,
         "pe": 2,
-        "pp": 4,
-        "gf": 15,
-        "gc": 44,
-        "gav": -29,
+        "pp": 5,
+        "gf": 16,
+        "gc": 54,
+        "gav": -38,
         "pen": 0
       },
       {
@@ -64401,14 +64401,14 @@
           "pos": 3,
           "team": "CH CALDES RECAM LÀSER B",
           "teamId": null,
-          "pts": 10,
-          "pj": 7,
-          "pg": 3,
+          "pts": 13,
+          "pj": 8,
+          "pg": 4,
           "pe": 1,
           "pp": 3,
-          "gf": 28,
-          "gc": 23,
-          "gav": 5,
+          "gf": 38,
+          "gc": 24,
+          "gav": 14,
           "pen": 0
         },
         {
@@ -64430,13 +64430,13 @@
           "team": "CH JUNEDA",
           "teamId": null,
           "pts": 5,
-          "pj": 7,
+          "pj": 8,
           "pg": 1,
           "pe": 2,
-          "pp": 4,
-          "gf": 15,
-          "gc": 44,
-          "gav": -29,
+          "pp": 5,
+          "gf": 16,
+          "gc": 54,
+          "gav": -38,
           "pen": 0
         },
         {
@@ -65117,14 +65117,14 @@
           "pos": 3,
           "team": "CH CALDES RECAM LÀSER B",
           "teamId": null,
-          "pts": 10,
-          "pj": 7,
-          "pg": 3,
+          "pts": 13,
+          "pj": 8,
+          "pg": 4,
           "pe": 1,
           "pp": 3,
-          "gf": 28,
-          "gc": 23,
-          "gav": 5,
+          "gf": 38,
+          "gc": 24,
+          "gav": 14,
           "pen": 0
         },
         {
@@ -65146,13 +65146,13 @@
           "team": "CH JUNEDA",
           "teamId": null,
           "pts": 5,
-          "pj": 7,
+          "pj": 8,
           "pg": 1,
           "pe": 2,
-          "pp": 4,
-          "gf": 15,
-          "gc": 44,
-          "gav": -29,
+          "pp": 5,
+          "gf": 16,
+          "gc": 54,
+          "gav": -38,
           "pen": 0
         },
         {
@@ -73279,7 +73279,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2026-12-12",
-        "time": "18:00",
+        "time": "17:30",
         "played": false
       },
       {
@@ -89159,7 +89159,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2026-12-12",
-        "time": "19:45",
+        "time": "18:45",
         "played": false
       },
       {
@@ -90640,11 +90640,11 @@
         "homeId": "12343",
         "away": "FUTBOL CLUB MARTINENC A",
         "awayId": "11348",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 6,
+        "awayScore": 0,
         "date": "2026-12-06",
         "time": "17:30",
-        "played": false
+        "played": true
       },
       {
         "idp": "152178",
@@ -93982,30 +93982,30 @@
       },
       {
         "pos": 4,
-        "team": "FUTBOL CLUB MARTINENC A",
+        "team": "REUS DEPORTIU A A",
         "teamId": null,
-        "pts": 18,
-        "pj": 10,
+        "pts": 20,
+        "pj": 11,
         "pg": 6,
-        "pe": 0,
-        "pp": 4,
-        "gf": 38,
-        "gc": 18,
-        "gav": 20,
+        "pe": 2,
+        "pp": 3,
+        "gf": 45,
+        "gc": 26,
+        "gav": 19,
         "pen": 0
       },
       {
         "pos": 5,
-        "team": "REUS DEPORTIU A A",
+        "team": "FUTBOL CLUB MARTINENC A",
         "teamId": null,
-        "pts": 17,
-        "pj": 10,
-        "pg": 5,
-        "pe": 2,
-        "pp": 3,
-        "gf": 39,
-        "gc": 26,
-        "gav": 13,
+        "pts": 18,
+        "pj": 11,
+        "pg": 6,
+        "pe": 0,
+        "pp": 5,
+        "gf": 38,
+        "gc": 24,
+        "gav": 14,
         "pen": 0
       },
       {
@@ -95073,30 +95073,30 @@
         },
         {
           "pos": 4,
-          "team": "FUTBOL CLUB MARTINENC A",
+          "team": "REUS DEPORTIU A A",
           "teamId": null,
-          "pts": 18,
-          "pj": 10,
+          "pts": 20,
+          "pj": 11,
           "pg": 6,
-          "pe": 0,
-          "pp": 4,
-          "gf": 38,
-          "gc": 18,
-          "gav": 20,
+          "pe": 2,
+          "pp": 3,
+          "gf": 45,
+          "gc": 26,
+          "gav": 19,
           "pen": 0
         },
         {
           "pos": 5,
-          "team": "REUS DEPORTIU A A",
+          "team": "FUTBOL CLUB MARTINENC A",
           "teamId": null,
-          "pts": 17,
-          "pj": 10,
-          "pg": 5,
-          "pe": 2,
-          "pp": 3,
-          "gf": 39,
-          "gc": 26,
-          "gav": 13,
+          "pts": 18,
+          "pj": 11,
+          "pg": 6,
+          "pe": 0,
+          "pp": 5,
+          "gf": 38,
+          "gc": 24,
+          "gav": 14,
           "pen": 0
         },
         {
@@ -96173,30 +96173,30 @@
         },
         {
           "pos": 4,
-          "team": "FUTBOL CLUB MARTINENC A",
+          "team": "REUS DEPORTIU A A",
           "teamId": null,
-          "pts": 18,
-          "pj": 10,
+          "pts": 20,
+          "pj": 11,
           "pg": 6,
-          "pe": 0,
-          "pp": 4,
-          "gf": 38,
-          "gc": 18,
-          "gav": 20,
+          "pe": 2,
+          "pp": 3,
+          "gf": 45,
+          "gc": 26,
+          "gav": 19,
           "pen": 0
         },
         {
           "pos": 5,
-          "team": "REUS DEPORTIU A A",
+          "team": "FUTBOL CLUB MARTINENC A",
           "teamId": null,
-          "pts": 17,
-          "pj": 10,
-          "pg": 5,
-          "pe": 2,
-          "pp": 3,
-          "gf": 39,
-          "gc": 26,
-          "gav": 13,
+          "pts": 18,
+          "pj": 11,
+          "pg": 6,
+          "pe": 0,
+          "pp": 5,
+          "gf": 38,
+          "gc": 24,
+          "gav": 14,
           "pen": 0
         },
         {
@@ -97654,7 +97654,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2026-12-13",
-        "time": "17:30",
+        "time": "16:20",
         "played": false
       },
       {
@@ -114034,7 +114034,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2026-12-12",
-        "time": "11:15",
+        "time": "10:45",
         "played": false
       },
       {
@@ -138305,11 +138305,11 @@
         "homeId": "11956",
         "away": "CH OLOT",
         "awayId": "11849",
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 3,
+        "awayScore": 1,
         "date": "2026-12-06",
         "time": "17:00",
-        "played": false
+        "played": true
       },
       {
         "idp": "158312",
@@ -139841,6 +139841,20 @@
     "classification": [
       {
         "pos": 1,
+        "team": "FENIE ENERGIA CERDANYOLA CCH B",
+        "teamId": null,
+        "pts": 25,
+        "pj": 10,
+        "pg": 8,
+        "pe": 1,
+        "pp": 1,
+        "gf": 34,
+        "gc": 15,
+        "gav": 19,
+        "pen": 0
+      },
+      {
+        "pos": 2,
         "team": "OXFORD HC SALT A",
         "teamId": null,
         "pts": 22,
@@ -139851,20 +139865,6 @@
         "gf": 57,
         "gc": 17,
         "gav": 40,
-        "pen": 0
-      },
-      {
-        "pos": 2,
-        "team": "FENIE ENERGIA CERDANYOLA CCH B",
-        "teamId": null,
-        "pts": 22,
-        "pj": 9,
-        "pg": 7,
-        "pe": 1,
-        "pp": 1,
-        "gf": 31,
-        "gc": 14,
-        "gav": 17,
         "pen": 0
       },
       {
@@ -139956,13 +139956,13 @@
         "team": "CH OLOT",
         "teamId": null,
         "pts": 14,
-        "pj": 8,
+        "pj": 9,
         "pg": 4,
         "pe": 2,
-        "pp": 2,
-        "gf": 22,
-        "gc": 13,
-        "gav": 9,
+        "pp": 3,
+        "gf": 23,
+        "gc": 16,
+        "gav": 7,
         "pen": 0
       },
       {
@@ -140138,6 +140138,20 @@
       "5000": [
         {
           "pos": 1,
+          "team": "FENIE ENERGIA CERDANYOLA CCH B",
+          "teamId": null,
+          "pts": 25,
+          "pj": 10,
+          "pg": 8,
+          "pe": 1,
+          "pp": 1,
+          "gf": 34,
+          "gc": 15,
+          "gav": 19,
+          "pen": 0
+        },
+        {
+          "pos": 2,
           "team": "OXFORD HC SALT A",
           "teamId": null,
           "pts": 22,
@@ -140148,20 +140162,6 @@
           "gf": 57,
           "gc": 17,
           "gav": 40,
-          "pen": 0
-        },
-        {
-          "pos": 2,
-          "team": "FENIE ENERGIA CERDANYOLA CCH B",
-          "teamId": null,
-          "pts": 22,
-          "pj": 9,
-          "pg": 7,
-          "pe": 1,
-          "pp": 1,
-          "gf": 31,
-          "gc": 14,
-          "gav": 17,
           "pen": 0
         },
         {
@@ -140253,13 +140253,13 @@
           "team": "CH OLOT",
           "teamId": null,
           "pts": 14,
-          "pj": 8,
+          "pj": 9,
           "pg": 4,
           "pe": 2,
-          "pp": 2,
-          "gf": 22,
-          "gc": 13,
-          "gav": 9,
+          "pp": 3,
+          "gf": 23,
+          "gc": 16,
+          "gav": 7,
           "pen": 0
         },
         {
@@ -140436,6 +140436,20 @@
       "FEM 17 OR": [
         {
           "pos": 1,
+          "team": "FENIE ENERGIA CERDANYOLA CCH B",
+          "teamId": null,
+          "pts": 25,
+          "pj": 10,
+          "pg": 8,
+          "pe": 1,
+          "pp": 1,
+          "gf": 34,
+          "gc": 15,
+          "gav": 19,
+          "pen": 0
+        },
+        {
+          "pos": 2,
           "team": "OXFORD HC SALT A",
           "teamId": null,
           "pts": 22,
@@ -140446,20 +140460,6 @@
           "gf": 57,
           "gc": 17,
           "gav": 40,
-          "pen": 0
-        },
-        {
-          "pos": 2,
-          "team": "FENIE ENERGIA CERDANYOLA CCH B",
-          "teamId": null,
-          "pts": 22,
-          "pj": 9,
-          "pg": 7,
-          "pe": 1,
-          "pp": 1,
-          "gf": 31,
-          "gc": 14,
-          "gav": 17,
           "pen": 0
         },
         {
@@ -140551,13 +140551,13 @@
           "team": "CH OLOT",
           "teamId": null,
           "pts": 14,
-          "pj": 8,
+          "pj": 9,
           "pg": 4,
           "pe": 2,
-          "pp": 2,
-          "gf": 22,
-          "gc": 13,
-          "gav": 9,
+          "pp": 3,
+          "gf": 23,
+          "gc": 16,
+          "gav": 7,
           "pen": 0
         },
         {
