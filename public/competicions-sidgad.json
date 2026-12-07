@@ -2722,20 +2722,6 @@
         "played": false
       },
       {
-        "idp": "146520",
-        "idc": "4864",
-        "jornada": 25,
-        "home": "CLUB HOQUEI CADÍ",
-        "homeId": "11630",
-        "away": "VICIO PHC SANT CUGAT",
-        "awayId": "12570",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-04-10",
-        "time": "19:45",
-        "played": false
-      },
-      {
         "idp": "146521",
         "idc": "4864",
         "jornada": 25,
@@ -2775,6 +2761,20 @@
         "awayScore": null,
         "date": "2027-04-11",
         "time": "12:45",
+        "played": false
+      },
+      {
+        "idp": "146520",
+        "idc": "4864",
+        "jornada": 25,
+        "home": "CLUB HOQUEI CADÍ",
+        "homeId": "11630",
+        "away": "VICIO PHC SANT CUGAT",
+        "awayId": "12570",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-04-11",
+        "time": "13:00",
         "played": false
       },
       {
@@ -3212,20 +3212,6 @@
         "played": false
       },
       {
-        "idp": "146552",
-        "idc": "4864",
-        "jornada": 29,
-        "home": "JOIERIA MONER SANT RAMON",
-        "homeId": "11816",
-        "away": "UEH BARBERÀ",
-        "awayId": "11561",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-05-16",
-        "time": "18:00",
-        "played": false
-      },
-      {
         "idp": "146551",
         "idc": "4864",
         "jornada": 29,
@@ -3237,6 +3223,20 @@
         "awayScore": null,
         "date": "2027-05-16",
         "time": "18:15",
+        "played": false
+      },
+      {
+        "idp": "146552",
+        "idc": "4864",
+        "jornada": 29,
+        "home": "JOIERIA MONER SANT RAMON",
+        "homeId": "11816",
+        "away": "UEH BARBERÀ",
+        "awayId": "11561",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-05-16",
+        "time": "18:30",
         "played": false
       },
       {
@@ -14067,8 +14067,8 @@
         "awayId": "11975",
         "homeScore": null,
         "awayScore": null,
-        "date": "2027-01-09",
-        "time": "21:00",
+        "date": "2027-01-10",
+        "time": "12:30",
         "played": false
       },
       {
@@ -26926,20 +26926,6 @@
         "played": false
       },
       {
-        "idp": "147966",
-        "idc": "4871",
-        "jornada": 14,
-        "home": "ELECTRO AD CP MASQUEFA",
-        "homeId": "11256",
-        "away": "LLISTA-BELL-LLOC",
-        "awayId": "12253",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-22",
-        "time": "20:00",
-        "played": false
-      },
-      {
         "idp": "148058",
         "idc": "4871",
         "jornada": 14,
@@ -26965,6 +26951,20 @@
         "awayScore": null,
         "date": "2027-01-23",
         "time": "19:45",
+        "played": false
+      },
+      {
+        "idp": "147966",
+        "idc": "4871",
+        "jornada": 14,
+        "home": "ELECTRO AD CP MASQUEFA",
+        "homeId": "11256",
+        "away": "LLISTA-BELL-LLOC",
+        "awayId": "12253",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-23",
+        "time": "20:00",
         "played": false
       },
       {
@@ -29110,20 +29110,6 @@
         "played": false
       },
       {
-        "idp": "148222",
-        "idc": "4872",
-        "jornada": 12,
-        "home": "CLUB PATÍ MALGRAT GRUP ESCOBAR",
-        "homeId": "11785",
-        "away": "CP JONQUERENC",
-        "awayId": "11123",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-09",
-        "time": "19:45",
-        "played": false
-      },
-      {
         "idp": "148224",
         "idc": "4872",
         "jornada": 12,
@@ -29177,6 +29163,20 @@
         "awayScore": null,
         "date": "2027-01-10",
         "time": "12:00",
+        "played": false
+      },
+      {
+        "idp": "148222",
+        "idc": "4872",
+        "jornada": 12,
+        "home": "CLUB PATÍ MALGRAT GRUP ESCOBAR",
+        "homeId": "11785",
+        "away": "CP JONQUERENC",
+        "awayId": "11123",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-10",
+        "time": "12:45",
         "played": false
       },
       {
@@ -45176,20 +45176,6 @@
         "played": false
       },
       {
-        "idp": "153470",
-        "idc": "4940",
-        "jornada": 14,
-        "home": "RIBES CP A A",
-        "homeId": "12015",
-        "away": "CLUB PATI CUBELLES",
-        "awayId": "12195",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-10",
-        "time": "18:30",
-        "played": false
-      },
-      {
         "idp": "153469",
         "idc": "4940",
         "jornada": 14,
@@ -45201,6 +45187,20 @@
         "awayScore": null,
         "date": "2027-01-10",
         "time": "19:00",
+        "played": false
+      },
+      {
+        "idp": "153470",
+        "idc": "4940",
+        "jornada": 14,
+        "home": "RIBES CP A A",
+        "homeId": "12015",
+        "away": "CLUB PATI CUBELLES",
+        "awayId": "12195",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-10",
+        "time": "19:30",
         "played": false
       },
       {
@@ -45368,7 +45368,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-23",
-        "time": "16:00",
+        "time": "16:15",
         "played": false
       },
       {
@@ -46404,7 +46404,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-04-11",
-        "time": "17:00",
+        "time": "15:00",
         "played": false
       },
       {
@@ -49824,20 +49824,6 @@
         "played": false
       },
       {
-        "idp": "153850",
-        "idc": "4942",
-        "jornada": 10,
-        "home": "SHUM ALEA",
-        "homeId": "12279",
-        "away": "CHAM MARISTES-SAGRERENC",
-        "awayId": "12456",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2026-12-13",
-        "time": "12:30",
-        "played": false
-      },
-      {
         "idp": "153854",
         "idc": "4942",
         "jornada": 10,
@@ -49849,6 +49835,20 @@
         "awayScore": null,
         "date": "2026-12-13",
         "time": "12:30",
+        "played": false
+      },
+      {
+        "idp": "153850",
+        "idc": "4942",
+        "jornada": 10,
+        "home": "SHUM ALEA",
+        "homeId": "12279",
+        "away": "CHAM MARISTES-SAGRERENC",
+        "awayId": "12456",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2026-12-13",
+        "time": "13:30",
         "played": false
       },
       {
@@ -51812,6 +51812,20 @@
         "played": false
       },
       {
+        "idp": "154032",
+        "idc": "4943",
+        "jornada": 10,
+        "home": "IGUALADA HC B",
+        "homeId": "12080",
+        "away": "CLUB PATÍ MONJOS B",
+        "awayId": "11361",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2026-12-11",
+        "time": "21:35",
+        "played": false
+      },
+      {
         "idp": "154035",
         "idc": "4943",
         "jornada": 10,
@@ -51837,20 +51851,6 @@
         "awayScore": null,
         "date": "2026-12-12",
         "time": "19:30",
-        "played": false
-      },
-      {
-        "idp": "154032",
-        "idc": "4943",
-        "jornada": 10,
-        "home": "IGUALADA HC B",
-        "homeId": "12080",
-        "away": "CLUB PATÍ MONJOS B",
-        "awayId": "11361",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2026-12-12",
-        "time": "20:00",
         "played": false
       },
       {
@@ -52134,20 +52134,6 @@
         "played": false
       },
       {
-        "idp": "153970",
-        "idc": "4943",
-        "jornada": 14,
-        "home": "CP MASQUEFA",
-        "homeId": "11257",
-        "away": "HC VALLS",
-        "awayId": "12065",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-22",
-        "time": "21:55",
-        "played": false
-      },
-      {
         "idp": "153969",
         "idc": "4943",
         "jornada": 14,
@@ -52187,6 +52173,20 @@
         "awayScore": null,
         "date": "2027-01-23",
         "time": "17:30",
+        "played": false
+      },
+      {
+        "idp": "153970",
+        "idc": "4943",
+        "jornada": 14,
+        "home": "CP MASQUEFA",
+        "homeId": "11257",
+        "away": "HC VALLS",
+        "awayId": "12065",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-23",
+        "time": "18:30",
         "played": false
       },
       {
@@ -54174,7 +54174,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-09",
-        "time": "18:30",
+        "time": "17:00",
         "played": false
       },
       {
@@ -61299,7 +61299,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2026-12-19",
-        "time": "19:45",
+        "time": "13:15",
         "played": false
       },
       {
@@ -66198,20 +66198,6 @@
         "played": true
       },
       {
-        "idp": "150794",
-        "idc": "4898",
-        "jornada": 11,
-        "home": "JOIERIA MONER SANT RAMON",
-        "homeId": "12149",
-        "away": "CEH OLÍMPIC REUS A",
-        "awayId": "12447",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2026-12-12",
-        "time": "13:30",
-        "played": false
-      },
-      {
         "idp": "150793",
         "idc": "4898",
         "jornada": 11,
@@ -66279,6 +66265,20 @@
         "awayScore": null,
         "date": "2026-12-13",
         "time": "12:30",
+        "played": false
+      },
+      {
+        "idp": "150794",
+        "idc": "4898",
+        "jornada": 11,
+        "home": "JOIERIA MONER SANT RAMON",
+        "homeId": "12149",
+        "away": "CEH OLÍMPIC REUS A",
+        "awayId": "12447",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2026-12-13",
+        "time": "19:15",
         "played": false
       },
       {
@@ -67496,7 +67496,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-09",
-        "time": "17:00",
+        "time": "15:15",
         "played": false
       },
       {
@@ -72775,7 +72775,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-09",
-        "time": "19:00",
+        "time": "18:00",
         "played": false
       },
       {
@@ -89242,8 +89242,8 @@
         "awayId": "11302",
         "homeScore": null,
         "awayScore": null,
-        "date": "2027-01-09",
-        "time": "18:15",
+        "date": "2027-01-10",
+        "time": "11:15",
         "played": false
       },
       {
@@ -101280,7 +101280,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-10",
-        "time": "15:00",
+        "time": "17:00",
         "played": false
       },
       {
@@ -103580,6 +103580,20 @@
         "played": false
       },
       {
+        "idp": "157945",
+        "idc": "4991",
+        "jornada": 13,
+        "home": "HOQUEI CASAL ESPLUGA",
+        "homeId": "11769",
+        "away": "CLUB PATI CALAFELL B",
+        "awayId": "12519",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-09",
+        "time": "17:45",
+        "played": false
+      },
+      {
         "idp": "157944",
         "idc": "4991",
         "jornada": 13,
@@ -103633,20 +103647,6 @@
         "awayScore": null,
         "date": "2027-01-10",
         "time": "15:45",
-        "played": false
-      },
-      {
-        "idp": "157945",
-        "idc": "4991",
-        "jornada": 13,
-        "home": "HOQUEI CASAL ESPLUGA",
-        "homeId": "11769",
-        "away": "CLUB PATI CALAFELL B",
-        "awayId": "12519",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-10",
-        "time": "17:15",
         "played": false
       },
       {
@@ -104892,7 +104892,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-09",
-        "time": "17:45",
+        "time": "16:30",
         "played": false
       },
       {
@@ -114164,6 +114164,20 @@
         "played": false
       },
       {
+        "idp": "152751",
+        "idc": "4932",
+        "jornada": 14,
+        "home": "CP RIUDOMS B",
+        "homeId": "12560",
+        "away": "OXFORD HC SALT A",
+        "awayId": "11516",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-09",
+        "time": "17:15",
+        "played": false
+      },
+      {
         "idp": "152748",
         "idc": "4932",
         "jornada": 14,
@@ -114175,20 +114189,6 @@
         "awayScore": null,
         "date": "2027-01-10",
         "time": "10:00",
-        "played": false
-      },
-      {
-        "idp": "152751",
-        "idc": "4932",
-        "jornada": 14,
-        "home": "CP RIUDOMS B",
-        "homeId": "12560",
-        "away": "OXFORD HC SALT A",
-        "awayId": "11516",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-10",
-        "time": "19:00",
         "played": false
       },
       {
@@ -115476,7 +115476,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2026-12-13",
-        "time": "11:30",
+        "time": "13:00",
         "played": false
       },
       {
@@ -123261,20 +123261,6 @@
         "played": true
       },
       {
-        "idp": "149040",
-        "idc": "4880",
-        "jornada": 11,
-        "home": "CH LES FRANQUESES B",
-        "homeId": "11627",
-        "away": "CLUB HOQUEI MOLINS DE REI A A",
-        "awayId": "12110",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2026-12-12",
-        "time": "10:00",
-        "played": false
-      },
-      {
         "idp": "149038",
         "idc": "4880",
         "jornada": 11,
@@ -123356,6 +123342,20 @@
         "awayScore": null,
         "date": "2026-12-13",
         "time": "10:00",
+        "played": false
+      },
+      {
+        "idp": "149040",
+        "idc": "4880",
+        "jornada": 11,
+        "home": "CH LES FRANQUESES B",
+        "homeId": "11627",
+        "away": "CLUB HOQUEI MOLINS DE REI A A",
+        "awayId": "12110",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2026-12-13",
+        "time": "17:00",
         "played": false
       },
       {
@@ -133971,8 +133971,8 @@
         "awayId": "11727",
         "homeScore": null,
         "awayScore": null,
-        "date": "2026-12-13",
-        "time": "12:15",
+        "date": "2026-12-20",
+        "time": "09:45",
         "played": false
       },
       {
@@ -135437,6 +135437,20 @@
         "played": false
       },
       {
+        "idp": "156089",
+        "idc": "4965",
+        "jornada": 12,
+        "home": "MARTINELIA MANLLEU",
+        "homeId": "11294",
+        "away": "MOLLET HC",
+        "awayId": "12213",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-16",
+        "time": "12:30",
+        "played": false
+      },
+      {
         "idp": "156153",
         "idc": "4965",
         "jornada": 12,
@@ -135476,20 +135490,6 @@
         "awayScore": null,
         "date": "2027-01-17",
         "time": "13:00",
-        "played": false
-      },
-      {
-        "idp": "156089",
-        "idc": "4965",
-        "jornada": 12,
-        "home": "MARTINELIA MANLLEU",
-        "homeId": "11294",
-        "away": "MOLLET HC",
-        "awayId": "12213",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-17",
-        "time": "16:15",
         "played": false
       },
       {
@@ -138326,6 +138326,20 @@
         "played": false
       },
       {
+        "idp": "158318",
+        "idc": "5000",
+        "jornada": 11,
+        "home": "CHP SANT FELIU A",
+        "homeId": "11897",
+        "away": "FENIE ENERGIA CERDANYOLA CCH A",
+        "awayId": "11955",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2026-12-19",
+        "time": "13:30",
+        "played": false
+      },
+      {
         "idp": "158317",
         "idc": "5000",
         "jornada": 11,
@@ -138337,20 +138351,6 @@
         "awayScore": null,
         "date": "2026-12-19",
         "time": "15:15",
-        "played": false
-      },
-      {
-        "idp": "158318",
-        "idc": "5000",
-        "jornada": 11,
-        "home": "CHP SANT FELIU A",
-        "homeId": "11897",
-        "away": "FENIE ENERGIA CERDANYOLA CCH A",
-        "awayId": "11955",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2026-12-19",
-        "time": "18:30",
         "played": false
       },
       {
@@ -150633,20 +150633,6 @@
         "played": false
       },
       {
-        "idp": "157265",
-        "idc": "4977",
-        "jornada": 13,
-        "home": "CEH SABADELL",
-        "homeId": "11773",
-        "away": "UNIÓ ESPORTIVA D'HORTA",
-        "awayId": "11393",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-10",
-        "time": "12:30",
-        "played": false
-      },
-      {
         "idp": "157262",
         "idc": "4977",
         "jornada": 13,
@@ -150658,6 +150644,20 @@
         "awayScore": null,
         "date": "2027-01-10",
         "time": "13:30",
+        "played": false
+      },
+      {
+        "idp": "157265",
+        "idc": "4977",
+        "jornada": 13,
+        "home": "CEH SABADELL",
+        "homeId": "11773",
+        "away": "UNIÓ ESPORTIVA D'HORTA",
+        "awayId": "11393",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-10",
+        "time": "15:45",
         "played": false
       },
       {
@@ -157447,6 +157447,20 @@
         "played": false
       },
       {
+        "idp": "157613",
+        "idc": "4985",
+        "jornada": 16,
+        "home": "CP MASQUEFA",
+        "homeId": "11263",
+        "away": "CLUB HOQUEI MOLLERUSSA",
+        "awayId": "11677",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-23",
+        "time": "16:00",
+        "played": false
+      },
+      {
         "idp": "157616",
         "idc": "4985",
         "jornada": 16,
@@ -157542,20 +157556,6 @@
         "awayScore": null,
         "date": "2027-01-24",
         "time": "14:30",
-        "played": false
-      },
-      {
-        "idp": "157613",
-        "idc": "4985",
-        "jornada": 16,
-        "home": "CP MASQUEFA",
-        "homeId": "11263",
-        "away": "CLUB HOQUEI MOLLERUSSA",
-        "awayId": "11677",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-24",
-        "time": "17:15",
         "played": false
       },
       {
@@ -162623,20 +162623,6 @@
         "played": false
       },
       {
-        "idp": "159780",
-        "idc": "5011",
-        "jornada": 12,
-        "home": "CP RIUDOMS",
-        "homeId": "12564",
-        "away": "JOIERIA MONER SANT RAMON",
-        "awayId": "12155",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-09",
-        "time": "10:00",
-        "played": false
-      },
-      {
         "idp": "159783",
         "idc": "5011",
         "jornada": 12,
@@ -162742,6 +162728,20 @@
         "homeId": "12537",
         "away": "INNOAESTHETICS HC SANT JUST B",
         "awayId": "12177",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-10",
+        "time": "10:00",
+        "played": false
+      },
+      {
+        "idp": "159780",
+        "idc": "5011",
+        "jornada": 12,
+        "home": "CP RIUDOMS",
+        "homeId": "12564",
+        "away": "JOIERIA MONER SANT RAMON",
+        "awayId": "12155",
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-10",
@@ -170745,20 +170745,6 @@
         "played": false
       },
       {
-        "idp": "154495",
-        "idc": "4947",
-        "jornada": 14,
-        "home": "MARTINELIA MANLLEU A",
-        "homeId": "11310",
-        "away": "IGUALADA HC B",
-        "awayId": "12426",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-17",
-        "time": "10:00",
-        "played": false
-      },
-      {
         "idp": "154496",
         "idc": "4947",
         "jornada": 14,
@@ -170770,6 +170756,20 @@
         "awayScore": null,
         "date": "2027-01-17",
         "time": "10:00",
+        "played": false
+      },
+      {
+        "idp": "154495",
+        "idc": "4947",
+        "jornada": 14,
+        "home": "MARTINELIA MANLLEU A",
+        "homeId": "11310",
+        "away": "IGUALADA HC B",
+        "awayId": "12426",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-17",
+        "time": "12:30",
         "played": false
       },
       {
@@ -177002,6 +177002,20 @@
         "played": false
       },
       {
+        "idp": "154893",
+        "idc": "4952",
+        "jornada": 14,
+        "home": "MARTINELIA MANLLEU C",
+        "homeId": "11312",
+        "away": "SFERIC",
+        "awayId": "11353",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-17",
+        "time": "10:00",
+        "played": false
+      },
+      {
         "idp": "154895",
         "idc": "4952",
         "jornada": 14,
@@ -177027,20 +177041,6 @@
         "awayScore": null,
         "date": "2027-01-17",
         "time": "10:00",
-        "played": false
-      },
-      {
-        "idp": "154893",
-        "idc": "4952",
-        "jornada": 14,
-        "home": "MARTINELIA MANLLEU C",
-        "homeId": "11312",
-        "away": "SFERIC",
-        "awayId": "11353",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-17",
-        "time": "11:15",
         "played": false
       },
       {
@@ -178033,8 +178033,8 @@
         "awayId": "12321",
         "homeScore": null,
         "awayScore": null,
-        "date": "2027-01-09",
-        "time": "17:00",
+        "date": "2027-01-10",
+        "time": "10:00",
         "played": false
       },
       {
@@ -178920,6 +178920,20 @@
         "played": true
       },
       {
+        "idp": "155475",
+        "idc": "4956",
+        "jornada": 11,
+        "home": "CPI SANT IGNASI B",
+        "homeId": "11690",
+        "away": "CP FOLGUEROLES A",
+        "awayId": "11465",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2026-12-12",
+        "time": "11:15",
+        "played": false
+      },
+      {
         "idp": "155474",
         "idc": "4956",
         "jornada": 11,
@@ -178973,20 +178987,6 @@
         "awayScore": null,
         "date": "2026-12-13",
         "time": "11:15",
-        "played": false
-      },
-      {
-        "idp": "155475",
-        "idc": "4956",
-        "jornada": 11,
-        "home": "CPI SANT IGNASI B",
-        "homeId": "11690",
-        "away": "CP FOLGUEROLES A",
-        "awayId": "11465",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2026-12-13",
-        "time": "17:30",
         "played": false
       },
       {
@@ -179154,7 +179154,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-16",
-        "time": "10:00",
+        "time": "11:15",
         "played": false
       },
       {
@@ -180348,20 +180348,6 @@
         "played": false
       },
       {
-        "idp": "155628",
-        "idc": "4957",
-        "jornada": 15,
-        "home": "CP MASQUEFA B",
-        "homeId": "11265",
-        "away": "CLUB PATI TORRELLES",
-        "awayId": "12270",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-23",
-        "time": "14:45",
-        "played": false
-      },
-      {
         "idp": "155626",
         "idc": "4957",
         "jornada": 15,
@@ -180373,6 +180359,20 @@
         "awayScore": null,
         "date": "2027-01-23",
         "time": "15:00",
+        "played": false
+      },
+      {
+        "idp": "155628",
+        "idc": "4957",
+        "jornada": 15,
+        "home": "CP MASQUEFA B",
+        "homeId": "11265",
+        "away": "CLUB PATI TORRELLES",
+        "awayId": "12270",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-23",
+        "time": "17:15",
         "played": false
       },
       {
@@ -184953,7 +184953,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-10",
-        "time": "11:15",
+        "time": "12:15",
         "played": false
       },
       {
@@ -191097,6 +191097,20 @@
         "played": false
       },
       {
+        "idp": "156333",
+        "idc": "4966",
+        "jornada": 15,
+        "home": "CP MASQUEFA",
+        "homeId": "11266",
+        "away": "CH LES FRANQUESES B",
+        "awayId": "11624",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-23",
+        "time": "14:45",
+        "played": false
+      },
+      {
         "idp": "156334",
         "idc": "4966",
         "jornada": 15,
@@ -191150,20 +191164,6 @@
         "awayScore": null,
         "date": "2027-01-24",
         "time": "10:00",
-        "played": false
-      },
-      {
-        "idp": "156333",
-        "idc": "4966",
-        "jornada": 15,
-        "home": "CP MASQUEFA",
-        "homeId": "11266",
-        "away": "CH LES FRANQUESES B",
-        "awayId": "11624",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-24",
-        "time": "11:00",
         "played": false
       },
       {
@@ -201032,8 +201032,8 @@
         "awayId": "12445",
         "homeScore": null,
         "awayScore": null,
-        "date": "2027-01-10",
-        "time": "10:00",
+        "date": "2027-01-09",
+        "time": "14:15",
         "played": false
       },
       {
@@ -203404,20 +203404,6 @@
         "played": false
       },
       {
-        "idp": "161414",
-        "idc": "5043",
-        "jornada": 13,
-        "home": "CP RIUDOMS B",
-        "homeId": "12565",
-        "away": "REUS DEPORTIU C C",
-        "awayId": "12354",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-09",
-        "time": "10:00",
-        "played": false
-      },
-      {
         "idp": "161408",
         "idc": "5043",
         "jornada": 13,
@@ -203446,20 +203432,6 @@
         "played": false
       },
       {
-        "idp": "161413",
-        "idc": "5043",
-        "jornada": 13,
-        "home": "HOQUEI CASAL ESPLUGA",
-        "homeId": "11763",
-        "away": "HOQUEI CLUB EL PLA",
-        "awayId": "12336",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-09",
-        "time": "12:30",
-        "played": false
-      },
-      {
         "idp": "161407",
         "idc": "5043",
         "jornada": 13,
@@ -203467,6 +203439,20 @@
         "homeId": "12309",
         "away": "REUS DEPORTIU A A",
         "awayId": "12352",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-09",
+        "time": "16:30",
+        "played": false
+      },
+      {
+        "idp": "161413",
+        "idc": "5043",
+        "jornada": 13,
+        "home": "HOQUEI CASAL ESPLUGA",
+        "homeId": "11763",
+        "away": "HOQUEI CLUB EL PLA",
+        "awayId": "12336",
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-09",
@@ -203499,6 +203485,20 @@
         "awayScore": null,
         "date": "2027-01-10",
         "time": "11:00",
+        "played": false
+      },
+      {
+        "idp": "161414",
+        "idc": "5043",
+        "jornada": 13,
+        "home": "CP RIUDOMS B",
+        "homeId": "12565",
+        "away": "REUS DEPORTIU C C",
+        "awayId": "12354",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-10",
+        "time": "11:15",
         "played": false
       },
       {
@@ -212737,6 +212737,20 @@
         "played": true
       },
       {
+        "idp": "161683",
+        "idc": "5049",
+        "jornada": 10,
+        "home": "HOQUEI BANYOLES A",
+        "homeId": "11580",
+        "away": "FD CASSANENC B",
+        "awayId": "11409",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2026-12-12",
+        "time": "15:00",
+        "played": false
+      },
+      {
         "idp": "161682",
         "idc": "5049",
         "jornada": 10,
@@ -212748,20 +212762,6 @@
         "awayScore": null,
         "date": "2026-12-12",
         "time": "16:15",
-        "played": false
-      },
-      {
-        "idp": "161683",
-        "idc": "5049",
-        "jornada": 10,
-        "home": "HOQUEI BANYOLES A",
-        "homeId": "11580",
-        "away": "FD CASSANENC B",
-        "awayId": "11409",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2026-12-12",
-        "time": "17:00",
         "played": false
       },
       {
@@ -216632,7 +216632,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2026-12-13",
-        "time": "10:00",
+        "time": "12:30",
         "played": false
       },
       {
@@ -222794,7 +222794,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-09",
-        "time": "17:15",
+        "time": "15:00",
         "played": false
       },
       {
@@ -222854,6 +222854,20 @@
         "played": false
       },
       {
+        "idp": "163412",
+        "idc": "5080",
+        "jornada": 9,
+        "home": "ANDORRA HC",
+        "homeId": "12823",
+        "away": "HOQUEI CLUB ALPICAT A",
+        "awayId": "12059",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-16",
+        "time": "14:30",
+        "played": false
+      },
+      {
         "idp": "163441",
         "idc": "5080",
         "jornada": 9,
@@ -222879,20 +222893,6 @@
         "awayScore": null,
         "date": "2027-01-17",
         "time": "16:30",
-        "played": false
-      },
-      {
-        "idp": "163412",
-        "idc": "5080",
-        "jornada": 9,
-        "home": "ANDORRA HC",
-        "homeId": "12823",
-        "away": "HOQUEI CLUB ALPICAT A",
-        "awayId": "12059",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-17",
-        "time": "17:15",
         "played": false
       },
       {
@@ -224623,20 +224623,6 @@
         "played": false
       },
       {
-        "idp": "163541",
-        "idc": "5081",
-        "jornada": 16,
-        "home": "CLUB HOQUEI CADÍ B",
-        "homeId": "11636",
-        "away": "CP ESNECA FRAGA",
-        "awayId": "11396",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-04-10",
-        "time": "15:00",
-        "played": false
-      },
-      {
         "idp": "163537",
         "idc": "5081",
         "jornada": 16,
@@ -224662,6 +224648,20 @@
         "awayScore": null,
         "date": "2027-04-11",
         "time": "10:00",
+        "played": false
+      },
+      {
+        "idp": "163541",
+        "idc": "5081",
+        "jornada": 16,
+        "home": "CLUB HOQUEI CADÍ B",
+        "homeId": "11636",
+        "away": "CP ESNECA FRAGA",
+        "awayId": "11396",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-04-11",
+        "time": "16:30",
         "played": false
       },
       {
@@ -230353,7 +230353,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-23",
-        "time": "17:30",
+        "time": "17:45",
         "played": false
       },
       {
