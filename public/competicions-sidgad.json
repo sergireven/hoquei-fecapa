@@ -20957,7 +20957,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-10",
-        "time": "18:30",
+        "time": "18:45",
         "played": false
       },
       {
@@ -71575,20 +71575,6 @@
         "played": false
       },
       {
-        "idp": "151516",
-        "idc": "4910",
-        "jornada": 14,
-        "home": "GENERALI HC PALAU A",
-        "homeId": "11320",
-        "away": "UNIÓ ESPORTIVA D'HORTA A",
-        "awayId": "11148",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-09",
-        "time": "10:00",
-        "played": false
-      },
-      {
         "idp": "151518",
         "idc": "4910",
         "jornada": 14,
@@ -71614,6 +71600,20 @@
         "awayScore": null,
         "date": "2027-01-09",
         "time": "17:00",
+        "played": false
+      },
+      {
+        "idp": "151516",
+        "idc": "4910",
+        "jornada": 14,
+        "home": "GENERALI HC PALAU A",
+        "homeId": "11320",
+        "away": "UNIÓ ESPORTIVA D'HORTA A",
+        "awayId": "11148",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-10",
+        "time": "17:30",
         "played": false
       },
       {
@@ -75113,7 +75113,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-09",
-        "time": "15:00",
+        "time": "16:45",
         "played": false
       },
       {
@@ -82366,6 +82366,20 @@
         "played": false
       },
       {
+        "idp": "150589",
+        "idc": "4896",
+        "jornada": 14,
+        "home": "GENERALI HC PALAU C",
+        "homeId": "11322",
+        "away": "CLUB PATÍ CENTELLES",
+        "awayId": "11665",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-09",
+        "time": "17:30",
+        "played": false
+      },
+      {
         "idp": "150587",
         "idc": "4896",
         "jornada": 14,
@@ -82405,20 +82419,6 @@
         "awayScore": null,
         "date": "2027-01-10",
         "time": "12:30",
-        "played": false
-      },
-      {
-        "idp": "150589",
-        "idc": "4896",
-        "jornada": 14,
-        "home": "GENERALI HC PALAU C",
-        "homeId": "11322",
-        "away": "CLUB PATÍ CENTELLES",
-        "awayId": "11665",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-10",
-        "time": "15:00",
         "played": false
       },
       {
@@ -87059,7 +87059,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-09",
-        "time": "11:15",
+        "time": "12:00",
         "played": false
       },
       {
@@ -128829,7 +128829,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-10",
-        "time": "15:00",
+        "time": "16:15",
         "played": false
       },
       {
@@ -146134,6 +146134,20 @@
         "played": false
       },
       {
+        "idp": "159477",
+        "idc": "5010",
+        "jornada": 14,
+        "home": "GENERALI HC PALAU B",
+        "homeId": "11213",
+        "away": "HOQUEI CLUB CASTELLAR",
+        "awayId": "12520",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-09",
+        "time": "16:15",
+        "played": false
+      },
+      {
         "idp": "159485",
         "idc": "5010",
         "jornada": 14,
@@ -146176,6 +146190,20 @@
         "played": false
       },
       {
+        "idp": "159487",
+        "idc": "5010",
+        "jornada": 14,
+        "home": "GENERALI HC PALAU A",
+        "homeId": "11212",
+        "away": "CLUB PATÍ VILA-SANA A",
+        "awayId": "11599",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-10",
+        "time": "15:00",
+        "played": false
+      },
+      {
         "idp": "159481",
         "idc": "5010",
         "jornada": 14,
@@ -146187,20 +146215,6 @@
         "awayScore": null,
         "date": "2027-01-10",
         "time": "16:00",
-        "played": false
-      },
-      {
-        "idp": "159477",
-        "idc": "5010",
-        "jornada": 14,
-        "home": "GENERALI HC PALAU B",
-        "homeId": "11213",
-        "away": "HOQUEI CLUB CASTELLAR",
-        "awayId": "12520",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-10",
-        "time": "16:15",
         "played": false
       },
       {
@@ -146243,20 +146257,6 @@
         "awayScore": null,
         "date": "2027-01-10",
         "time": "17:15",
-        "played": false
-      },
-      {
-        "idp": "159487",
-        "idc": "5010",
-        "jornada": 14,
-        "home": "GENERALI HC PALAU A",
-        "homeId": "11212",
-        "away": "CLUB PATÍ VILA-SANA A",
-        "awayId": "11599",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-10",
-        "time": "17:30",
         "played": false
       },
       {
@@ -162637,6 +162637,20 @@
         "played": false
       },
       {
+        "idp": "159783",
+        "idc": "5011",
+        "jornada": 12,
+        "home": "GENERALI HC PALAU B",
+        "homeId": "11217",
+        "away": "CLUB HOQUEI VILASSAR",
+        "awayId": "11928",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-09",
+        "time": "10:45",
+        "played": false
+      },
+      {
         "idp": "159775",
         "idc": "5011",
         "jornada": 12,
@@ -162728,20 +162742,6 @@
         "homeId": "12537",
         "away": "INNOAESTHETICS HC SANT JUST B",
         "awayId": "12177",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-10",
-        "time": "10:00",
-        "played": false
-      },
-      {
-        "idp": "159783",
-        "idc": "5011",
-        "jornada": 12,
-        "home": "GENERALI HC PALAU B",
-        "homeId": "11217",
-        "away": "CLUB HOQUEI VILASSAR",
-        "awayId": "11928",
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-10",
@@ -170698,8 +170698,8 @@
         "awayId": "11641",
         "homeScore": null,
         "awayScore": null,
-        "date": "2027-01-09",
-        "time": "16:15",
+        "date": "2027-01-10",
+        "time": "10:00",
         "played": false
       },
       {
@@ -192203,20 +192203,6 @@
         "played": false
       },
       {
-        "idp": "156436",
-        "idc": "4967",
-        "jornada": 13,
-        "home": "GENERALI HC PALAU B",
-        "homeId": "11337",
-        "away": "CLUB PATÍ VOLTREGÀ D",
-        "awayId": "12554",
-        "homeScore": null,
-        "awayScore": null,
-        "date": "2027-01-09",
-        "time": "15:00",
-        "played": false
-      },
-      {
         "idp": "156441",
         "idc": "4967",
         "jornada": 13,
@@ -192228,6 +192214,20 @@
         "awayScore": null,
         "date": "2027-01-09",
         "time": "15:15",
+        "played": false
+      },
+      {
+        "idp": "156436",
+        "idc": "4967",
+        "jornada": 13,
+        "home": "GENERALI HC PALAU B",
+        "homeId": "11337",
+        "away": "CLUB PATÍ VOLTREGÀ D",
+        "awayId": "12554",
+        "homeScore": null,
+        "awayScore": null,
+        "date": "2027-01-09",
+        "time": "15:30",
         "played": false
       },
       {
@@ -200263,7 +200263,7 @@
         "homeScore": null,
         "awayScore": null,
         "date": "2027-01-09",
-        "time": "10:00",
+        "time": "14:15",
         "played": false
       },
       {
