@@ -18929,11 +18929,11 @@
   },
   "34731": {
     "sidgadId": "34731",
-    "name": "JUNU( OLLER FITE CARLOTA",
+    "name": "OLLER FITE CARLOTA",
     "birthDate": "14/07/2008",
-    "registeredTeam": null,
+    "registeredTeam": "JUNU(",
     "isGK": false,
-    "fetchedAt": "2026-11-02T20:10:57.586Z"
+    "fetchedAt": "2026-12-08T21:43:21.239Z"
   },
   "34732": {
     "sidgadId": "34732",
@@ -23497,11 +23497,11 @@
   },
   "40969": {
     "sidgadId": "40969",
-    "name": "SEGC- PERERA FERNÁNDEZ ONA",
+    "name": "PERERA FERNÁNDEZ ONA",
     "birthDate": "24/02/2008",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-11-02T20:10:59.301Z"
+    "fetchedAt": "2026-12-08T21:43:21.429Z"
   },
   "40984": {
     "sidgadId": "40984",
@@ -25353,11 +25353,11 @@
   },
   "44065": {
     "sidgadId": "44065",
-    "name": "SEGC- GUITART SUELVES ONA",
-    "birthDate": "24/02/2008",
-    "registeredTeam": null,
+    "name": "GUITART SUELVES ONA",
+    "birthDate": "01/02/2008",
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-11-02T20:10:59.677Z"
+    "fetchedAt": "2026-12-08T21:43:21.619Z"
   },
   "44078": {
     "sidgadId": "44078",
@@ -25618,10 +25618,10 @@
   "44202": {
     "sidgadId": "44202",
     "name": "AZORIN DE CRUZ ANNA",
-    "birthDate": "24/02/2008",
-    "registeredTeam": "CPT",
-    "isGK": false,
-    "fetchedAt": "2026-11-02T20:11:00.056Z"
+    "birthDate": "18/05/2009",
+    "registeredTeam": "SEGC-",
+    "isGK": true,
+    "fetchedAt": "2026-12-08T21:43:21.809Z"
   },
   "44209": {
     "sidgadId": "44209",
@@ -28890,10 +28890,10 @@
   "48713": {
     "sidgadId": "48713",
     "name": "MUNUERA MIRALPEIX BERTA",
-    "birthDate": "24/02/2008",
-    "registeredTeam": "CPT",
+    "birthDate": "14/07/2008",
+    "registeredTeam": "SEGC-",
     "isGK": false,
-    "fetchedAt": "2026-11-02T20:11:01.010Z"
+    "fetchedAt": "2026-12-08T21:43:21.999Z"
   },
   "48715": {
     "sidgadId": "48715",
@@ -44209,11 +44209,11 @@
   },
   "64020": {
     "sidgadId": "64020",
-    "name": "BENB TARRÉS TSINOEV MAXIM BIEL",
+    "name": "TARRÉS TSINOEV MAXIM BIEL",
     "birthDate": "09/04/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": true,
-    "fetchedAt": "2026-10-03T19:41:19.941Z"
+    "fetchedAt": "2026-12-08T21:43:22.190Z"
   },
   "64021": {
     "sidgadId": "64021",
@@ -48529,11 +48529,11 @@
   },
   "67451": {
     "sidgadId": "67451",
-    "name": "BENA FUMAS MULLOL ARAN",
+    "name": "FUMAS MULLOL ARAN",
     "birthDate": "01/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": true,
-    "fetchedAt": "2026-11-01T14:44:21.314Z"
+    "fetchedAt": "2026-12-08T21:43:22.378Z"
   },
   "67470": {
     "sidgadId": "67470",
@@ -48889,11 +48889,11 @@
   },
   "68576": {
     "sidgadId": "68576",
-    "name": "BENC MEDINA ALEGRE MARCEL",
+    "name": "MEDINA ALEGRE MARCEL",
     "birthDate": "18/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:26.522Z"
+    "fetchedAt": "2026-12-08T21:43:22.567Z"
   },
   "68618": {
     "sidgadId": "68618",
@@ -50833,11 +50833,11 @@
   },
   "69814": {
     "sidgadId": "69814",
-    "name": "INFA ZURANO OTER ROGER",
+    "name": "ZURANO OTER ROGER",
     "birthDate": "17/08/2012",
     "registeredTeam": null,
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:28.912Z"
+    "fetchedAt": "2026-12-08T21:43:22.757Z"
   },
   "69815": {
     "sidgadId": "69815",
@@ -50897,11 +50897,11 @@
   },
   "69832": {
     "sidgadId": "69832",
-    "name": "BENU ARJONA MANUEL ALEX",
+    "name": "ARJONA MANUEL ALEX",
     "birthDate": "02/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:29.111Z"
+    "fetchedAt": "2026-12-08T21:43:22.945Z"
   },
   "69834": {
     "sidgadId": "69834",
@@ -52529,11 +52529,11 @@
   },
   "70403": {
     "sidgadId": "70403",
-    "name": "BENA RAVENTOS GUIM",
+    "name": "RAVENTOS GUIM",
     "birthDate": "15/04/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": true,
-    "fetchedAt": "2026-11-01T14:44:21.999Z"
+    "fetchedAt": "2026-12-08T21:43:23.135Z"
   },
   "70404": {
     "sidgadId": "70404",
@@ -53833,11 +53833,11 @@
   },
   "71150": {
     "sidgadId": "71150",
-    "name": "BENU SANS FORNELLS PAU",
+    "name": "SANS FORNELLS PAU",
     "birthDate": "20/11/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-04T22:47:16.737Z"
+    "fetchedAt": "2026-12-08T21:43:23.324Z"
   },
   "71153": {
     "sidgadId": "71153",
@@ -53913,11 +53913,11 @@
   },
   "71189": {
     "sidgadId": "71189",
-    "name": "BENB ESPUÑA GUNDÍN ERIC",
+    "name": "ESPUÑA GUNDÍN ERIC",
     "birthDate": "07/03/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": true,
-    "fetchedAt": "2026-10-03T15:04:34.159Z"
+    "fetchedAt": "2026-12-08T21:43:23.513Z"
   },
   "71190": {
     "sidgadId": "71190",
@@ -54225,11 +54225,11 @@
   },
   "71796": {
     "sidgadId": "71796",
-    "name": "ALEA SERRANO MARTI OTGER",
+    "name": "SERRANO MARTI OTGER",
     "birthDate": "20/05/2015",
     "registeredTeam": null,
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:32.495Z"
+    "fetchedAt": "2026-12-08T21:43:23.704Z"
   },
   "71819": {
     "sidgadId": "71819",
@@ -54257,11 +54257,11 @@
   },
   "71869": {
     "sidgadId": "71869",
-    "name": "BENA LLOP CASADO IGNASI",
+    "name": "LLOP CASADO IGNASI",
     "birthDate": "11/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:34.573Z"
+    "fetchedAt": "2026-12-08T21:43:23.893Z"
   },
   "71870": {
     "sidgadId": "71870",
@@ -54281,11 +54281,11 @@
   },
   "71872": {
     "sidgadId": "71872",
-    "name": "BENA POBLET JIMÉNEZ DIEGO",
+    "name": "POBLET JIMÉNEZ DIEGO",
     "birthDate": "28/01/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:35.013Z"
+    "fetchedAt": "2026-12-08T21:43:24.081Z"
   },
   "71875": {
     "sidgadId": "71875",
@@ -54337,19 +54337,19 @@
   },
   "72061": {
     "sidgadId": "72061",
-    "name": "BENA ORTEGA ROJAS MAURICIO",
+    "name": "ORTEGA ROJAS MAURICIO",
     "birthDate": "10/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:35.220Z"
+    "fetchedAt": "2026-12-08T21:43:24.271Z"
   },
   "72062": {
     "sidgadId": "72062",
-    "name": "BENA BADIA VIDAL ALEX",
+    "name": "BADIA VIDAL ALEX",
     "birthDate": "14/03/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:35.518Z"
+    "fetchedAt": "2026-12-08T21:43:24.468Z"
   },
   "72064": {
     "sidgadId": "72064",
@@ -54361,19 +54361,19 @@
   },
   "72078": {
     "sidgadId": "72078",
-    "name": "BENA LATORRE MARCO SANDRO",
+    "name": "LATORRE MARCO SANDRO",
     "birthDate": "08/04/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:35.724Z"
+    "fetchedAt": "2026-12-08T21:43:24.657Z"
   },
   "72079": {
     "sidgadId": "72079",
-    "name": "BENA JULIÀ MOLLERA MARC",
+    "name": "JULIÀ MOLLERA MARC",
     "birthDate": "25/04/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:36.010Z"
+    "fetchedAt": "2026-12-08T21:43:24.847Z"
   },
   "72181": {
     "sidgadId": "72181",
@@ -54393,11 +54393,11 @@
   },
   "72243": {
     "sidgadId": "72243",
-    "name": "PREA MONTSERRAT FONT GUILLEM",
+    "name": "MONTSERRAT FONT GUILLEM",
     "birthDate": "12/09/2018",
-    "registeredTeam": null,
+    "registeredTeam": "PREA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:36.216Z"
+    "fetchedAt": "2026-12-08T21:43:25.035Z"
   },
   "72277": {
     "sidgadId": "72277",
@@ -54681,11 +54681,11 @@
   },
   "73442": {
     "sidgadId": "73442",
-    "name": "BENB RODRÍGUEZ VELASQUEZ MARTIN",
+    "name": "RODRÍGUEZ VELASQUEZ MARTIN",
     "birthDate": "10/06/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:36.631Z"
+    "fetchedAt": "2026-12-08T21:43:25.224Z"
   },
   "73459": {
     "sidgadId": "73459",
@@ -54961,11 +54961,11 @@
   },
   "73956": {
     "sidgadId": "73956",
-    "name": "BENA ABIA SANCHEZ JAINA",
+    "name": "ABIA SANCHEZ JAINA",
     "birthDate": "08/06/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:33.887Z"
+    "fetchedAt": "2026-12-08T21:43:25.413Z"
   },
   "73959": {
     "sidgadId": "73959",
@@ -55089,11 +55089,11 @@
   },
   "73996": {
     "sidgadId": "73996",
-    "name": "BENB VIÑAS GONZALEZ JOSEP",
+    "name": "VIÑAS GONZALEZ JOSEP",
     "birthDate": "30/01/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:37.330Z"
+    "fetchedAt": "2026-12-08T21:43:25.603Z"
   },
   "73997": {
     "sidgadId": "73997",
@@ -55953,27 +55953,27 @@
   },
   "74209": {
     "sidgadId": "74209",
-    "name": "BENA GIRALT HINTZMANN JORDI",
+    "name": "GIRALT HINTZMANN JORDI",
     "birthDate": "28/09/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:38.778Z"
+    "fetchedAt": "2026-12-08T21:43:25.791Z"
   },
   "74212": {
     "sidgadId": "74212",
-    "name": "BENU ESPLUGA TORNÉ ALEIX",
+    "name": "ESPLUGA TORNÉ ALEIX",
     "birthDate": "18/07/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:38.984Z"
+    "fetchedAt": "2026-12-08T21:43:25.980Z"
   },
   "74214": {
     "sidgadId": "74214",
-    "name": "BENA ALEGRE ARNABAT MARTÍ",
+    "name": "ALEGRE ARNABAT MARTÍ",
     "birthDate": "13/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:10.020Z"
+    "fetchedAt": "2026-12-08T21:43:26.169Z"
   },
   "74218": {
     "sidgadId": "74218",
@@ -56145,11 +56145,11 @@
   },
   "74269": {
     "sidgadId": "74269",
-    "name": "BENA ALMENDROS GARCÍA BIEL",
+    "name": "ALMENDROS GARCÍA BIEL",
     "birthDate": "14/11/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:39.606Z"
+    "fetchedAt": "2026-12-08T21:43:26.359Z"
   },
   "74271": {
     "sidgadId": "74271",
@@ -56353,11 +56353,11 @@
   },
   "74322": {
     "sidgadId": "74322",
-    "name": "BENA VERA MUNGANGA MATHIS",
+    "name": "VERA MUNGANGA MATHIS",
     "birthDate": "09/02/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:40.021Z"
+    "fetchedAt": "2026-12-08T21:43:26.549Z"
   },
   "74326": {
     "sidgadId": "74326",
@@ -56441,11 +56441,11 @@
   },
   "74362": {
     "sidgadId": "74362",
-    "name": "BENA GACHET LOSADA ARIEL",
+    "name": "GACHET LOSADA ARIEL",
     "birthDate": "04/02/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:34.482Z"
+    "fetchedAt": "2026-12-08T21:43:26.738Z"
   },
   "74364": {
     "sidgadId": "74364",
@@ -56609,27 +56609,27 @@
   },
   "74438": {
     "sidgadId": "74438",
-    "name": "BENA LOPEZ ROMERO GUILLEM",
+    "name": "LOPEZ ROMERO GUILLEM",
     "birthDate": "02/02/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:40.444Z"
+    "fetchedAt": "2026-12-08T21:43:26.926Z"
   },
   "74440": {
     "sidgadId": "74440",
-    "name": "BENA SANTACANA RIPOLL CESC",
+    "name": "SANTACANA RIPOLL CESC",
     "birthDate": "08/10/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-11-01T14:44:22.226Z"
+    "fetchedAt": "2026-12-08T21:43:27.116Z"
   },
   "74441": {
     "sidgadId": "74441",
-    "name": "BENA CARMONA MARTÍNEZ LUIS",
+    "name": "CARMONA MARTÍNEZ LUIS",
     "birthDate": "28/06/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:34.882Z"
+    "fetchedAt": "2026-12-08T21:43:27.305Z"
   },
   "74442": {
     "sidgadId": "74442",
@@ -56705,11 +56705,11 @@
   },
   "74464": {
     "sidgadId": "74464",
-    "name": "BENB REBOLLO REBOLLO MAX",
+    "name": "REBOLLO REBOLLO MAX",
     "birthDate": "01/01/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": true,
-    "fetchedAt": "2026-10-03T15:04:41.068Z"
+    "fetchedAt": "2026-12-08T21:43:27.499Z"
   },
   "74466": {
     "sidgadId": "74466",
@@ -56745,27 +56745,27 @@
   },
   "74472": {
     "sidgadId": "74472",
-    "name": "BENB RAMBLA VILAR LLORENÇ",
+    "name": "RAMBLA VILAR LLORENÇ",
     "birthDate": "25/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:41.275Z"
+    "fetchedAt": "2026-12-08T21:43:27.688Z"
   },
   "74473": {
     "sidgadId": "74473",
-    "name": "BENB CABANA GUIXÀ PAU",
+    "name": "CABANA GUIXÀ PAU",
     "birthDate": "17/08/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": true,
-    "fetchedAt": "2026-10-03T15:04:41.588Z"
+    "fetchedAt": "2026-12-08T21:43:27.879Z"
   },
   "74474": {
     "sidgadId": "74474",
-    "name": "BENB QUERALTÓ HARO LEO",
+    "name": "QUERALTÓ HARO LEO",
     "birthDate": "08/12/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:41.795Z"
+    "fetchedAt": "2026-12-08T21:43:28.067Z"
   },
   "74475": {
     "sidgadId": "74475",
@@ -56777,11 +56777,11 @@
   },
   "74476": {
     "sidgadId": "74476",
-    "name": "BENB MONTOLIU GUILLÉN ARAN",
+    "name": "MONTOLIU GUILLÉN ARAN",
     "birthDate": "18/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:42.003Z"
+    "fetchedAt": "2026-12-08T21:43:28.257Z"
   },
   "74477": {
     "sidgadId": "74477",
@@ -56801,11 +56801,11 @@
   },
   "74480": {
     "sidgadId": "74480",
-    "name": "BENB ROVIRA MARTÍN JAN",
+    "name": "ROVIRA MARTÍN JAN",
     "birthDate": "14/01/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:42.210Z"
+    "fetchedAt": "2026-12-08T21:43:28.445Z"
   },
   "74481": {
     "sidgadId": "74481",
@@ -56825,11 +56825,11 @@
   },
   "74489": {
     "sidgadId": "74489",
-    "name": "ALEU FARRERES MAYOL JAN",
+    "name": "FARRERES MAYOL JAN",
     "birthDate": "14/10/2014",
     "registeredTeam": null,
     "isGK": false,
-    "fetchedAt": "2026-10-10T18:15:05.732Z"
+    "fetchedAt": "2026-12-08T21:43:28.635Z"
   },
   "74490": {
     "sidgadId": "74490",
@@ -56977,11 +56977,11 @@
   },
   "74530": {
     "sidgadId": "74530",
-    "name": "BENB CERVANTES TROITIÑO ENZO",
+    "name": "CERVANTES TROITIÑO ENZO",
     "birthDate": "21/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:42.418Z"
+    "fetchedAt": "2026-12-08T21:43:28.825Z"
   },
   "74531": {
     "sidgadId": "74531",
@@ -57153,11 +57153,11 @@
   },
   "74569": {
     "sidgadId": "74569",
-    "name": "BENA COLLDELRAM VISTÓS ADRIÀ",
+    "name": "COLLDELRAM VISTÓS ADRIÀ",
     "birthDate": "06/09/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:15.596Z"
+    "fetchedAt": "2026-12-08T21:43:29.014Z"
   },
   "74570": {
     "sidgadId": "74570",
@@ -57185,19 +57185,19 @@
   },
   "74574": {
     "sidgadId": "74574",
-    "name": "BENA CÁRDENAS CASAS MARC",
+    "name": "CÁRDENAS CASAS MARC",
     "birthDate": "13/01/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:15.765Z"
+    "fetchedAt": "2026-12-08T21:43:29.204Z"
   },
   "74575": {
     "sidgadId": "74575",
-    "name": "BENA SERRA SOLER QUIM",
+    "name": "SERRA SOLER QUIM",
     "birthDate": "01/03/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:15.934Z"
+    "fetchedAt": "2026-12-08T21:43:29.392Z"
   },
   "74576": {
     "sidgadId": "74576",
@@ -57225,11 +57225,11 @@
   },
   "74579": {
     "sidgadId": "74579",
-    "name": "BENA SOLER GONZÁLEZ MAIOL",
+    "name": "SOLER GONZÁLEZ MAIOL",
     "birthDate": "11/08/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:16.276Z"
+    "fetchedAt": "2026-12-08T21:43:29.582Z"
   },
   "74580": {
     "sidgadId": "74580",
@@ -57289,11 +57289,11 @@
   },
   "74588": {
     "sidgadId": "74588",
-    "name": "BENA GUERRA BLANCO GAEL",
+    "name": "GUERRA BLANCO GAEL",
     "birthDate": "01/01/2014",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:11.025Z"
+    "fetchedAt": "2026-12-08T21:43:29.771Z"
   },
   "74589": {
     "sidgadId": "74589",
@@ -57385,11 +57385,11 @@
   },
   "74612": {
     "sidgadId": "74612",
-    "name": "BENU GRAELL KUZMINA ARNAU",
+    "name": "GRAELL KUZMINA ARNAU",
     "birthDate": "17/07/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": true,
-    "fetchedAt": "2026-11-01T14:44:22.455Z"
+    "fetchedAt": "2026-12-08T21:43:29.962Z"
   },
   "74613": {
     "sidgadId": "74613",
@@ -57417,11 +57417,11 @@
   },
   "74620": {
     "sidgadId": "74620",
-    "name": "BENA FERNÁNDEZ HERNÁNDEZ QUIM",
+    "name": "FERNÁNDEZ HERNÁNDEZ QUIM",
     "birthDate": "01/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:16.618Z"
+    "fetchedAt": "2026-12-08T21:43:30.152Z"
   },
   "74627": {
     "sidgadId": "74627",
@@ -57521,27 +57521,27 @@
   },
   "74669": {
     "sidgadId": "74669",
-    "name": "BENA GONZÁLEZ SOLÉ BIEL",
+    "name": "GONZÁLEZ SOLÉ BIEL",
     "birthDate": "10/12/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:11.257Z"
+    "fetchedAt": "2026-12-08T21:43:30.341Z"
   },
   "74670": {
     "sidgadId": "74670",
-    "name": "BENB MALLA PEREZ MARTI",
+    "name": "MALLA PEREZ MARTI",
     "birthDate": "18/10/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:43.870Z"
+    "fetchedAt": "2026-12-08T21:43:30.529Z"
   },
   "74671": {
     "sidgadId": "74671",
-    "name": "BENA ROMAN REVUELTA MARC",
+    "name": "ROMAN REVUELTA MARC",
     "birthDate": "14/03/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-17T16:52:32.705Z"
+    "fetchedAt": "2026-12-08T21:43:30.799Z"
   },
   "74672": {
     "sidgadId": "74672",
@@ -57569,11 +57569,11 @@
   },
   "74685": {
     "sidgadId": "74685",
-    "name": "BENU ROVIRA LLOPIS JAN",
+    "name": "ROVIRA LLOPIS JAN",
     "birthDate": "28/11/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T14:44:22.762Z"
+    "fetchedAt": "2026-12-08T21:43:30.988Z"
   },
   "74687": {
     "sidgadId": "74687",
@@ -57681,27 +57681,27 @@
   },
   "74727": {
     "sidgadId": "74727",
-    "name": "BENA FAURIA IZQUIERDO JORDI",
+    "name": "FAURIA IZQUIERDO JORDI",
     "birthDate": "06/02/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-11-01T14:44:22.991Z"
+    "fetchedAt": "2026-12-08T21:43:31.178Z"
   },
   "74728": {
     "sidgadId": "74728",
-    "name": "BENA PALLAROLAS BALLESTEROS DIDAC",
+    "name": "PALLAROLAS BALLESTEROS DIDAC",
     "birthDate": "01/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-28T16:34:49.904Z"
+    "fetchedAt": "2026-12-08T21:43:31.368Z"
   },
   "74730": {
     "sidgadId": "74730",
-    "name": "BENB BERENGUEL PEDROSA ALEJANDRO",
+    "name": "BERENGUEL PEDROSA ALEJANDRO",
     "birthDate": "28/08/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:36.073Z"
+    "fetchedAt": "2026-12-08T21:43:31.558Z"
   },
   "74735": {
     "sidgadId": "74735",
@@ -57769,11 +57769,11 @@
   },
   "74746": {
     "sidgadId": "74746",
-    "name": "BENB FRANCHOO ESTEBAN GERARD",
+    "name": "FRANCHOO ESTEBAN GERARD",
     "birthDate": "02/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:17.301Z"
+    "fetchedAt": "2026-12-08T21:43:31.747Z"
   },
   "74747": {
     "sidgadId": "74747",
@@ -57793,19 +57793,19 @@
   },
   "74753": {
     "sidgadId": "74753",
-    "name": "BENU ADMETLLA AGULLO PAU",
+    "name": "ADMETLLA AGULLO PAU",
     "birthDate": "22/01/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-04T22:47:17.251Z"
+    "fetchedAt": "2026-12-08T21:43:31.936Z"
   },
   "74755": {
     "sidgadId": "74755",
-    "name": "BENU ABELLAN PEREZ DIDAC",
+    "name": "ABELLAN PEREZ DIDAC",
     "birthDate": "23/09/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-04T22:47:17.422Z"
+    "fetchedAt": "2026-12-08T21:43:32.125Z"
   },
   "74757": {
     "sidgadId": "74757",
@@ -57817,19 +57817,19 @@
   },
   "74760": {
     "sidgadId": "74760",
-    "name": "BENA CAMP VILAREGUT ANIOL",
+    "name": "CAMP VILAREGUT ANIOL",
     "birthDate": "19/12/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:36.469Z"
+    "fetchedAt": "2026-12-08T21:43:32.315Z"
   },
   "74761": {
     "sidgadId": "74761",
-    "name": "BENA CAMP VILAREGUT GALDRIC",
+    "name": "CAMP VILAREGUT GALDRIC",
     "birthDate": "19/12/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:36.675Z"
+    "fetchedAt": "2026-12-08T21:43:32.504Z"
   },
   "74763": {
     "sidgadId": "74763",
@@ -57857,11 +57857,11 @@
   },
   "74778": {
     "sidgadId": "74778",
-    "name": "BENA CAMPOR FALERO ION",
+    "name": "CAMPOR FALERO ION",
     "birthDate": "29/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:44.287Z"
+    "fetchedAt": "2026-12-08T21:43:32.694Z"
   },
   "74782": {
     "sidgadId": "74782",
@@ -57993,11 +57993,11 @@
   },
   "74829": {
     "sidgadId": "74829",
-    "name": "BENA PÉREZ RODRÍGUEZ HÉCTOR",
+    "name": "PÉREZ RODRÍGUEZ HÉCTOR",
     "birthDate": "10/01/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:17.548Z"
+    "fetchedAt": "2026-12-08T21:43:32.884Z"
   },
   "74832": {
     "sidgadId": "74832",
@@ -58089,11 +58089,11 @@
   },
   "74878": {
     "sidgadId": "74878",
-    "name": "BENU SAEZ RIERA MARTI",
+    "name": "SAEZ RIERA MARTI",
     "birthDate": "02/08/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T14:44:23.223Z"
+    "fetchedAt": "2026-12-08T21:43:33.074Z"
   },
   "74879": {
     "sidgadId": "74879",
@@ -58137,11 +58137,11 @@
   },
   "74885": {
     "sidgadId": "74885",
-    "name": "BENB FATJO GARCIA ARAN",
+    "name": "FATJO GARCIA ARAN",
     "birthDate": "13/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:44.505Z"
+    "fetchedAt": "2026-12-08T21:43:33.263Z"
   },
   "74887": {
     "sidgadId": "74887",
@@ -58241,11 +58241,11 @@
   },
   "74910": {
     "sidgadId": "74910",
-    "name": "BENB BOULANGER SAADE MATHIS",
+    "name": "BOULANGER SAADE MATHIS",
     "birthDate": "23/08/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:44.712Z"
+    "fetchedAt": "2026-12-08T21:43:33.453Z"
   },
   "74912": {
     "sidgadId": "74912",
@@ -58593,11 +58593,11 @@
   },
   "75049": {
     "sidgadId": "75049",
-    "name": "BENA ROMERO CASTRILLO HUGO",
+    "name": "ROMERO CASTRILLO HUGO",
     "birthDate": "02/12/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:44.918Z"
+    "fetchedAt": "2026-12-08T21:43:33.641Z"
   },
   "75055": {
     "sidgadId": "75055",
@@ -59025,11 +59025,11 @@
   },
   "75226": {
     "sidgadId": "75226",
-    "name": "BENB MORALES RODRIGUEZ MARTI",
+    "name": "MORALES RODRIGUEZ MARTI",
     "birthDate": "02/08/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:38.868Z"
+    "fetchedAt": "2026-12-08T21:43:33.831Z"
   },
   "75236": {
     "sidgadId": "75236",
@@ -59097,11 +59097,11 @@
   },
   "75272": {
     "sidgadId": "75272",
-    "name": "BENU CASALS ZINNO ARNAU",
+    "name": "CASALS ZINNO ARNAU",
     "birthDate": "05/10/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-04T22:47:17.932Z"
+    "fetchedAt": "2026-12-08T21:43:34.021Z"
   },
   "75273": {
     "sidgadId": "75273",
@@ -59193,11 +59193,11 @@
   },
   "75328": {
     "sidgadId": "75328",
-    "name": "BENB VALERO NAVARRO MARC",
+    "name": "VALERO NAVARRO MARC",
     "birthDate": "28/01/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:45.542Z"
+    "fetchedAt": "2026-12-08T21:43:34.209Z"
   },
   "75329": {
     "sidgadId": "75329",
@@ -59257,11 +59257,11 @@
   },
   "75344": {
     "sidgadId": "75344",
-    "name": "BENA AREGALL BARGALLÓ AUSIES",
+    "name": "AREGALL BARGALLÓ AUSIES",
     "birthDate": "29/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:17.719Z"
+    "fetchedAt": "2026-12-08T21:43:34.399Z"
   },
   "75345": {
     "sidgadId": "75345",
@@ -59369,11 +59369,11 @@
   },
   "75366": {
     "sidgadId": "75366",
-    "name": "BENA PUJADAS FERRER GUIM",
+    "name": "PUJADAS FERRER GUIM",
     "birthDate": "14/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:11.948Z"
+    "fetchedAt": "2026-12-08T21:43:34.588Z"
   },
   "75374": {
     "sidgadId": "75374",
@@ -59457,11 +59457,11 @@
   },
   "75399": {
     "sidgadId": "75399",
-    "name": "BENA OLALLA MARTIN JAN",
+    "name": "OLALLA MARTIN JAN",
     "birthDate": "11/05/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:12.179Z"
+    "fetchedAt": "2026-12-08T21:43:34.777Z"
   },
   "75403": {
     "sidgadId": "75403",
@@ -59529,11 +59529,11 @@
   },
   "75420": {
     "sidgadId": "75420",
-    "name": "BENA ROMEU ESTEVE NOA",
+    "name": "ROMEU ESTEVE NOA",
     "birthDate": "18/03/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:45.750Z"
+    "fetchedAt": "2026-12-08T21:43:34.967Z"
   },
   "75422": {
     "sidgadId": "75422",
@@ -59545,19 +59545,19 @@
   },
   "75423": {
     "sidgadId": "75423",
-    "name": "BENU COLS ESTELLER MARTI",
+    "name": "COLS ESTELLER MARTI",
     "birthDate": "19/04/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:45.958Z"
+    "fetchedAt": "2026-12-08T21:43:35.156Z"
   },
   "75424": {
     "sidgadId": "75424",
-    "name": "BENU BLADÉ GABARRÓ IU",
+    "name": "BLADÉ GABARRÓ IU",
     "birthDate": "24/11/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:46.167Z"
+    "fetchedAt": "2026-12-08T21:43:35.350Z"
   },
   "75425": {
     "sidgadId": "75425",
@@ -59585,19 +59585,19 @@
   },
   "75438": {
     "sidgadId": "75438",
-    "name": "BENU CARBÓ SERRA TON",
+    "name": "CARBÓ SERRA TON",
     "birthDate": "22/02/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:46.582Z"
+    "fetchedAt": "2026-12-08T21:43:35.540Z"
   },
   "75439": {
     "sidgadId": "75439",
-    "name": "BENU VALERA CASTELLVÍ NIL",
+    "name": "VALERA CASTELLVÍ NIL",
     "birthDate": "28/08/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:46.790Z"
+    "fetchedAt": "2026-12-08T21:43:35.728Z"
   },
   "75444": {
     "sidgadId": "75444",
@@ -59825,11 +59825,11 @@
   },
   "75503": {
     "sidgadId": "75503",
-    "name": "BENA SERRANO GARCIA MANUEL",
+    "name": "SERRANO GARCIA MANUEL",
     "birthDate": "07/10/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:46.998Z"
+    "fetchedAt": "2026-12-08T21:43:35.918Z"
   },
   "75508": {
     "sidgadId": "75508",
@@ -60081,11 +60081,11 @@
   },
   "75656": {
     "sidgadId": "75656",
-    "name": "INFA JIMÉNEZ RONDA MIKEL",
+    "name": "JIMÉNEZ RONDA MIKEL",
     "birthDate": "01/12/2012",
     "registeredTeam": null,
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:39.066Z"
+    "fetchedAt": "2026-12-08T21:43:36.108Z"
   },
   "75665": {
     "sidgadId": "75665",
@@ -60113,11 +60113,11 @@
   },
   "75680": {
     "sidgadId": "75680",
-    "name": "BENC GAROLERA MARTINEZ MARCOS",
+    "name": "GAROLERA MARTINEZ MARCOS",
     "birthDate": "28/12/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:39.266Z"
+    "fetchedAt": "2026-12-08T21:43:36.297Z"
   },
   "75689": {
     "sidgadId": "75689",
@@ -60297,11 +60297,11 @@
   },
   "75746": {
     "sidgadId": "75746",
-    "name": "BENB ARIZA BARBARA ERIC",
+    "name": "ARIZA BARBARA ERIC",
     "birthDate": "27/05/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:47.219Z"
+    "fetchedAt": "2026-12-08T21:43:36.491Z"
   },
   "75747": {
     "sidgadId": "75747",
@@ -60345,11 +60345,11 @@
   },
   "75767": {
     "sidgadId": "75767",
-    "name": "BENB HELLÍN CASTILLO DANIEL",
+    "name": "HELLÍN CASTILLO DANIEL",
     "birthDate": "09/02/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:47.425Z"
+    "fetchedAt": "2026-12-08T21:43:36.681Z"
   },
   "75768": {
     "sidgadId": "75768",
@@ -60361,11 +60361,11 @@
   },
   "75773": {
     "sidgadId": "75773",
-    "name": "BENB RECASENS SÀEZ MAIOL",
+    "name": "RECASENS SÀEZ MAIOL",
     "birthDate": "14/03/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:12.719Z"
+    "fetchedAt": "2026-12-08T21:43:36.869Z"
   },
   "75780": {
     "sidgadId": "75780",
@@ -60425,11 +60425,11 @@
   },
   "75792": {
     "sidgadId": "75792",
-    "name": "BENA ARROYO GARCIA ALBERTO",
+    "name": "ARROYO GARCIA ALBERTO",
     "birthDate": "04/04/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-10T18:15:10.317Z"
+    "fetchedAt": "2026-12-08T21:43:37.064Z"
   },
   "75793": {
     "sidgadId": "75793",
@@ -60537,27 +60537,27 @@
   },
   "75906": {
     "sidgadId": "75906",
-    "name": "BENC PEIRÓ EGEA LUCA",
+    "name": "PEIRÓ EGEA LUCA",
     "birthDate": "13/10/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-11T18:38:42.580Z"
+    "fetchedAt": "2026-12-08T21:43:37.254Z"
   },
   "75907": {
     "sidgadId": "75907",
-    "name": "BENC REIG GUIRADO ALEIX",
+    "name": "REIG GUIRADO ALEIX",
     "birthDate": "15/02/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:39.863Z"
+    "fetchedAt": "2026-12-08T21:43:37.444Z"
   },
   "75908": {
     "sidgadId": "75908",
-    "name": "BENC SANZ SUBIRACHS MATEO",
+    "name": "SANZ SUBIRACHS MATEO",
     "birthDate": "26/04/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-11T18:38:42.805Z"
+    "fetchedAt": "2026-12-08T21:43:37.634Z"
   },
   "76285": {
     "sidgadId": "76285",
@@ -60569,11 +60569,11 @@
   },
   "76286": {
     "sidgadId": "76286",
-    "name": "BENB FERNANDO FRADERA TAI",
+    "name": "FERNANDO FRADERA TAI",
     "birthDate": "05/03/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:40.140Z"
+    "fetchedAt": "2026-12-08T21:43:37.824Z"
   },
   "76288": {
     "sidgadId": "76288",
@@ -60585,11 +60585,11 @@
   },
   "76315": {
     "sidgadId": "76315",
-    "name": "BENC CARPIO MALLANDRICH MARTÍN",
+    "name": "CARPIO MALLANDRICH MARTÍN",
     "birthDate": "26/04/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": true,
-    "fetchedAt": "2026-10-11T18:38:43.030Z"
+    "fetchedAt": "2026-12-08T21:43:38.013Z"
   },
   "76344": {
     "sidgadId": "76344",
@@ -60705,19 +60705,19 @@
   },
   "76656": {
     "sidgadId": "76656",
-    "name": "BENA REMÓN ALMIRALL RUBÉN",
+    "name": "REMÓN ALMIRALL RUBÉN",
     "birthDate": "15/02/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:47.843Z"
+    "fetchedAt": "2026-12-08T21:43:38.204Z"
   },
   "76706": {
     "sidgadId": "76706",
-    "name": "BENU BROCAL DOMENE GINA",
+    "name": "BROCAL DOMENE GINA",
     "birthDate": "01/10/2016",
-    "registeredTeam": null,
-    "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:40.417Z"
+    "registeredTeam": "BENU",
+    "isGK": true,
+    "fetchedAt": "2026-12-08T21:43:38.393Z"
   },
   "76736": {
     "sidgadId": "76736",
@@ -61041,11 +61041,11 @@
   },
   "77476": {
     "sidgadId": "77476",
-    "name": "BENA AMIGO SANTIVERI POL",
+    "name": "AMIGO SANTIVERI POL",
     "birthDate": "31/08/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:48.883Z"
+    "fetchedAt": "2026-12-08T21:43:38.582Z"
   },
   "77576": {
     "sidgadId": "77576",
@@ -61241,19 +61241,19 @@
   },
   "77903": {
     "sidgadId": "77903",
-    "name": "BENA PASSARELL MOLINA TOMAS",
+    "name": "PASSARELL MOLINA TOMAS",
     "birthDate": "12/09/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": true,
-    "fetchedAt": "2026-10-12T19:45:12.949Z"
+    "fetchedAt": "2026-12-08T21:43:38.772Z"
   },
   "77970": {
     "sidgadId": "77970",
-    "name": "BENA ACUÑA GALINDO BIEL",
+    "name": "ACUÑA GALINDO BIEL",
     "birthDate": "23/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:13.260Z"
+    "fetchedAt": "2026-12-08T21:43:38.962Z"
   },
   "77979": {
     "sidgadId": "77979",
@@ -61313,11 +61313,11 @@
   },
   "78046": {
     "sidgadId": "78046",
-    "name": "BENC PADRÓ CARDELÚS MARCEL",
+    "name": "PADRÓ CARDELÚS MARCEL",
     "birthDate": "22/01/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-26T16:43:11.762Z"
+    "fetchedAt": "2026-12-08T21:43:39.153Z"
   },
   "78055": {
     "sidgadId": "78055",
@@ -61337,11 +61337,11 @@
   },
   "78101": {
     "sidgadId": "78101",
-    "name": "BENB GALIMANY MURUGÓ TON",
+    "name": "GALIMANY MURUGÓ TON",
     "birthDate": "25/01/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:49.298Z"
+    "fetchedAt": "2026-12-08T21:43:39.343Z"
   },
   "78151": {
     "sidgadId": "78151",
@@ -61369,11 +61369,11 @@
   },
   "78376": {
     "sidgadId": "78376",
-    "name": "ALEA AÑÓ AGUILERA ARNAU",
+    "name": "AÑÓ AGUILERA ARNAU",
     "birthDate": "22/08/2015",
     "registeredTeam": null,
     "isGK": false,
-    "fetchedAt": "2026-10-23T14:52:41.629Z"
+    "fetchedAt": "2026-12-08T21:43:39.533Z"
   },
   "78377": {
     "sidgadId": "78377",
@@ -61425,51 +61425,51 @@
   },
   "78397": {
     "sidgadId": "78397",
-    "name": "BENB MOLINER RODRÍGUEZ HUGO",
+    "name": "MOLINER RODRÍGUEZ HUGO",
     "birthDate": "11/10/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:41.211Z"
+    "fetchedAt": "2026-12-08T21:43:39.722Z"
   },
   "78398": {
     "sidgadId": "78398",
-    "name": "BENA BOSCH PETRÀS MARIO",
+    "name": "BOSCH PETRÀS MARIO",
     "birthDate": "07/01/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:41.411Z"
+    "fetchedAt": "2026-12-08T21:43:39.916Z"
   },
   "78401": {
     "sidgadId": "78401",
-    "name": "BENU TOLEDO ÁLVAREZ HUGO",
+    "name": "TOLEDO ÁLVAREZ HUGO",
     "birthDate": "02/03/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-09-27T18:06:24.325Z"
+    "fetchedAt": "2026-12-08T21:43:40.107Z"
   },
   "78402": {
     "sidgadId": "78402",
-    "name": "BENU HERNÁNDEZ CRUZ ALAIA",
+    "name": "HERNÁNDEZ CRUZ ALAIA",
     "birthDate": "09/12/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-09-27T18:06:24.552Z"
+    "fetchedAt": "2026-12-08T21:43:40.296Z"
   },
   "78422": {
     "sidgadId": "78422",
-    "name": "BENB GIMÉNEZ RAMOS ELOI",
+    "name": "GIMÉNEZ RAMOS ELOI",
     "birthDate": "23/06/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": true,
-    "fetchedAt": "2026-10-03T15:04:49.505Z"
+    "fetchedAt": "2026-12-08T21:43:40.486Z"
   },
   "78424": {
     "sidgadId": "78424",
-    "name": "BENB HERRANZ MARCO BERNAT",
+    "name": "HERRANZ MARCO BERNAT",
     "birthDate": "10/06/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:18.268Z"
+    "fetchedAt": "2026-12-08T21:43:40.675Z"
   },
   "78427": {
     "sidgadId": "78427",
@@ -61489,11 +61489,11 @@
   },
   "78430": {
     "sidgadId": "78430",
-    "name": "BENU DEBBOUN DEBBOUN ILYAS",
+    "name": "DEBBOUN DEBBOUN ILYAS",
     "birthDate": "05/12/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:41.809Z"
+    "fetchedAt": "2026-12-08T21:43:40.864Z"
   },
   "78431": {
     "sidgadId": "78431",
@@ -61513,19 +61513,19 @@
   },
   "78440": {
     "sidgadId": "78440",
-    "name": "BENU PEÑA LÓPEZ ADRIÀ",
+    "name": "PEÑA LÓPEZ ADRIÀ",
     "birthDate": "29/06/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:13.568Z"
+    "fetchedAt": "2026-12-08T21:43:41.053Z"
   },
   "78442": {
     "sidgadId": "78442",
-    "name": "BENU JOAN BONELL ABRIL",
+    "name": "JOAN BONELL ABRIL",
     "birthDate": "07/08/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": true,
-    "fetchedAt": "2026-10-03T15:04:49.712Z"
+    "fetchedAt": "2026-12-08T21:43:41.243Z"
   },
   "78443": {
     "sidgadId": "78443",
@@ -61545,19 +61545,19 @@
   },
   "78445": {
     "sidgadId": "78445",
-    "name": "BENB BOU MUÑOZ ARNAU",
+    "name": "BOU MUÑOZ ARNAU",
     "birthDate": "01/08/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:13.798Z"
+    "fetchedAt": "2026-12-08T21:43:41.432Z"
   },
   "78446": {
     "sidgadId": "78446",
-    "name": "BENB CALBÓ SANS JOAN",
+    "name": "CALBÓ SANS JOAN",
     "birthDate": "22/06/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:14.028Z"
+    "fetchedAt": "2026-12-08T21:43:41.621Z"
   },
   "78447": {
     "sidgadId": "78447",
@@ -61657,11 +61657,11 @@
   },
   "78468": {
     "sidgadId": "78468",
-    "name": "BENU DAUMAL ALUM BIEL",
+    "name": "DAUMAL ALUM BIEL",
     "birthDate": "16/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-11T20:46:29.010Z"
+    "fetchedAt": "2026-12-08T21:43:41.811Z"
   },
   "78469": {
     "sidgadId": "78469",
@@ -61793,27 +61793,27 @@
   },
   "78498": {
     "sidgadId": "78498",
-    "name": "BENC SEÑOR GOMEZ GAEL",
+    "name": "SEÑOR GOMEZ GAEL",
     "birthDate": "14/02/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:50.127Z"
+    "fetchedAt": "2026-12-08T21:43:42.000Z"
   },
   "78500": {
     "sidgadId": "78500",
-    "name": "BENB ARTIGAS SERRAT ALEX",
+    "name": "ARTIGAS SERRAT ALEX",
     "birthDate": "31/07/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:50.335Z"
+    "fetchedAt": "2026-12-08T21:43:42.189Z"
   },
   "78502": {
     "sidgadId": "78502",
-    "name": "BEND LUCENA BARO MARC",
+    "name": "LUCENA BARO MARC",
     "birthDate": "17/02/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BEND",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:50.542Z"
+    "fetchedAt": "2026-12-08T21:43:42.461Z"
   },
   "78503": {
     "sidgadId": "78503",
@@ -61873,19 +61873,19 @@
   },
   "78515": {
     "sidgadId": "78515",
-    "name": "BENB AGUILAR TORRAS MIQUEL",
+    "name": "AGUILAR TORRAS MIQUEL",
     "birthDate": "16/11/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": true,
-    "fetchedAt": "2026-10-03T15:04:50.751Z"
+    "fetchedAt": "2026-12-08T21:43:42.650Z"
   },
   "78516": {
     "sidgadId": "78516",
-    "name": "BENA JOVÉ MUÑOZ JAN",
+    "name": "JOVÉ MUÑOZ JAN",
     "birthDate": "26/11/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:50.957Z"
+    "fetchedAt": "2026-12-08T21:43:42.840Z"
   },
   "78517": {
     "sidgadId": "78517",
@@ -61921,11 +61921,11 @@
   },
   "78521": {
     "sidgadId": "78521",
-    "name": "BENA GUAL SOLE MARC",
+    "name": "GUAL SOLE MARC",
     "birthDate": "30/01/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:14.257Z"
+    "fetchedAt": "2026-12-08T21:43:43.030Z"
   },
   "78522": {
     "sidgadId": "78522",
@@ -62017,27 +62017,27 @@
   },
   "78536": {
     "sidgadId": "78536",
-    "name": "BENC BENAVENT MORILLAS LEO",
+    "name": "BENAVENT MORILLAS LEO",
     "birthDate": "17/10/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": true,
-    "fetchedAt": "2026-10-12T19:45:14.487Z"
+    "fetchedAt": "2026-12-08T21:43:43.219Z"
   },
   "78538": {
     "sidgadId": "78538",
-    "name": "BENC RUIZ-CASTELLANOS GÓMEZ BRUNO",
+    "name": "RUIZ-CASTELLANOS GÓMEZ BRUNO",
     "birthDate": "18/11/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:14.721Z"
+    "fetchedAt": "2026-12-08T21:43:43.408Z"
   },
   "78539": {
     "sidgadId": "78539",
-    "name": "BENC TORRENT SOLÉ SANÇA",
+    "name": "TORRENT SOLÉ SANÇA",
     "birthDate": "14/04/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:14.951Z"
+    "fetchedAt": "2026-12-08T21:43:43.676Z"
   },
   "78540": {
     "sidgadId": "78540",
@@ -62057,11 +62057,11 @@
   },
   "78542": {
     "sidgadId": "78542",
-    "name": "BENC ARIÑO AVILES ERIC",
+    "name": "ARIÑO AVILES ERIC",
     "birthDate": "22/10/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:51.578Z"
+    "fetchedAt": "2026-12-08T21:43:43.866Z"
   },
   "78543": {
     "sidgadId": "78543",
@@ -62073,11 +62073,11 @@
   },
   "78544": {
     "sidgadId": "78544",
-    "name": "BENC GISTAU GARRIGA PAU",
+    "name": "GISTAU GARRIGA PAU",
     "birthDate": "26/02/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:51.785Z"
+    "fetchedAt": "2026-12-08T21:43:44.056Z"
   },
   "78545": {
     "sidgadId": "78545",
@@ -62097,11 +62097,11 @@
   },
   "78547": {
     "sidgadId": "78547",
-    "name": "BEND CARULLA PASTOR MARTI",
+    "name": "CARULLA PASTOR MARTI",
     "birthDate": "02/05/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BEND",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:51.992Z"
+    "fetchedAt": "2026-12-08T21:43:44.244Z"
   },
   "78548": {
     "sidgadId": "78548",
@@ -62137,19 +62137,19 @@
   },
   "78552": {
     "sidgadId": "78552",
-    "name": "BENC VILALTA CODINA MARÇAL",
+    "name": "VILALTA CODINA MARÇAL",
     "birthDate": "04/01/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:52.406Z"
+    "fetchedAt": "2026-12-08T21:43:44.434Z"
   },
   "78553": {
     "sidgadId": "78553",
-    "name": "BENF ASO OLIVER ANDREU",
+    "name": "ASO OLIVER ANDREU",
     "birthDate": "31/10/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENF",
     "isGK": false,
-    "fetchedAt": "2026-10-17T16:52:33.176Z"
+    "fetchedAt": "2026-12-08T21:43:44.624Z"
   },
   "78554": {
     "sidgadId": "78554",
@@ -62265,19 +62265,19 @@
   },
   "78573": {
     "sidgadId": "78573",
-    "name": "BENA FITO FONTSECA SAM",
+    "name": "FITO FONTSECA SAM",
     "birthDate": "08/10/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:18.440Z"
+    "fetchedAt": "2026-12-08T21:43:44.815Z"
   },
   "78574": {
     "sidgadId": "78574",
-    "name": "BENA ROMEU ESPONA ADRIA",
+    "name": "ROMEU ESPONA ADRIA",
     "birthDate": "19/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": true,
-    "fetchedAt": "2026-10-03T15:04:52.613Z"
+    "fetchedAt": "2026-12-08T21:43:45.004Z"
   },
   "78575": {
     "sidgadId": "78575",
@@ -62313,11 +62313,11 @@
   },
   "78586": {
     "sidgadId": "78586",
-    "name": "PREA ROIG CUSCÓ MARTÍ",
+    "name": "ROIG CUSCÓ MARTÍ",
     "birthDate": "29/05/2018",
-    "registeredTeam": null,
+    "registeredTeam": "PREA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:52.825Z"
+    "fetchedAt": "2026-12-08T21:43:45.194Z"
   },
   "78588": {
     "sidgadId": "78588",
@@ -62329,19 +62329,19 @@
   },
   "78589": {
     "sidgadId": "78589",
-    "name": "BENU QUER MARTINEZ KENZO",
+    "name": "QUER MARTINEZ KENZO",
     "birthDate": "28/03/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:53.239Z"
+    "fetchedAt": "2026-12-08T21:43:45.384Z"
   },
   "78590": {
     "sidgadId": "78590",
-    "name": "BENC MUÑOZ FRANCOS MARC",
+    "name": "MUÑOZ FRANCOS MARC",
     "birthDate": "15/07/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:15.418Z"
+    "fetchedAt": "2026-12-08T21:43:45.574Z"
   },
   "78592": {
     "sidgadId": "78592",
@@ -62361,35 +62361,35 @@
   },
   "78594": {
     "sidgadId": "78594",
-    "name": "BENU PARADERA CABEZAS BIEL",
+    "name": "PARADERA CABEZAS BIEL",
     "birthDate": "04/05/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:53.446Z"
+    "fetchedAt": "2026-12-08T21:43:45.763Z"
   },
   "78595": {
     "sidgadId": "78595",
-    "name": "BENA GONZALO MUNNÉ ALEIX",
+    "name": "GONZALO MUNNÉ ALEIX",
     "birthDate": "18/11/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:53.657Z"
+    "fetchedAt": "2026-12-08T21:43:45.953Z"
   },
   "78596": {
     "sidgadId": "78596",
-    "name": "BENC TURRIÓN AUSIÓ ÀLEX",
+    "name": "TURRIÓN AUSIÓ ÀLEX",
     "birthDate": "18/03/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:15.649Z"
+    "fetchedAt": "2026-12-08T21:43:46.142Z"
   },
   "78597": {
     "sidgadId": "78597",
-    "name": "BENC SORIA CAMACHO POL",
+    "name": "SORIA CAMACHO POL",
     "birthDate": "16/09/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:15.880Z"
+    "fetchedAt": "2026-12-08T21:43:46.333Z"
   },
   "78598": {
     "sidgadId": "78598",
@@ -62521,11 +62521,11 @@
   },
   "78626": {
     "sidgadId": "78626",
-    "name": "BENU SABATÉ VANEGAS PAU",
+    "name": "SABATÉ VANEGAS PAU",
     "birthDate": "30/10/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:53.864Z"
+    "fetchedAt": "2026-12-08T21:43:46.523Z"
   },
   "78631": {
     "sidgadId": "78631",
@@ -62705,11 +62705,11 @@
   },
   "78673": {
     "sidgadId": "78673",
-    "name": "BENC AMORÓS DE BOTTON PAU",
+    "name": "AMORÓS DE BOTTON PAU",
     "birthDate": "10/06/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-11T18:38:43.763Z"
+    "fetchedAt": "2026-12-08T21:43:46.713Z"
   },
   "78676": {
     "sidgadId": "78676",
@@ -62897,11 +62897,11 @@
   },
   "78704": {
     "sidgadId": "78704",
-    "name": "BENB FERNÁNDEZ MORAL ROC",
+    "name": "FERNÁNDEZ MORAL ROC",
     "birthDate": "21/11/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:54.071Z"
+    "fetchedAt": "2026-12-08T21:43:46.902Z"
   },
   "78705": {
     "sidgadId": "78705",
@@ -62913,11 +62913,11 @@
   },
   "78706": {
     "sidgadId": "78706",
-    "name": "BENA IFKIRAN TUNEU JOFRE",
+    "name": "IFKIRAN TUNEU JOFRE",
     "birthDate": "14/09/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": true,
-    "fetchedAt": "2026-10-03T15:04:54.279Z"
+    "fetchedAt": "2026-12-08T21:43:47.093Z"
   },
   "78707": {
     "sidgadId": "78707",
@@ -62969,11 +62969,11 @@
   },
   "78714": {
     "sidgadId": "78714",
-    "name": "BENB CHACÓN BOLINAGA MARTÍ",
+    "name": "CHACÓN BOLINAGA MARTÍ",
     "birthDate": "25/11/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:45.002Z"
+    "fetchedAt": "2026-12-08T21:43:47.283Z"
   },
   "78715": {
     "sidgadId": "78715",
@@ -62985,19 +62985,19 @@
   },
   "78717": {
     "sidgadId": "78717",
-    "name": "BENB RUIZ CIRIA EINAR",
+    "name": "RUIZ CIRIA EINAR",
     "birthDate": "18/12/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-24T12:27:15.790Z"
+    "fetchedAt": "2026-12-08T21:43:47.472Z"
   },
   "78720": {
     "sidgadId": "78720",
-    "name": "BENB UGARTONDO CUEVAS BIEL",
+    "name": "UGARTONDO CUEVAS BIEL",
     "birthDate": "07/10/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T19:41:45.475Z"
+    "fetchedAt": "2026-12-08T21:43:47.665Z"
   },
   "78722": {
     "sidgadId": "78722",
@@ -63041,19 +63041,19 @@
   },
   "78735": {
     "sidgadId": "78735",
-    "name": "BENA OLIVÉ MASANA ARNAU",
+    "name": "OLIVÉ MASANA ARNAU",
     "birthDate": "21/09/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:54.487Z"
+    "fetchedAt": "2026-12-08T21:43:47.855Z"
   },
   "78736": {
     "sidgadId": "78736",
-    "name": "BENA EL HACHMI RABOULLI ADAM",
+    "name": "EL HACHMI RABOULLI ADAM",
     "birthDate": "17/01/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:54.694Z"
+    "fetchedAt": "2026-12-08T21:43:48.046Z"
   },
   "78741": {
     "sidgadId": "78741",
@@ -63089,11 +63089,11 @@
   },
   "78757": {
     "sidgadId": "78757",
-    "name": "BENC LAHOZ SERRANO ADRIÀ",
+    "name": "LAHOZ SERRANO ADRIÀ",
     "birthDate": "11/03/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-26T16:43:12.745Z"
+    "fetchedAt": "2026-12-08T21:43:48.237Z"
   },
   "78758": {
     "sidgadId": "78758",
@@ -63113,11 +63113,11 @@
   },
   "78762": {
     "sidgadId": "78762",
-    "name": "BENA PUJOL MARTIN PAU",
+    "name": "PUJOL MARTIN PAU",
     "birthDate": "02/04/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:16.110Z"
+    "fetchedAt": "2026-12-08T21:43:48.425Z"
   },
   "78763": {
     "sidgadId": "78763",
@@ -63137,19 +63137,19 @@
   },
   "78766": {
     "sidgadId": "78766",
-    "name": "BENC RIUS LOPEZ DANIEL",
+    "name": "RIUS LOPEZ DANIEL",
     "birthDate": "25/08/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": true,
-    "fetchedAt": "2026-10-26T16:43:12.940Z"
+    "fetchedAt": "2026-12-08T21:43:48.615Z"
   },
   "78767": {
     "sidgadId": "78767",
-    "name": "BENA SURROCA GARRIDO MARTA",
+    "name": "SURROCA GARRIDO MARTA",
     "birthDate": "24/07/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": true,
-    "fetchedAt": "2026-10-03T15:04:55.109Z"
+    "fetchedAt": "2026-12-08T21:43:51.015Z"
   },
   "78768": {
     "sidgadId": "78768",
@@ -63161,11 +63161,11 @@
   },
   "78769": {
     "sidgadId": "78769",
-    "name": "BENU SALCEDO ALZATE PAU",
+    "name": "SALCEDO ALZATE PAU",
     "birthDate": "15/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:55.316Z"
+    "fetchedAt": "2026-12-08T21:43:51.205Z"
   },
   "78770": {
     "sidgadId": "78770",
@@ -63177,19 +63177,19 @@
   },
   "78771": {
     "sidgadId": "78771",
-    "name": "BENA DELGADO TALAVERON LUCA",
+    "name": "DELGADO TALAVERON LUCA",
     "birthDate": "16/11/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:55.524Z"
+    "fetchedAt": "2026-12-08T21:43:51.396Z"
   },
   "78774": {
     "sidgadId": "78774",
-    "name": "BENA GARRIDO GALLARDO JOAN",
+    "name": "GARRIDO GALLARDO JOAN",
     "birthDate": "25/06/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:55.731Z"
+    "fetchedAt": "2026-12-08T21:43:51.586Z"
   },
   "78782": {
     "sidgadId": "78782",
@@ -63257,11 +63257,11 @@
   },
   "78800": {
     "sidgadId": "78800",
-    "name": "BENA HORDYNSKYY DAVID",
+    "name": "HORDYNSKYY DAVID",
     "birthDate": "27/10/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:55.938Z"
+    "fetchedAt": "2026-12-08T21:43:51.775Z"
   },
   "78801": {
     "sidgadId": "78801",
@@ -63281,11 +63281,11 @@
   },
   "78807": {
     "sidgadId": "78807",
-    "name": "BENB ROURA RODRÍGUEZ NIL",
+    "name": "ROURA RODRÍGUEZ NIL",
     "birthDate": "09/06/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:56.146Z"
+    "fetchedAt": "2026-12-08T21:43:51.964Z"
   },
   "78808": {
     "sidgadId": "78808",
@@ -63297,11 +63297,11 @@
   },
   "78810": {
     "sidgadId": "78810",
-    "name": "BENU SOLER I BONACHE DRAC",
+    "name": "SOLER I BONACHE DRAC",
     "birthDate": "21/11/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": true,
-    "fetchedAt": "2026-10-10T14:12:53.403Z"
+    "fetchedAt": "2026-12-08T21:43:52.154Z"
   },
   "78811": {
     "sidgadId": "78811",
@@ -63465,11 +63465,11 @@
   },
   "78883": {
     "sidgadId": "78883",
-    "name": "BENB FERRER COLL JOAN",
+    "name": "FERRER COLL JOAN",
     "birthDate": "16/04/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:56.353Z"
+    "fetchedAt": "2026-12-08T21:43:52.343Z"
   },
   "78884": {
     "sidgadId": "78884",
@@ -63665,11 +63665,11 @@
   },
   "78970": {
     "sidgadId": "78970",
-    "name": "BENA FONT MOLIST QUIM",
+    "name": "FONT MOLIST QUIM",
     "birthDate": "03/01/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:18.779Z"
+    "fetchedAt": "2026-12-08T21:43:52.533Z"
   },
   "78971": {
     "sidgadId": "78971",
@@ -63681,11 +63681,11 @@
   },
   "78975": {
     "sidgadId": "78975",
-    "name": "BENB VICO NOGUERA JOSEP",
+    "name": "VICO NOGUERA JOSEP",
     "birthDate": "12/06/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": true,
-    "fetchedAt": "2026-10-03T19:41:47.549Z"
+    "fetchedAt": "2026-12-08T21:43:52.723Z"
   },
   "78978": {
     "sidgadId": "78978",
@@ -63809,19 +63809,19 @@
   },
   "79020": {
     "sidgadId": "79020",
-    "name": "BENC LOPEZ PRATS GABRIEL",
+    "name": "LOPEZ PRATS GABRIEL",
     "birthDate": "30/06/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:56.768Z"
+    "fetchedAt": "2026-12-08T21:43:52.913Z"
   },
   "79029": {
     "sidgadId": "79029",
-    "name": "BENB RULL SOROLLA GUIM",
+    "name": "RULL SOROLLA GUIM",
     "birthDate": "04/10/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:56.976Z"
+    "fetchedAt": "2026-12-08T21:43:53.103Z"
   },
   "79031": {
     "sidgadId": "79031",
@@ -63921,11 +63921,11 @@
   },
   "79080": {
     "sidgadId": "79080",
-    "name": "BENU VARELA VICENTE",
+    "name": "VARELA VICENTE",
     "birthDate": "20/11/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T16:52:33.882Z"
+    "fetchedAt": "2026-12-08T21:43:53.292Z"
   },
   "79089": {
     "sidgadId": "79089",
@@ -64009,19 +64009,19 @@
   },
   "79137": {
     "sidgadId": "79137",
-    "name": "BENA CAPEL HERAS RAUL",
+    "name": "CAPEL HERAS RAUL",
     "birthDate": "23/04/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:57.391Z"
+    "fetchedAt": "2026-12-08T21:43:53.483Z"
   },
   "79138": {
     "sidgadId": "79138",
-    "name": "BENA RIVERA ALIAGA BLAI",
+    "name": "RIVERA ALIAGA BLAI",
     "birthDate": "31/08/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:57.600Z"
+    "fetchedAt": "2026-12-08T21:43:53.674Z"
   },
   "79140": {
     "sidgadId": "79140",
@@ -64041,11 +64041,11 @@
   },
   "79153": {
     "sidgadId": "79153",
-    "name": "BENB ALEMANY POCH MAGI",
+    "name": "ALEMANY POCH MAGI",
     "birthDate": "31/07/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:57.808Z"
+    "fetchedAt": "2026-12-08T21:43:53.863Z"
   },
   "79157": {
     "sidgadId": "79157",
@@ -64129,11 +64129,11 @@
   },
   "79181": {
     "sidgadId": "79181",
-    "name": "BENB ABADAL SURROCA ERIC",
+    "name": "ABADAL SURROCA ERIC",
     "birthDate": "24/07/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:58.224Z"
+    "fetchedAt": "2026-12-08T21:43:54.053Z"
   },
   "79185": {
     "sidgadId": "79185",
@@ -64329,19 +64329,19 @@
   },
   "79323": {
     "sidgadId": "79323",
-    "name": "BENC GONZALEZ RIVERA XOEL",
+    "name": "GONZALEZ RIVERA XOEL",
     "birthDate": "15/09/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-10T16:08:12.768Z"
+    "fetchedAt": "2026-12-08T21:43:54.243Z"
   },
   "79325": {
     "sidgadId": "79325",
-    "name": "BENC RENEDO BARRANCO JULEN",
+    "name": "RENEDO BARRANCO JULEN",
     "birthDate": "21/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-11T18:38:45.844Z"
+    "fetchedAt": "2026-12-08T21:43:54.432Z"
   },
   "79334": {
     "sidgadId": "79334",
@@ -64409,11 +64409,11 @@
   },
   "79386": {
     "sidgadId": "79386",
-    "name": "PREU MESSEGUER CASANOVAS LEO",
+    "name": "MESSEGUER CASANOVAS LEO",
     "birthDate": "01/06/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-09-26T12:41:37.896Z"
+    "fetchedAt": "2026-12-08T21:43:54.623Z"
   },
   "79393": {
     "sidgadId": "79393",
@@ -64465,11 +64465,11 @@
   },
   "79441": {
     "sidgadId": "79441",
-    "name": "BENU LOPEZ ROIG NEL",
+    "name": "LOPEZ ROIG NEL",
     "birthDate": "18/04/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T16:52:34.589Z"
+    "fetchedAt": "2026-12-08T21:43:54.813Z"
   },
   "79449": {
     "sidgadId": "79449",
@@ -64489,11 +64489,11 @@
   },
   "79461": {
     "sidgadId": "79461",
-    "name": "BENA BERTRAN SAUQUET PERE",
+    "name": "BERTRAN SAUQUET PERE",
     "birthDate": "22/12/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": true,
-    "fetchedAt": "2026-10-04T22:47:18.614Z"
+    "fetchedAt": "2026-12-08T21:43:55.001Z"
   },
   "79464": {
     "sidgadId": "79464",
@@ -64521,11 +64521,11 @@
   },
   "79475": {
     "sidgadId": "79475",
-    "name": "BENA MARTI GUMÁ PAU",
+    "name": "MARTI GUMÁ PAU",
     "birthDate": "19/09/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:58.430Z"
+    "fetchedAt": "2026-12-08T21:43:55.191Z"
   },
   "79480": {
     "sidgadId": "79480",
@@ -64569,19 +64569,19 @@
   },
   "79509": {
     "sidgadId": "79509",
-    "name": "BENC VIDAL RAMIREZ GERARD",
+    "name": "VIDAL RAMIREZ GERARD",
     "birthDate": "02/08/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-11T18:38:46.519Z"
+    "fetchedAt": "2026-12-08T21:43:55.380Z"
   },
   "79510": {
     "sidgadId": "79510",
-    "name": "BEND GIL GARCIA EUDALD",
+    "name": "GIL GARCIA EUDALD",
     "birthDate": "27/12/2017",
-    "registeredTeam": null,
-    "isGK": false,
-    "fetchedAt": "2026-10-11T18:38:46.749Z"
+    "registeredTeam": "BEND",
+    "isGK": true,
+    "fetchedAt": "2026-12-08T21:43:55.568Z"
   },
   "79511": {
     "sidgadId": "79511",
@@ -64617,11 +64617,11 @@
   },
   "79519": {
     "sidgadId": "79519",
-    "name": "BENU GARCÍA BASTIDAS NICO",
+    "name": "GARCÍA BASTIDAS NICO",
     "birthDate": "19/04/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-11T18:38:46.986Z"
+    "fetchedAt": "2026-12-08T21:43:55.757Z"
   },
   "79520": {
     "sidgadId": "79520",
@@ -64633,11 +64633,11 @@
   },
   "79521": {
     "sidgadId": "79521",
-    "name": "BENU NEBOT ESPINOSA BIEL",
+    "name": "NEBOT ESPINOSA BIEL",
     "birthDate": "28/09/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-11T18:38:47.209Z"
+    "fetchedAt": "2026-12-08T21:43:55.951Z"
   },
   "79525": {
     "sidgadId": "79525",
@@ -64665,11 +64665,11 @@
   },
   "79530": {
     "sidgadId": "79530",
-    "name": "BENC ZOU YIRONG",
+    "name": "ZOU YIRONG",
     "birthDate": "27/03/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-10T16:08:12.939Z"
+    "fetchedAt": "2026-12-08T21:43:56.140Z"
   },
   "79531": {
     "sidgadId": "79531",
@@ -64697,11 +64697,11 @@
   },
   "79535": {
     "sidgadId": "79535",
-    "name": "BENA COLLDELRAM VISTÓS BERNAT",
+    "name": "COLLDELRAM VISTÓS BERNAT",
     "birthDate": "06/09/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": true,
-    "fetchedAt": "2026-10-24T14:17:18.950Z"
+    "fetchedAt": "2026-12-08T21:43:56.328Z"
   },
   "79536": {
     "sidgadId": "79536",
@@ -64729,19 +64729,19 @@
   },
   "79539": {
     "sidgadId": "79539",
-    "name": "BENA JUVANTENY FENOSA LLUC",
+    "name": "JUVANTENY FENOSA LLUC",
     "birthDate": "16/03/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:16.806Z"
+    "fetchedAt": "2026-12-08T21:43:56.517Z"
   },
   "79544": {
     "sidgadId": "79544",
-    "name": "BENB MURADAY PEREIRAS THIAGO",
+    "name": "MURADAY PEREIRAS THIAGO",
     "birthDate": "18/05/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:02:08.946Z"
+    "fetchedAt": "2026-12-08T21:43:56.705Z"
   },
   "79548": {
     "sidgadId": "79548",
@@ -64753,11 +64753,11 @@
   },
   "79555": {
     "sidgadId": "79555",
-    "name": "BENB DELGADO SANCHEZ MAX",
+    "name": "DELGADO SANCHEZ MAX",
     "birthDate": "28/12/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-10T14:12:54.421Z"
+    "fetchedAt": "2026-12-08T21:43:56.894Z"
   },
   "79557": {
     "sidgadId": "79557",
@@ -64841,11 +64841,11 @@
   },
   "79592": {
     "sidgadId": "79592",
-    "name": "BENU TRILLO CABROL ROC",
+    "name": "TRILLO CABROL ROC",
     "birthDate": "01/11/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-11T18:38:47.658Z"
+    "fetchedAt": "2026-12-08T21:43:57.081Z"
   },
   "79598": {
     "sidgadId": "79598",
@@ -64857,11 +64857,11 @@
   },
   "79606": {
     "sidgadId": "79606",
-    "name": "ALEU DELGADO HORVATH MARTIN",
+    "name": "DELGADO HORVATH MARTIN",
     "birthDate": "20/11/2014",
     "registeredTeam": null,
     "isGK": true,
-    "fetchedAt": "2026-10-23T14:52:43.145Z"
+    "fetchedAt": "2026-12-08T21:43:57.270Z"
   },
   "79609": {
     "sidgadId": "79609",
@@ -64873,11 +64873,11 @@
   },
   "79615": {
     "sidgadId": "79615",
-    "name": "BENA MILA BENITEZ RAMON",
+    "name": "MILA BENITEZ RAMON",
     "birthDate": "14/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:17.037Z"
+    "fetchedAt": "2026-12-08T21:43:57.462Z"
   },
   "79618": {
     "sidgadId": "79618",
@@ -65089,11 +65089,11 @@
   },
   "79674": {
     "sidgadId": "79674",
-    "name": "BENC BALMES GAN JOSEP",
+    "name": "BALMES GAN JOSEP",
     "birthDate": "14/11/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:58.847Z"
+    "fetchedAt": "2026-12-08T21:43:57.650Z"
   },
   "79676": {
     "sidgadId": "79676",
@@ -65225,11 +65225,11 @@
   },
   "79703": {
     "sidgadId": "79703",
-    "name": "BENA CARRILLO MARFIL GAEL",
+    "name": "CARRILLO MARFIL GAEL",
     "birthDate": "15/09/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:59.055Z"
+    "fetchedAt": "2026-12-08T21:43:57.838Z"
   },
   "79705": {
     "sidgadId": "79705",
@@ -65273,11 +65273,11 @@
   },
   "79714": {
     "sidgadId": "79714",
-    "name": "BENB ALMATÓ BORDALLO PAU",
+    "name": "ALMATÓ BORDALLO PAU",
     "birthDate": "12/04/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": true,
-    "fetchedAt": "2026-10-12T19:45:17.731Z"
+    "fetchedAt": "2026-12-08T21:43:58.027Z"
   },
   "79715": {
     "sidgadId": "79715",
@@ -65297,19 +65297,19 @@
   },
   "79718": {
     "sidgadId": "79718",
-    "name": "BENB COMA SOY BERNAT",
+    "name": "COMA SOY BERNAT",
     "birthDate": "01/04/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:17.961Z"
+    "fetchedAt": "2026-12-08T21:43:58.216Z"
   },
   "79720": {
     "sidgadId": "79720",
-    "name": "BENB BURGAYA CASTANYER POL",
+    "name": "BURGAYA CASTANYER POL",
     "birthDate": "05/02/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:59.263Z"
+    "fetchedAt": "2026-12-08T21:43:58.404Z"
   },
   "79722": {
     "sidgadId": "79722",
@@ -65321,11 +65321,11 @@
   },
   "79726": {
     "sidgadId": "79726",
-    "name": "BENU ARIS RUBIO HUGO",
+    "name": "ARIS RUBIO HUGO",
     "birthDate": "25/08/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-24T12:27:16.950Z"
+    "fetchedAt": "2026-12-08T21:44:00.494Z"
   },
   "79728": {
     "sidgadId": "79728",
@@ -65377,19 +65377,19 @@
   },
   "79745": {
     "sidgadId": "79745",
-    "name": "BENB BARRENA DEL ESTAL ADAI",
+    "name": "BARRENA DEL ESTAL ADAI",
     "birthDate": "20/06/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:59.469Z"
+    "fetchedAt": "2026-12-08T21:44:00.683Z"
   },
   "79746": {
     "sidgadId": "79746",
-    "name": "BENB ROVIRA PAINOUS ROC",
+    "name": "ROVIRA PAINOUS ROC",
     "birthDate": "31/10/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-11T18:38:47.881Z"
+    "fetchedAt": "2026-12-08T21:44:00.873Z"
   },
   "79749": {
     "sidgadId": "79749",
@@ -65401,11 +65401,11 @@
   },
   "79753": {
     "sidgadId": "79753",
-    "name": "BENA OQUIÑENA CAMACHO ASIER",
+    "name": "OQUIÑENA CAMACHO ASIER",
     "birthDate": "03/04/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:18.191Z"
+    "fetchedAt": "2026-12-08T21:44:01.063Z"
   },
   "79754": {
     "sidgadId": "79754",
@@ -65497,19 +65497,19 @@
   },
   "79812": {
     "sidgadId": "79812",
-    "name": "BENU RAGULL MOOSECKER PAU",
+    "name": "RAGULL MOOSECKER PAU",
     "birthDate": "21/10/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:19.290Z"
+    "fetchedAt": "2026-12-08T21:44:01.252Z"
   },
   "79813": {
     "sidgadId": "79813",
-    "name": "BENU CASANOVA GOMEZ PAU",
+    "name": "CASANOVA GOMEZ PAU",
     "birthDate": "11/04/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T14:44:23.680Z"
+    "fetchedAt": "2026-12-08T21:44:01.441Z"
   },
   "79815": {
     "sidgadId": "79815",
@@ -65553,19 +65553,19 @@
   },
   "79839": {
     "sidgadId": "79839",
-    "name": "BENB CARVAJAL DER LA ROSA EIDEN",
+    "name": "CARVAJAL DE LA ROSA EIDEN",
     "birthDate": "10/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:59.677Z"
+    "fetchedAt": "2026-12-08T21:44:01.631Z"
   },
   "79840": {
     "sidgadId": "79840",
-    "name": "BENA GUDÀS BRUALLA ROGER",
+    "name": "GUDÀS BRUALLA ROGER",
     "birthDate": "07/07/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:04:59.885Z"
+    "fetchedAt": "2026-12-08T21:44:01.821Z"
   },
   "79847": {
     "sidgadId": "79847",
@@ -65633,11 +65633,11 @@
   },
   "79882": {
     "sidgadId": "79882",
-    "name": "BENB ORGA DIMITROV TONI ALI",
+    "name": "ORGA DIMITROV TONI ALI",
     "birthDate": "18/04/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": true,
-    "fetchedAt": "2026-10-12T19:45:18.422Z"
+    "fetchedAt": "2026-12-08T21:44:02.010Z"
   },
   "79884": {
     "sidgadId": "79884",
@@ -65785,19 +65785,19 @@
   },
   "79984": {
     "sidgadId": "79984",
-    "name": "BENA COLL CARBONELL ARNAU",
+    "name": "COLL CARBONELL ARNAU",
     "birthDate": "06/05/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:05:00.092Z"
+    "fetchedAt": "2026-12-08T21:44:02.278Z"
   },
   "79985": {
     "sidgadId": "79985",
-    "name": "BENA CASTELLS LASHERAS XAVIER",
+    "name": "CASTELLS LASHERAS XAVIER",
     "birthDate": "22/06/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENA",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:05:00.301Z"
+    "fetchedAt": "2026-12-08T21:44:02.468Z"
   },
   "79987": {
     "sidgadId": "79987",
@@ -65865,11 +65865,11 @@
   },
   "80020": {
     "sidgadId": "80020",
-    "name": "BENU GIL MORTE KAI",
+    "name": "GIL MORTE KAI",
     "birthDate": "13/05/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENU",
     "isGK": false,
-    "fetchedAt": "2026-10-10T14:12:54.590Z"
+    "fetchedAt": "2026-12-08T21:44:02.661Z"
   },
   "80023": {
     "sidgadId": "80023",
@@ -65881,11 +65881,11 @@
   },
   "80024": {
     "sidgadId": "80024",
-    "name": "BENB GARRIGA TELLO GERARD",
+    "name": "GARRIGA TELLO GERARD",
     "birthDate": "05/09/2016",
-    "registeredTeam": null,
+    "registeredTeam": "BENB",
     "isGK": false,
-    "fetchedAt": "2026-10-03T15:05:00.922Z"
+    "fetchedAt": "2026-12-08T21:44:02.866Z"
   },
   "80025": {
     "sidgadId": "80025",
@@ -65905,11 +65905,11 @@
   },
   "80027": {
     "sidgadId": "80027",
-    "name": "BENC FERNANDEZ TURÚ MAX",
+    "name": "FERNANDEZ TURÚ MAX",
     "birthDate": "21/08/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": true,
-    "fetchedAt": "2026-10-12T19:45:18.652Z"
+    "fetchedAt": "2026-12-08T21:44:03.055Z"
   },
   "80028": {
     "sidgadId": "80028",
@@ -65929,19 +65929,19 @@
   },
   "80032": {
     "sidgadId": "80032",
-    "name": "BENC LÓPEZ LUCAS ADRIÀ",
+    "name": "LÓPEZ LUCAS ADRIÀ",
     "birthDate": "02/09/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:18.960Z"
+    "fetchedAt": "2026-12-08T21:44:03.325Z"
   },
   "80033": {
     "sidgadId": "80033",
-    "name": "BENC CUARTIELLES RIBES ANIOL",
+    "name": "CUARTIELLES RIBES ANIOL",
     "birthDate": "15/12/2017",
-    "registeredTeam": null,
+    "registeredTeam": "BENC",
     "isGK": false,
-    "fetchedAt": "2026-10-12T19:45:19.191Z"
+    "fetchedAt": "2026-12-08T21:44:03.514Z"
   },
   "80036": {
     "sidgadId": "80036",
@@ -94263,6 +94263,306 @@
     "154351",
     "154352",
     "154353",
-    "154354"
+    "154354",
+    "146405",
+    "146412",
+    "146650",
+    "146651",
+    "152178",
+    "152680",
+    "152962",
+    "154356",
+    "154358",
+    "154357",
+    "154355",
+    "154361",
+    "154360",
+    "154359",
+    "154362",
+    "154365",
+    "154363",
+    "154364",
+    "154366",
+    "154367",
+    "154368",
+    "154370",
+    "154369",
+    "154389",
+    "154388",
+    "154390",
+    "154387",
+    "154393",
+    "154394",
+    "154419",
+    "154392",
+    "154397",
+    "154395",
+    "154396",
+    "154398",
+    "154399",
+    "154401",
+    "154400",
+    "154402",
+    "154403",
+    "154405",
+    "154404",
+    "154406",
+    "154410",
+    "154409",
+    "154408",
+    "154407",
+    "154414",
+    "154411",
+    "154413",
+    "154412",
+    "154416",
+    "154415",
+    "154417",
+    "154418",
+    "154391",
+    "154422",
+    "154420",
+    "154421",
+    "154426",
+    "154423",
+    "154424",
+    "154425",
+    "154444",
+    "154445",
+    "154446",
+    "154443",
+    "154448",
+    "154450",
+    "154447",
+    "154449",
+    "154454",
+    "154451",
+    "154452",
+    "154453",
+    "154455",
+    "154458",
+    "154456",
+    "154457",
+    "154459",
+    "154462",
+    "154460",
+    "154461",
+    "154463",
+    "154464",
+    "154466",
+    "154465",
+    "154469",
+    "154468",
+    "154467",
+    "154470",
+    "154472",
+    "154471",
+    "154473",
+    "154474",
+    "154477",
+    "154478",
+    "154475",
+    "154476",
+    "154479",
+    "154482",
+    "154481",
+    "154480",
+    "154499",
+    "154501",
+    "154502",
+    "154500",
+    "154503",
+    "154506",
+    "154505",
+    "154504",
+    "154507",
+    "154508",
+    "154509",
+    "154510",
+    "154512",
+    "154514",
+    "154513",
+    "154511",
+    "154516",
+    "154517",
+    "154515",
+    "154518",
+    "154521",
+    "154522",
+    "154520",
+    "154519",
+    "154525",
+    "154526",
+    "154523",
+    "154524",
+    "154527",
+    "154528",
+    "154530",
+    "154529",
+    "154532",
+    "154534",
+    "154533",
+    "154531",
+    "154538",
+    "154535",
+    "154537",
+    "154536",
+    "154555",
+    "154556",
+    "154557",
+    "154560",
+    "154562",
+    "154561",
+    "154564",
+    "154565",
+    "154563",
+    "154570",
+    "154569",
+    "154568",
+    "154573",
+    "154571",
+    "154572",
+    "154577",
+    "154576",
+    "154578",
+    "154579",
+    "154580",
+    "154581",
+    "154584",
+    "154585",
+    "154583",
+    "154588",
+    "154590",
+    "154589",
+    "154593",
+    "154592",
+    "154591",
+    "154612",
+    "154613",
+    "154611",
+    "154618",
+    "154616",
+    "154617",
+    "154620",
+    "154619",
+    "154621",
+    "154625",
+    "154626",
+    "154624",
+    "154627",
+    "154628",
+    "154629",
+    "154633",
+    "154634",
+    "154632",
+    "154637",
+    "154635",
+    "154636",
+    "154639",
+    "154640",
+    "154641",
+    "154644",
+    "154646",
+    "154645",
+    "154649",
+    "154648",
+    "154668",
+    "154667",
+    "154669",
+    "154670",
+    "154671",
+    "154672",
+    "154680",
+    "154678",
+    "154677",
+    "154676",
+    "154679",
+    "154682",
+    "154684",
+    "154685",
+    "154686",
+    "154689",
+    "154683",
+    "154687",
+    "154694",
+    "154695",
+    "154692",
+    "154697",
+    "154698",
+    "154693",
+    "154700",
+    "154704",
+    "154705",
+    "154701",
+    "154699",
+    "154702",
+    "154710",
+    "154712",
+    "154708",
+    "154713",
+    "154709",
+    "154714",
+    "154715",
+    "154720",
+    "154721",
+    "154716",
+    "154717",
+    "154719",
+    "154725",
+    "154727",
+    "154730",
+    "154724",
+    "154728",
+    "154729",
+    "154732",
+    "154731",
+    "154736",
+    "154734",
+    "154737",
+    "154740",
+    "154742",
+    "154744",
+    "154743",
+    "154745",
+    "154746",
+    "154791",
+    "154787",
+    "154790",
+    "154792",
+    "154789",
+    "154796",
+    "154802",
+    "154798",
+    "154799",
+    "154800",
+    "154809",
+    "154804",
+    "154807",
+    "154803",
+    "154806",
+    "154813",
+    "154817",
+    "154812",
+    "154818",
+    "154815",
+    "154820",
+    "154821",
+    "154819",
+    "154825",
+    "154824",
+    "154833",
+    "154834",
+    "154828",
+    "154830",
+    "154832",
+    "154829",
+    "154835",
+    "154841",
+    "154836",
+    "154837",
+    "154840",
+    "154844",
+    "154849",
+    "154847"
   ]
 }

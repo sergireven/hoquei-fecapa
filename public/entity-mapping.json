@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:36:50.169Z",
+  "generatedAt": "2026-12-08T21:46:42.232Z",
   "rulesVersion": "v1",
   "summary": {
     "competitions": 209,
@@ -3943,19 +3943,19 @@
         "competitionCanonicalId": "cmp_6823c274d4a6"
       },
       {
-        "canonicalId": "team_6a2d6f508968",
-        "clubCanonicalId": "club_34680237e3a0",
-        "source": "jok",
-        "sourceId": "11561",
-        "sourceName": "UEH BARBERÀ",
-        "competitionCanonicalId": "cmp_6823c274d4a6"
-      },
-      {
         "canonicalId": "team_bcbcd60d8218",
         "clubCanonicalId": "club_0071e1ba9826",
         "source": "jok",
         "sourceId": "11973",
         "sourceName": "CH CALDES RECAM LÀSER",
+        "competitionCanonicalId": "cmp_6823c274d4a6"
+      },
+      {
+        "canonicalId": "team_6a2d6f508968",
+        "clubCanonicalId": "club_34680237e3a0",
+        "source": "jok",
+        "sourceId": "11561",
+        "sourceName": "UEH BARBERÀ",
         "competitionCanonicalId": "cmp_6823c274d4a6"
       },
       {
@@ -4039,19 +4039,19 @@
         "competitionCanonicalId": "cmp_6823c274d4a6"
       },
       {
-        "canonicalId": "team_ee7d84202c7c",
-        "clubCanonicalId": "club_71db361eaba3",
-        "source": "jok",
-        "sourceId": "11612",
-        "sourceName": "GIRONA CLUB HOQUEI",
-        "competitionCanonicalId": "cmp_6823c274d4a6"
-      },
-      {
         "canonicalId": "team_c100231d79f9",
         "clubCanonicalId": "club_e2a869c04690",
         "source": "jok",
         "sourceId": "12077",
         "sourceName": "IGUALADA HC",
+        "competitionCanonicalId": "cmp_6823c274d4a6"
+      },
+      {
+        "canonicalId": "team_ee7d84202c7c",
+        "clubCanonicalId": "club_71db361eaba3",
+        "source": "jok",
+        "sourceId": "11612",
+        "sourceName": "GIRONA CLUB HOQUEI",
         "competitionCanonicalId": "cmp_6823c274d4a6"
       },
       {
@@ -16753,20 +16753,20 @@
         "groupCanonicalId": "grp_aeaaf416f436"
       },
       {
-        "canonicalId": "team_6a2d6f508968",
-        "clubCanonicalId": "club_34680237e3a0",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "UEH BARBERÀ",
-        "competitionCanonicalId": "cmp_228cd19e9fee",
-        "groupCanonicalId": "grp_aeaaf416f436"
-      },
-      {
         "canonicalId": "team_bcbcd60d8218",
         "clubCanonicalId": "club_0071e1ba9826",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CH CALDES RECAM LÀSER",
+        "competitionCanonicalId": "cmp_228cd19e9fee",
+        "groupCanonicalId": "grp_aeaaf416f436"
+      },
+      {
+        "canonicalId": "team_6a2d6f508968",
+        "clubCanonicalId": "club_34680237e3a0",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "UEH BARBERÀ",
         "competitionCanonicalId": "cmp_228cd19e9fee",
         "groupCanonicalId": "grp_aeaaf416f436"
       },
@@ -16861,20 +16861,20 @@
         "groupCanonicalId": "grp_aeaaf416f436"
       },
       {
-        "canonicalId": "team_ee7d84202c7c",
-        "clubCanonicalId": "club_71db361eaba3",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "GIRONA CLUB HOQUEI",
-        "competitionCanonicalId": "cmp_228cd19e9fee",
-        "groupCanonicalId": "grp_aeaaf416f436"
-      },
-      {
         "canonicalId": "team_c100231d79f9",
         "clubCanonicalId": "club_e2a869c04690",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "IGUALADA HC",
+        "competitionCanonicalId": "cmp_228cd19e9fee",
+        "groupCanonicalId": "grp_aeaaf416f436"
+      },
+      {
+        "canonicalId": "team_ee7d84202c7c",
+        "clubCanonicalId": "club_71db361eaba3",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "GIRONA CLUB HOQUEI",
         "competitionCanonicalId": "cmp_228cd19e9fee",
         "groupCanonicalId": "grp_aeaaf416f436"
       },
@@ -30987,16 +30987,16 @@
         "sourceName": "HOQUEI CLUB RIPOLL"
       },
       {
-        "canonicalId": "club_34680237e3a0",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/233.png",
-        "sourceName": "UEH BARBERA"
-      },
-      {
         "canonicalId": "club_0071e1ba9826",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/237.png",
         "sourceName": "CH CALDES RECAM LASER"
+      },
+      {
+        "canonicalId": "club_34680237e3a0",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/233.png",
+        "sourceName": "UEH BARBERA"
       },
       {
         "canonicalId": "club_56d012fe8780",
@@ -31059,16 +31059,16 @@
         "sourceName": "CH JUNEDA"
       },
       {
-        "canonicalId": "club_71db361eaba3",
-        "source": "jok",
-        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/312_1.png",
-        "sourceName": "GIRONA CLUB HOQUEI"
-      },
-      {
         "canonicalId": "club_e2a869c04690",
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/252_1.png",
         "sourceName": "IGUALADA HC"
+      },
+      {
+        "canonicalId": "club_71db361eaba3",
+        "source": "jok",
+        "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/312_1.png",
+        "sourceName": "GIRONA CLUB HOQUEI"
       },
       {
         "canonicalId": "club_b223f7cffbc1",
@@ -32541,16 +32541,16 @@
         "sourceName": "HOQUEI CLUB RIPOLL"
       },
       {
-        "canonicalId": "club_34680237e3a0",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "UEH BARBERA"
-      },
-      {
         "canonicalId": "club_0071e1ba9826",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CH CALDES RECAM LASER"
+      },
+      {
+        "canonicalId": "club_34680237e3a0",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "UEH BARBERA"
       },
       {
         "canonicalId": "club_56d012fe8780",
@@ -32613,16 +32613,16 @@
         "sourceName": "CH JUNEDA"
       },
       {
-        "canonicalId": "club_71db361eaba3",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "GIRONA CLUB HOQUEI"
-      },
-      {
         "canonicalId": "club_e2a869c04690",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "IGUALADA HC"
+      },
+      {
+        "canonicalId": "club_71db361eaba3",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "GIRONA CLUB HOQUEI"
       },
       {
         "canonicalId": "club_7cca336f085f",
@@ -129296,7 +129296,7 @@
         "canonicalId": "acta_c4c75d98d22f",
         "source": "jok",
         "sourceId": "152680",
-        "sourceName": "vs",
+        "sourceName": "Ce Arenys De Munt A vs Rototank Bigues I Riells",
         "compSourceId": "4931",
         "compName": "ALEVÍ OR 5 (2026-27)"
       },
@@ -131240,7 +131240,7 @@
         "canonicalId": "acta_c5b02833c56d",
         "source": "jok",
         "sourceId": "152962",
-        "sourceName": "vs",
+        "sourceName": "Ce Arenys De Munt C vs Reus Deportiu C C",
         "compSourceId": "4936",
         "compName": "ALEVÍ OR 10 (2026-27)"
       },
@@ -164824,7 +164824,7 @@
         "canonicalId": "acta_9e1b62390390",
         "source": "jok",
         "sourceId": "152178",
-        "sourceName": "vs",
+        "sourceName": "Ce Arenys De Munt A vs Cp Congrés C",
         "compSourceId": "4922",
         "compName": "INFANTIL OR 6 (2026-27)"
       },
@@ -179320,7 +179320,7 @@
         "canonicalId": "acta_a571d4947c0f",
         "source": "jok",
         "sourceId": "146405",
-        "sourceName": "vs",
+        "sourceName": "Club Patí Bell-Lloc vs Ch Caldes Recam Làser",
         "compSourceId": "4864",
         "compName": "NACIONAL CATALANA MASCULINA (2026-27)"
       },
@@ -179376,7 +179376,7 @@
         "canonicalId": "acta_8febb7f67f23",
         "source": "jok",
         "sourceId": "146412",
-        "sourceName": "vs",
+        "sourceName": "Igualada Hc vs Ce Arenys De Munt Solartradex",
         "compSourceId": "4864",
         "compName": "NACIONAL CATALANA MASCULINA (2026-27)"
       },
