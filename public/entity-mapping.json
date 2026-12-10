@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:46:42.232Z",
+  "generatedAt": "2026-12-10T00:38:19.526Z",
   "rulesVersion": "v1",
   "summary": {
     "competitions": 209,
@@ -9271,19 +9271,19 @@
         "competitionCanonicalId": "cmp_ceabd14ca599"
       },
       {
-        "canonicalId": "team_93aef3becdc7",
-        "clubCanonicalId": "club_7b6bb0c4ff81",
-        "source": "jok",
-        "sourceId": "11250",
-        "sourceName": "CE ARENYS DE MUNT B",
-        "competitionCanonicalId": "cmp_ceabd14ca599"
-      },
-      {
         "canonicalId": "team_f488f7773d6c",
         "clubCanonicalId": "club_4f330387958b",
         "source": "jok",
         "sourceId": "11383",
         "sourceName": "CLUB PATI TORDERA  B",
+        "competitionCanonicalId": "cmp_ceabd14ca599"
+      },
+      {
+        "canonicalId": "team_93aef3becdc7",
+        "clubCanonicalId": "club_7b6bb0c4ff81",
+        "source": "jok",
+        "sourceId": "11250",
+        "sourceName": "CE ARENYS DE MUNT B",
         "competitionCanonicalId": "cmp_ceabd14ca599"
       },
       {
@@ -15711,14 +15711,6 @@
         "competitionCanonicalId": "cmp_f18ae63ce649"
       },
       {
-        "canonicalId": "team_29191d202828",
-        "clubCanonicalId": "club_6a89af40ce2f",
-        "source": "jok",
-        "sourceId": null,
-        "sourceName": "CLUB D'ESPORTS VENDRELL",
-        "competitionCanonicalId": "cmp_f18ae63ce649"
-      },
-      {
         "canonicalId": "team_7a811ffe97fe",
         "clubCanonicalId": "club_b0d61ab464a0",
         "source": "jok",
@@ -15732,6 +15724,14 @@
         "source": "jok",
         "sourceId": null,
         "sourceName": "CE NOIA VETERANS",
+        "competitionCanonicalId": "cmp_f18ae63ce649"
+      },
+      {
+        "canonicalId": "team_29191d202828",
+        "clubCanonicalId": "club_6a89af40ce2f",
+        "source": "jok",
+        "sourceId": null,
+        "sourceName": "CLUB D'ESPORTS VENDRELL",
         "competitionCanonicalId": "cmp_f18ae63ce649"
       },
       {
@@ -15759,19 +15759,19 @@
         "competitionCanonicalId": "cmp_ad2f1bda7f7f"
       },
       {
-        "canonicalId": "team_ba305ab8c00d",
-        "clubCanonicalId": "club_c06980d310b6",
-        "source": "jok",
-        "sourceId": null,
-        "sourceName": "HCSENTMENAT",
-        "competitionCanonicalId": "cmp_ad2f1bda7f7f"
-      },
-      {
         "canonicalId": "team_7313eac1984b",
         "clubCanonicalId": "club_f11fcfa16b25",
         "source": "jok",
         "sourceId": null,
         "sourceName": "CHP SANT FELIU",
+        "competitionCanonicalId": "cmp_ad2f1bda7f7f"
+      },
+      {
+        "canonicalId": "team_ba305ab8c00d",
+        "clubCanonicalId": "club_c06980d310b6",
+        "source": "jok",
+        "sourceId": null,
+        "sourceName": "HCSENTMENAT",
         "competitionCanonicalId": "cmp_ad2f1bda7f7f"
       },
       {
@@ -22189,20 +22189,20 @@
         "groupCanonicalId": "grp_b9ac5c991bc8"
       },
       {
-        "canonicalId": "team_93aef3becdc7",
-        "clubCanonicalId": "club_7b6bb0c4ff81",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CE ARENYS DE MUNT B",
-        "competitionCanonicalId": "cmp_0b0caf6990f8",
-        "groupCanonicalId": "grp_b9ac5c991bc8"
-      },
-      {
         "canonicalId": "team_f488f7773d6c",
         "clubCanonicalId": "club_4f330387958b",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CLUB PATI TORDERA B",
+        "competitionCanonicalId": "cmp_0b0caf6990f8",
+        "groupCanonicalId": "grp_b9ac5c991bc8"
+      },
+      {
+        "canonicalId": "team_93aef3becdc7",
+        "clubCanonicalId": "club_7b6bb0c4ff81",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CE ARENYS DE MUNT B",
         "competitionCanonicalId": "cmp_0b0caf6990f8",
         "groupCanonicalId": "grp_b9ac5c991bc8"
       },
@@ -30460,15 +30460,6 @@
         "groupCanonicalId": "grp_e22f5af566f7"
       },
       {
-        "canonicalId": "team_29191d202828",
-        "clubCanonicalId": "club_6a89af40ce2f",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "CLUB D'ESPORTS VENDRELL",
-        "competitionCanonicalId": "cmp_9476ab10e608",
-        "groupCanonicalId": "grp_e22f5af566f7"
-      },
-      {
         "canonicalId": "team_7a811ffe97fe",
         "clubCanonicalId": "club_b0d61ab464a0",
         "source": "fecapa",
@@ -30483,6 +30474,15 @@
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CE NOIA VETERANS",
+        "competitionCanonicalId": "cmp_9476ab10e608",
+        "groupCanonicalId": "grp_e22f5af566f7"
+      },
+      {
+        "canonicalId": "team_29191d202828",
+        "clubCanonicalId": "club_6a89af40ce2f",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "CLUB D'ESPORTS VENDRELL",
         "competitionCanonicalId": "cmp_9476ab10e608",
         "groupCanonicalId": "grp_e22f5af566f7"
       },
@@ -30514,20 +30514,20 @@
         "groupCanonicalId": "grp_1dbc53b656e1"
       },
       {
-        "canonicalId": "team_ba305ab8c00d",
-        "clubCanonicalId": "club_c06980d310b6",
-        "source": "fecapa",
-        "sourceId": null,
-        "sourceName": "HCSENTMENAT",
-        "competitionCanonicalId": "cmp_9476ab10e608",
-        "groupCanonicalId": "grp_1dbc53b656e1"
-      },
-      {
         "canonicalId": "team_7313eac1984b",
         "clubCanonicalId": "club_f11fcfa16b25",
         "source": "fecapa",
         "sourceId": null,
         "sourceName": "CHP SANT FELIU",
+        "competitionCanonicalId": "cmp_9476ab10e608",
+        "groupCanonicalId": "grp_1dbc53b656e1"
+      },
+      {
+        "canonicalId": "team_ba305ab8c00d",
+        "clubCanonicalId": "club_c06980d310b6",
+        "source": "fecapa",
+        "sourceId": null,
+        "sourceName": "HCSENTMENAT",
         "competitionCanonicalId": "cmp_9476ab10e608",
         "groupCanonicalId": "grp_1dbc53b656e1"
       },
@@ -177912,7 +177912,7 @@
         "canonicalId": "acta_ba6ff8622038",
         "source": "jok",
         "sourceId": "151729",
-        "sourceName": "vs",
+        "sourceName": "Club Pati Tordera B vs Ueh Barberà A",
         "compSourceId": "4914",
         "compName": "JUVENIL OR 8 (2026-27)"
       },
