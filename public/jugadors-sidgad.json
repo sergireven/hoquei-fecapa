@@ -41,11 +41,11 @@
   },
   "7591": {
     "sidgadId": "7591",
-    "name": "OKL GRANE CIUDAD SERGI",
+    "name": "GRANE CIUDAD SERGI",
     "birthDate": "10/05/1997",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-31T14:18:04.187Z"
+    "fetchedAt": "2026-12-13T05:31:40.622Z"
   },
   "7593": {
     "sidgadId": "7593",
@@ -75,9 +75,9 @@
     "sidgadId": "7599",
     "name": "RAMIREZ CAMPS DAVID",
     "birthDate": "04/01/2002",
-    "registeredTeam": "CHMT",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:04.377Z"
+    "fetchedAt": "2026-12-13T05:31:40.790Z"
   },
   "7601": {
     "sidgadId": "7601",
@@ -169,11 +169,11 @@
   },
   "7676": {
     "sidgadId": "7676",
-    "name": "VETU TOMAS PÉREZ DAVID",
+    "name": "TOMAS PÉREZ DAVID",
     "birthDate": "19/07/1982",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:05:58.847Z"
+    "fetchedAt": "2026-12-13T05:31:40.956Z"
   },
   "7681": {
     "sidgadId": "7681",
@@ -243,9 +243,9 @@
     "sidgadId": "7729",
     "name": "LLOBET SOLER GERARD",
     "birthDate": "25/07/2001",
-    "registeredTeam": "ESPA",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:04.566Z"
+    "fetchedAt": "2026-12-13T05:31:41.122Z"
   },
   "7747": {
     "sidgadId": "7747",
@@ -281,11 +281,11 @@
   },
   "7778": {
     "sidgadId": "7778",
-    "name": "VETU ROSA CAPELLA JAUME",
+    "name": "ROSA CAPELLA JAUME",
     "birthDate": "12/11/1983",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:40.776Z"
+    "fetchedAt": "2026-12-13T05:31:41.289Z"
   },
   "7781": {
     "sidgadId": "7781",
@@ -307,17 +307,17 @@
     "sidgadId": "7790",
     "name": "LLOBET SOLER DIDAC",
     "birthDate": "18/04/1998",
-    "registeredTeam": "ESPA",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:04.756Z"
+    "fetchedAt": "2026-12-13T05:31:41.457Z"
   },
   "7793": {
     "sidgadId": "7793",
-    "name": "OKL QUEROL DE PABLO ALBERT",
+    "name": "QUEROL DE PABLO ALBERT",
     "birthDate": "01/06/1994",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:04.946Z"
+    "fetchedAt": "2026-12-13T05:31:41.625Z"
   },
   "7799": {
     "sidgadId": "7799",
@@ -393,11 +393,11 @@
   },
   "7827": {
     "sidgadId": "7827",
-    "name": "VETU CODESAL GUARDIA ALBERT",
+    "name": "CODESAL GUARDIA ALBERT",
     "birthDate": "20/01/1982",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:40.999Z"
+    "fetchedAt": "2026-12-13T05:31:41.793Z"
   },
   "7830": {
     "sidgadId": "7830",
@@ -433,11 +433,11 @@
   },
   "7845": {
     "sidgadId": "7845",
-    "name": "VETU LAHOZ PELLICER ROGER",
+    "name": "LAHOZ PELLICER ROGER",
     "birthDate": "05/01/1984",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:41.222Z"
+    "fetchedAt": "2026-12-13T05:31:41.959Z"
   },
   "7851": {
     "sidgadId": "7851",
@@ -561,11 +561,11 @@
   },
   "7931": {
     "sidgadId": "7931",
-    "name": "OKL BLANCH LLARDEN ADRIA",
+    "name": "BLANCH LLARDEN ADRIA",
     "birthDate": "10/05/2001",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:05.138Z"
+    "fetchedAt": "2026-12-13T05:31:42.127Z"
   },
   "7939": {
     "sidgadId": "7939",
@@ -641,19 +641,19 @@
   },
   "7973": {
     "sidgadId": "7973",
-    "name": "OKL PIÑOL CASTRO EDUARD",
+    "name": "PIÑOL CASTRO EDUARD",
     "birthDate": "18/01/1997",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:05.329Z"
+    "fetchedAt": "2026-12-13T05:31:42.293Z"
   },
   "7976": {
     "sidgadId": "7976",
-    "name": "SEGC CERVELLO RIBELLES JORDI",
+    "name": "CERVELLO RIBELLES JORDI",
     "birthDate": "23/04/1996",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:05.518Z"
+    "fetchedAt": "2026-12-13T05:31:42.461Z"
   },
   "7983": {
     "sidgadId": "7983",
@@ -673,11 +673,11 @@
   },
   "7994": {
     "sidgadId": "7994",
-    "name": "VETA CAIRO VALDIVIA GABRIEL",
+    "name": "CAIRO VALDIVIA GABRIEL",
     "birthDate": "07/03/1969",
-    "registeredTeam": null,
+    "registeredTeam": "VETA",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:41.446Z"
+    "fetchedAt": "2026-12-13T05:31:42.628Z"
   },
   "8000": {
     "sidgadId": "8000",
@@ -729,11 +729,11 @@
   },
   "8055": {
     "sidgadId": "8055",
-    "name": "VETU MORELL SAÑE ORIOL",
+    "name": "MORELL SAÑE ORIOL",
     "birthDate": "02/05/1983",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:41.669Z"
+    "fetchedAt": "2026-12-13T05:31:42.796Z"
   },
   "8057": {
     "sidgadId": "8057",
@@ -785,11 +785,11 @@
   },
   "8081": {
     "sidgadId": "8081",
-    "name": "OKL FERRER SANTACANA LLUIS",
+    "name": "FERRER SANTACANA LLUIS",
     "birthDate": "05/01/1990",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:05.895Z"
+    "fetchedAt": "2026-12-13T05:31:43.043Z"
   },
   "8084": {
     "sidgadId": "8084",
@@ -841,19 +841,19 @@
   },
   "8098": {
     "sidgadId": "8098",
-    "name": "OKL GALBAS PEDROL POL",
+    "name": "GALBAS PEDROL POL",
     "birthDate": "14/01/1993",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:06.086Z"
+    "fetchedAt": "2026-12-13T05:31:43.210Z"
   },
   "8105": {
     "sidgadId": "8105",
     "name": "GILABERT BOSCH PAU",
     "birthDate": "28/02/1995",
-    "registeredTeam": "PHSC",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:06.278Z"
+    "fetchedAt": "2026-12-13T05:31:43.377Z"
   },
   "8107": {
     "sidgadId": "8107",
@@ -865,11 +865,11 @@
   },
   "8108": {
     "sidgadId": "8108",
-    "name": "OKL MARTINEZ PIÑERO DAVID",
+    "name": "MARTINEZ PIÑERO DAVID",
     "birthDate": "07/06/1994",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:06.467Z"
+    "fetchedAt": "2026-12-13T05:31:43.545Z"
   },
   "8110": {
     "sidgadId": "8110",
@@ -1107,9 +1107,9 @@
     "sidgadId": "8319",
     "name": "ARCAS SÁNCHEZ XAVIER",
     "birthDate": "18/02/1998",
-    "registeredTeam": "CEV",
-    "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:06.657Z"
+    "registeredTeam": "OKL",
+    "isGK": true,
+    "fetchedAt": "2026-12-13T05:31:43.712Z"
   },
   "8322": {
     "sidgadId": "8322",
@@ -1265,11 +1265,11 @@
   },
   "8476": {
     "sidgadId": "8476",
-    "name": "OKL CARLES DOMENECH DAVID",
+    "name": "CARLES DOMENECH DAVID",
     "birthDate": "13/03/1993",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:06.846Z"
+    "fetchedAt": "2026-12-13T05:31:43.880Z"
   },
   "8478": {
     "sidgadId": "8478",
@@ -1305,11 +1305,11 @@
   },
   "8516": {
     "sidgadId": "8516",
-    "name": "VETU FANDÓS MÀRQUEZ EDGAR",
+    "name": "FANDÓS MÀRQUEZ EDGAR",
     "birthDate": "26/03/1993",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:41.894Z"
+    "fetchedAt": "2026-12-13T05:31:44.047Z"
   },
   "8522": {
     "sidgadId": "8522",
@@ -1377,19 +1377,19 @@
   },
   "8551": {
     "sidgadId": "8551",
-    "name": "OKL MACIA FERNANDEZ POL",
+    "name": "MACIA FERNANDEZ POL",
     "birthDate": "27/03/1993",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:07.040Z"
+    "fetchedAt": "2026-12-13T05:31:44.214Z"
   },
   "8553": {
     "sidgadId": "8553",
     "name": "MATEOS CRIADO JORDI GRYGORIY",
     "birthDate": "05/02/2001",
-    "registeredTeam": "GEG",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:07.230Z"
+    "fetchedAt": "2026-12-13T05:31:44.381Z"
   },
   "8564": {
     "sidgadId": "8564",
@@ -1419,17 +1419,17 @@
     "sidgadId": "8578",
     "name": "GRAU HENRIQUEZ MIQUEL",
     "birthDate": "24/03/2000",
-    "registeredTeam": "CHMT",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:07.496Z"
+    "fetchedAt": "2026-12-13T05:31:44.548Z"
   },
   "8579": {
     "sidgadId": "8579",
-    "name": "VETU ESTEVE TEIXIDOR MARC",
+    "name": "ESTEVE TEIXIDOR MARC",
     "birthDate": "16/07/1986",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:42.117Z"
+    "fetchedAt": "2026-12-13T05:31:44.716Z"
   },
   "8583": {
     "sidgadId": "8583",
@@ -1441,11 +1441,11 @@
   },
   "8588": {
     "sidgadId": "8588",
-    "name": "VETU MORRAL PASTOR JOAN",
+    "name": "MORRAL PASTOR JOAN",
     "birthDate": "30/09/1982",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:42.351Z"
+    "fetchedAt": "2026-12-13T05:31:44.884Z"
   },
   "8594": {
     "sidgadId": "8594",
@@ -1595,9 +1595,9 @@
     "sidgadId": "8697",
     "name": "VIVES BOERSMA CESAR",
     "birthDate": "03/11/1996",
-    "registeredTeam": "HCSJ",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:07.686Z"
+    "fetchedAt": "2026-12-13T05:31:45.051Z"
   },
   "8710": {
     "sidgadId": "8710",
@@ -1641,11 +1641,11 @@
   },
   "8732": {
     "sidgadId": "8732",
-    "name": "SEGC2 FORMATJÉ PALAHÍ POL",
+    "name": "FORMATJÉ PALAHÍ POL",
     "birthDate": "01/10/2003",
-    "registeredTeam": null,
+    "registeredTeam": "SEGC2",
     "isGK": true,
-    "fetchedAt": "2026-10-31T14:18:07.876Z"
+    "fetchedAt": "2026-12-13T05:31:45.218Z"
   },
   "8736": {
     "sidgadId": "8736",
@@ -1715,9 +1715,9 @@
     "sidgadId": "8784",
     "name": "URPI MATEO PERE",
     "birthDate": "20/10/2001",
-    "registeredTeam": "CEV",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:08.066Z"
+    "fetchedAt": "2026-12-13T05:31:45.385Z"
   },
   "8791": {
     "sidgadId": "8791",
@@ -1729,11 +1729,11 @@
   },
   "8792": {
     "sidgadId": "8792",
-    "name": "VETU CASTEL GRAU MIQUEL",
+    "name": "CASTEL GRAU MIQUEL",
     "birthDate": "25/11/1975",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T20:57:39.033Z"
+    "fetchedAt": "2026-12-13T05:31:45.552Z"
   },
   "8794": {
     "sidgadId": "8794",
@@ -1745,11 +1745,11 @@
   },
   "8796": {
     "sidgadId": "8796",
-    "name": "VETU MIRADO LOSADA JORGE",
+    "name": "MIRADO LOSADA JORGE",
     "birthDate": "23/10/1976",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T20:57:39.200Z"
+    "fetchedAt": "2026-12-13T05:31:45.720Z"
   },
   "8798": {
     "sidgadId": "8798",
@@ -1833,19 +1833,19 @@
   },
   "8851": {
     "sidgadId": "8851",
-    "name": "VETU CORTÉS RUIZ FRANCESC",
+    "name": "CORTÉS RUIZ FRANCESC",
     "birthDate": "27/04/1984",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:42.575Z"
+    "fetchedAt": "2026-12-13T05:31:45.967Z"
   },
   "8856": {
     "sidgadId": "8856",
-    "name": "OKL ELIAS SALVADOR ERIC",
+    "name": "ELIAS SALVADOR ERIC",
     "birthDate": "02/09/2003",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:08.333Z"
+    "fetchedAt": "2026-12-13T05:31:46.134Z"
   },
   "8859": {
     "sidgadId": "8859",
@@ -1881,11 +1881,11 @@
   },
   "8868": {
     "sidgadId": "8868",
-    "name": "OKL NONELL VENTURA PAU",
+    "name": "NONELL VENTURA PAU",
     "birthDate": "10/08/1995",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:08.522Z"
+    "fetchedAt": "2026-12-13T05:31:46.302Z"
   },
   "8871": {
     "sidgadId": "8871",
@@ -1907,9 +1907,9 @@
     "sidgadId": "8880",
     "name": "PRAT BLANCH MARC",
     "birthDate": "15/05/1995",
-    "registeredTeam": "CHO",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:08.712Z"
+    "fetchedAt": "2026-12-13T05:31:46.469Z"
   },
   "8881": {
     "sidgadId": "8881",
@@ -1985,11 +1985,11 @@
   },
   "8928": {
     "sidgadId": "8928",
-    "name": "VETU FERNANDEZ RODRIGUEZ ALBERTO",
+    "name": "FERNANDEZ RODRIGUEZ ALBERTO",
     "birthDate": "23/02/1983",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:42.799Z"
+    "fetchedAt": "2026-12-13T05:31:46.713Z"
   },
   "8954": {
     "sidgadId": "8954",
@@ -2009,11 +2009,11 @@
   },
   "8957": {
     "sidgadId": "8957",
-    "name": "VETU NACHE DACHS LLUIS",
+    "name": "NACHE DACHS LLUIS",
     "birthDate": "02/03/1987",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-11-01T17:01:43.024Z"
+    "fetchedAt": "2026-12-13T05:31:46.881Z"
   },
   "8958": {
     "sidgadId": "8958",
@@ -2105,11 +2105,11 @@
   },
   "8997": {
     "sidgadId": "8997",
-    "name": "VETA PRIVAT MARQUEZ JOAN",
+    "name": "PRIVAT MARQUEZ JOAN",
     "birthDate": "08/06/1987",
-    "registeredTeam": null,
+    "registeredTeam": "VETA",
     "isGK": false,
-    "fetchedAt": "2026-10-31T23:07:18.880Z"
+    "fetchedAt": "2026-12-13T05:31:47.049Z"
   },
   "9001": {
     "sidgadId": "9001",
@@ -2137,11 +2137,11 @@
   },
   "9008": {
     "sidgadId": "9008",
-    "name": "VETU LEON LOPEZ RUBEN",
+    "name": "LEON LOPEZ RUBEN",
     "birthDate": "02/04/1987",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-10-31T23:07:19.107Z"
+    "fetchedAt": "2026-12-13T05:31:47.217Z"
   },
   "9010": {
     "sidgadId": "9010",
@@ -2169,11 +2169,11 @@
   },
   "9015": {
     "sidgadId": "9015",
-    "name": "OKL MAÑE BENACH FERRAN",
+    "name": "MAÑE BENACH FERRAN",
     "birthDate": "10/11/1999",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-31T14:18:08.902Z"
+    "fetchedAt": "2026-12-13T05:31:47.384Z"
   },
   "9020": {
     "sidgadId": "9020",
@@ -2233,11 +2233,11 @@
   },
   "9045": {
     "sidgadId": "9045",
-    "name": "VETU GARCIA SANCHEZ JOAN MANUEL",
+    "name": "GARCIA SANCHEZ JOAN MANUEL",
     "birthDate": "12/10/1987",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:43.249Z"
+    "fetchedAt": "2026-12-13T05:31:47.550Z"
   },
   "9049": {
     "sidgadId": "9049",
@@ -2291,9 +2291,9 @@
     "sidgadId": "9077",
     "name": "PUJALS MARINE ESTEVE",
     "birthDate": "17/12/1988",
-    "registeredTeam": "CHVS",
+    "registeredTeam": "PRIC",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:09.091Z"
+    "fetchedAt": "2026-12-13T05:31:47.717Z"
   },
   "9086": {
     "sidgadId": "9086",
@@ -2369,11 +2369,11 @@
   },
   "9128": {
     "sidgadId": "9128",
-    "name": "OKL GALAN CARRASCO ADRIÁN",
+    "name": "GALAN CARRASCO ADRIÁN",
     "birthDate": "02/07/1997",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-31T14:18:09.280Z"
+    "fetchedAt": "2026-12-13T05:31:47.884Z"
   },
   "9133": {
     "sidgadId": "9133",
@@ -2409,11 +2409,11 @@
   },
   "9150": {
     "sidgadId": "9150",
-    "name": "OKL CARBONELL PASCUAL GUILLEM",
+    "name": "CARBONELL PASCUAL GUILLEM",
     "birthDate": "12/07/2000",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:09.470Z"
+    "fetchedAt": "2026-12-13T05:31:48.052Z"
   },
   "9153": {
     "sidgadId": "9153",
@@ -2497,11 +2497,11 @@
   },
   "9191": {
     "sidgadId": "9191",
-    "name": "VETA NAVARRO BARRACHINA MARC",
+    "name": "NAVARRO BARRACHINA MARC",
     "birthDate": "01/08/1982",
-    "registeredTeam": null,
+    "registeredTeam": "VETA",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:43.472Z"
+    "fetchedAt": "2026-12-13T05:31:48.220Z"
   },
   "9194": {
     "sidgadId": "9194",
@@ -2674,10 +2674,10 @@
   "9354": {
     "sidgadId": "9354",
     "name": "TORNÉ PIÑOL SERGI",
-    "birthDate": "23/06/2002",
-    "registeredTeam": "HCSJ",
+    "birthDate": "14/06/1996",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:50.201Z"
+    "fetchedAt": "2026-12-13T05:31:48.464Z"
   },
   "9356": {
     "sidgadId": "9356",
@@ -2746,18 +2746,18 @@
   "9435": {
     "sidgadId": "9435",
     "name": "PALAU MIR MARC",
-    "birthDate": "23/06/2002",
-    "registeredTeam": "CEV",
+    "birthDate": "03/02/1995",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:50.390Z"
+    "fetchedAt": "2026-12-13T05:31:48.631Z"
   },
   "9450": {
     "sidgadId": "9450",
-    "name": "OKL JANSÀ PUJOL POL",
-    "birthDate": "23/06/2002",
-    "registeredTeam": null,
+    "name": "JANSÀ PUJOL POL",
+    "birthDate": "23/02/2002",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:50.580Z"
+    "fetchedAt": "2026-12-13T05:31:48.797Z"
   },
   "9451": {
     "sidgadId": "9451",
@@ -2857,11 +2857,11 @@
   },
   "9534": {
     "sidgadId": "9534",
-    "name": "VETU MOYA SALAZAR CARLOS",
+    "name": "MOYA SALAZAR CARLOS",
     "birthDate": "31/10/1977",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:43.696Z"
+    "fetchedAt": "2026-12-13T05:31:48.964Z"
   },
   "9535": {
     "sidgadId": "9535",
@@ -2993,11 +2993,11 @@
   },
   "9587": {
     "sidgadId": "9587",
-    "name": "VETU FERRE MIRO SERGI",
+    "name": "FERRE MIRO SERGI",
     "birthDate": "25/10/1984",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:43.919Z"
+    "fetchedAt": "2026-12-13T05:31:49.130Z"
   },
   "9590": {
     "sidgadId": "9590",
@@ -3161,11 +3161,11 @@
   },
   "9673": {
     "sidgadId": "9673",
-    "name": "VETA BEL BENEYTO ALBERT",
+    "name": "BEL BENEYTO ALBERT",
     "birthDate": "28/01/1980",
-    "registeredTeam": null,
+    "registeredTeam": "VETA",
     "isGK": true,
-    "fetchedAt": "2026-11-01T17:01:44.143Z"
+    "fetchedAt": "2026-12-13T05:31:49.298Z"
   },
   "9675": {
     "sidgadId": "9675",
@@ -3185,11 +3185,11 @@
   },
   "9678": {
     "sidgadId": "9678",
-    "name": "VETA CACERES CALVERA DAVID",
+    "name": "CACERES CALVERA DAVID",
     "birthDate": "16/01/1974",
-    "registeredTeam": null,
+    "registeredTeam": "VETA",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:44.366Z"
+    "fetchedAt": "2026-12-13T05:31:49.465Z"
   },
   "9704": {
     "sidgadId": "9704",
@@ -3297,11 +3297,11 @@
   },
   "9769": {
     "sidgadId": "9769",
-    "name": "VETU BEL FRANCISCO PAU",
+    "name": "BEL FRANCISCO PAU",
     "birthDate": "13/12/1986",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:44.592Z"
+    "fetchedAt": "2026-12-13T05:31:49.633Z"
   },
   "9774": {
     "sidgadId": "9774",
@@ -3337,11 +3337,11 @@
   },
   "9803": {
     "sidgadId": "9803",
-    "name": "VETB RIBAS VALLS ENRIC",
+    "name": "RIBAS VALLS ENRIC",
     "birthDate": "01/02/1974",
-    "registeredTeam": null,
+    "registeredTeam": "VETB",
     "isGK": true,
-    "fetchedAt": "2026-10-17T14:06:02.472Z"
+    "fetchedAt": "2026-12-13T05:31:49.800Z"
   },
   "9808": {
     "sidgadId": "9808",
@@ -3409,19 +3409,19 @@
   },
   "9841": {
     "sidgadId": "9841",
-    "name": "VETU VILA MULLERAS DANI",
+    "name": "VILA MULLERAS DANI",
     "birthDate": "24/08/1976",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-31T23:07:19.333Z"
+    "fetchedAt": "2026-12-13T05:31:49.967Z"
   },
   "9847": {
     "sidgadId": "9847",
-    "name": "VETU LLUCH NUÑEZ JORDI",
+    "name": "LLUCH NUÑEZ JORDI",
     "birthDate": "03/03/1985",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:44.816Z"
+    "fetchedAt": "2026-12-13T05:31:50.133Z"
   },
   "9856": {
     "sidgadId": "9856",
@@ -3433,11 +3433,11 @@
   },
   "9858": {
     "sidgadId": "9858",
-    "name": "VETU CASSOLA SUBIRANA CRISTIAN",
+    "name": "CASSOLA SUBIRANA CRISTIAN",
     "birthDate": "17/07/1976",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-31T23:07:19.558Z"
+    "fetchedAt": "2026-12-13T05:31:50.300Z"
   },
   "9862": {
     "sidgadId": "9862",
@@ -3449,11 +3449,11 @@
   },
   "9865": {
     "sidgadId": "9865",
-    "name": "VETU GARCIA SERRA SERGIO",
+    "name": "GARCIA SERRA SERGIO",
     "birthDate": "14/08/1981",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:45.040Z"
+    "fetchedAt": "2026-12-13T05:31:50.468Z"
   },
   "9869": {
     "sidgadId": "9869",
@@ -3497,11 +3497,11 @@
   },
   "9883": {
     "sidgadId": "9883",
-    "name": "VETU DEL AMOR FABRES JORDI",
+    "name": "DEL AMOR FABRES JORDI",
     "birthDate": "02/06/1978",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:45.268Z"
+    "fetchedAt": "2026-12-13T05:31:50.636Z"
   },
   "9899": {
     "sidgadId": "9899",
@@ -3601,11 +3601,11 @@
   },
   "9989": {
     "sidgadId": "9989",
-    "name": "VETA AUBETS VELILLA MARC",
+    "name": "AUBETS VELILLA MARC",
     "birthDate": "20/02/1989",
-    "registeredTeam": null,
+    "registeredTeam": "VETA",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:45.491Z"
+    "fetchedAt": "2026-12-13T05:31:50.803Z"
   },
   "10017": {
     "sidgadId": "10017",
@@ -3689,11 +3689,11 @@
   },
   "10067": {
     "sidgadId": "10067",
-    "name": "VETU BASSOLS DACS RAMON",
+    "name": "BASSOLS DACS RAMON",
     "birthDate": "14/01/1981",
     "registeredTeam": null,
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:45.714Z"
+    "fetchedAt": "2026-12-13T05:31:50.971Z"
   },
   "10069": {
     "sidgadId": "10069",
@@ -3713,27 +3713,27 @@
   },
   "10084": {
     "sidgadId": "10084",
-    "name": "VETU ESPUÑA PEREZ OSCAR",
+    "name": "ESPUÑA PEREZ OSCAR",
     "birthDate": "25/01/1978",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-11-01T17:01:45.939Z"
+    "fetchedAt": "2026-12-13T05:31:51.138Z"
   },
   "10098": {
     "sidgadId": "10098",
     "name": "SALADRIGUES JUTGLAR ARNAU",
-    "birthDate": "23/06/2002",
-    "registeredTeam": "CHO",
+    "birthDate": "22/04/1999",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:50.770Z"
+    "fetchedAt": "2026-12-13T05:31:51.306Z"
   },
   "10109": {
     "sidgadId": "10109",
-    "name": "VETU OLIVELLA GONZALEZ SERGI",
+    "name": "OLIVELLA GONZALEZ SERGI",
     "birthDate": "29/06/1991",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:46.164Z"
+    "fetchedAt": "2026-12-13T05:31:51.474Z"
   },
   "10111": {
     "sidgadId": "10111",
@@ -3889,11 +3889,11 @@
   },
   "10196": {
     "sidgadId": "10196",
-    "name": "VETU BERRAL PLATERO JOSEP LLUIS",
+    "name": "BERRAL PLATERO JOSEP LLUIS",
     "birthDate": "20/07/1983",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:46.387Z"
+    "fetchedAt": "2026-12-13T05:31:51.641Z"
   },
   "10197": {
     "sidgadId": "10197",
@@ -3921,11 +3921,11 @@
   },
   "10202": {
     "sidgadId": "10202",
-    "name": "VETU PRAT BAULENAS JAUME",
+    "name": "PRAT BAULENAS JAUME",
     "birthDate": "17/10/1989",
     "registeredTeam": null,
     "isGK": true,
-    "fetchedAt": "2026-08-07T11:04:38.624Z"
+    "fetchedAt": "2026-12-13T05:31:51.810Z"
   },
   "10212": {
     "sidgadId": "10212",
@@ -4009,11 +4009,11 @@
   },
   "10280": {
     "sidgadId": "10280",
-    "name": "VETU PUJOL FORES GERARD",
+    "name": "PUJOL FORES GERARD",
     "birthDate": "07/01/1983",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:46.612Z"
+    "fetchedAt": "2026-12-13T05:31:52.054Z"
   },
   "10285": {
     "sidgadId": "10285",
@@ -4113,11 +4113,11 @@
   },
   "10364": {
     "sidgadId": "10364",
-    "name": "OKL FERRER DEL RIO POL",
-    "birthDate": "23/06/2002",
-    "registeredTeam": null,
+    "name": "FERRER DEL RIO POL",
+    "birthDate": "13/09/1999",
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-06T16:38:50.960Z"
+    "fetchedAt": "2026-12-13T05:31:52.222Z"
   },
   "10366": {
     "sidgadId": "10366",
@@ -4241,11 +4241,11 @@
   },
   "10423": {
     "sidgadId": "10423",
-    "name": "VETU MENA MARTI ROBERT",
+    "name": "MENA MARTI ROBERT",
     "birthDate": "14/11/1989",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T20:57:39.367Z"
+    "fetchedAt": "2026-12-13T05:31:52.389Z"
   },
   "10430": {
     "sidgadId": "10430",
@@ -4481,11 +4481,11 @@
   },
   "10555": {
     "sidgadId": "10555",
-    "name": "VETU VILAUBI JANER FRANCESC",
+    "name": "VILAUBI JANER FRANCESC",
     "birthDate": "16/05/1988",
     "registeredTeam": null,
     "isGK": false,
-    "fetchedAt": "2026-08-30T15:12:21.970Z"
+    "fetchedAt": "2026-12-13T05:31:52.556Z"
   },
   "10562": {
     "sidgadId": "10562",
@@ -4521,11 +4521,11 @@
   },
   "10579": {
     "sidgadId": "10579",
-    "name": "OKL PUIGBI MARTOS XAVIER",
-    "birthDate": "23/06/2002",
-    "registeredTeam": null,
+    "name": "PUIGBI MARTOS XAVIER",
+    "birthDate": "23/05/1987",
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-06T16:38:51.339Z"
+    "fetchedAt": "2026-12-13T05:31:52.722Z"
   },
   "10582": {
     "sidgadId": "10582",
@@ -4585,11 +4585,11 @@
   },
   "10640": {
     "sidgadId": "10640",
-    "name": "VETU MONTSERRAT RINCÓN MARÇAL",
+    "name": "MONTSERRAT RINCÓN MARÇAL",
     "birthDate": "11/08/1981",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:46.836Z"
+    "fetchedAt": "2026-12-13T05:31:52.889Z"
   },
   "10642": {
     "sidgadId": "10642",
@@ -4633,11 +4633,11 @@
   },
   "10672": {
     "sidgadId": "10672",
-    "name": "OKL COLL CABARROCAS MARÇAL",
+    "name": "COLL CABARROCAS MARÇAL",
     "birthDate": "31/07/2001",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-31T14:18:09.846Z"
+    "fetchedAt": "2026-12-13T05:31:53.057Z"
   },
   "10676": {
     "sidgadId": "10676",
@@ -4761,11 +4761,11 @@
   },
   "10760": {
     "sidgadId": "10760",
-    "name": "VETU ALVAREZ GILABERT JOSEP MARIA",
+    "name": "ALVAREZ GILABERT JOSEP MARIA",
     "birthDate": "14/10/1987",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:47.061Z"
+    "fetchedAt": "2026-12-13T05:31:53.223Z"
   },
   "10765": {
     "sidgadId": "10765",
@@ -4849,11 +4849,11 @@
   },
   "10840": {
     "sidgadId": "10840",
-    "name": "VETU COROMINAS YEBRA OSCAR",
+    "name": "COROMINAS YEBRA OSCAR",
     "birthDate": "11/10/1980",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:06.184Z"
+    "fetchedAt": "2026-12-13T05:31:53.469Z"
   },
   "10848": {
     "sidgadId": "10848",
@@ -5033,11 +5033,11 @@
   },
   "11002": {
     "sidgadId": "11002",
-    "name": "VETU LLARGUES ALSINA ORIOL",
+    "name": "LLARGUES ALSINA ORIOL",
     "birthDate": "23/02/1986",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:47.290Z"
+    "fetchedAt": "2026-12-13T05:31:53.635Z"
   },
   "11004": {
     "sidgadId": "11004",
@@ -5162,10 +5162,10 @@
   "11071": {
     "sidgadId": "11071",
     "name": "MANGAS COLL ANIOL",
-    "birthDate": "23/06/2002",
-    "registeredTeam": "CHO",
+    "birthDate": "04/09/1992",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:51.718Z"
+    "fetchedAt": "2026-12-13T05:31:53.802Z"
   },
   "11107": {
     "sidgadId": "11107",
@@ -5193,11 +5193,11 @@
   },
   "11142": {
     "sidgadId": "11142",
-    "name": "OKL CAMPS ADROGUE GERARD",
+    "name": "CAMPS ADROGUE GERARD",
     "birthDate": "12/01/1993",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-31T14:18:10.037Z"
+    "fetchedAt": "2026-12-13T05:31:53.970Z"
   },
   "11145": {
     "sidgadId": "11145",
@@ -5249,11 +5249,11 @@
   },
   "11169": {
     "sidgadId": "11169",
-    "name": "OKL AGUIRRE VELA MOISES",
-    "birthDate": "23/06/2002",
-    "registeredTeam": null,
+    "name": "AGUIRRE VELA MOISES",
+    "birthDate": "02/03/1993",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:51.908Z"
+    "fetchedAt": "2026-12-13T05:31:54.136Z"
   },
   "11173": {
     "sidgadId": "11173",
@@ -5337,11 +5337,11 @@
   },
   "11249": {
     "sidgadId": "11249",
-    "name": "OKL CARBONELL BURGADA PAU",
-    "birthDate": "23/06/2002",
-    "registeredTeam": null,
+    "name": "CARBONELL BURGADA PAU",
+    "birthDate": "03/09/2001",
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-06T16:38:52.174Z"
+    "fetchedAt": "2026-12-13T05:31:54.303Z"
   },
   "11251": {
     "sidgadId": "11251",
@@ -5385,11 +5385,11 @@
   },
   "11308": {
     "sidgadId": "11308",
-    "name": "VETU GONZALEZ SARMIENTO CRISTIAN",
+    "name": "GONZALEZ SARMIENTO CRISTIAN",
     "birthDate": "01/03/1983",
     "registeredTeam": null,
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:47.514Z"
+    "fetchedAt": "2026-12-13T05:31:54.471Z"
   },
   "11314": {
     "sidgadId": "11314",
@@ -5679,13 +5679,21 @@
     "isGK": false,
     "fetchedAt": "2026-11-23T00:36:29.196Z"
   },
+  "11609": {
+    "sidgadId": "11609",
+    "name": "VEGA MARTÍ ALBERT",
+    "birthDate": "07/05/1985",
+    "registeredTeam": "VETU",
+    "isGK": false,
+    "fetchedAt": "2026-12-13T05:31:54.638Z"
+  },
   "11613": {
     "sidgadId": "11613",
-    "name": "VETU MAS MAGRANÉ OSCAR",
+    "name": "MAS MAGRANÉ OSCAR",
     "birthDate": "18/10/1979",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T20:57:39.542Z"
+    "fetchedAt": "2026-12-13T05:31:54.805Z"
   },
   "11617": {
     "sidgadId": "11617",
@@ -5793,11 +5801,11 @@
   },
   "11696": {
     "sidgadId": "11696",
-    "name": "VETU TANTIÑÁ GIL GERARD",
+    "name": "TANTIÑÁ GIL GERARD",
     "birthDate": "16/07/1994",
     "registeredTeam": null,
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:47.738Z"
+    "fetchedAt": "2026-12-13T05:31:54.972Z"
   },
   "11706": {
     "sidgadId": "11706",
@@ -5865,11 +5873,11 @@
   },
   "11736": {
     "sidgadId": "11736",
-    "name": "VETU BOLUDA VALLCORBA XAVIER",
+    "name": "BOLUDA VALLCORBA XAVIER",
     "birthDate": "27/10/1991",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:08.287Z"
+    "fetchedAt": "2026-12-13T05:31:55.140Z"
   },
   "11740": {
     "sidgadId": "11740",
@@ -5881,11 +5889,11 @@
   },
   "11749": {
     "sidgadId": "11749",
-    "name": "OKL FERNANDEZ EXPOSITO XAVIER",
-    "birthDate": "23/06/2002",
-    "registeredTeam": null,
+    "name": "FERNANDEZ EXPOSITO XAVIER",
+    "birthDate": "07/11/2002",
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-06T16:38:52.364Z"
+    "fetchedAt": "2026-12-13T05:31:55.307Z"
   },
   "11754": {
     "sidgadId": "11754",
@@ -6065,11 +6073,11 @@
   },
   "11873": {
     "sidgadId": "11873",
-    "name": "VETU FITÓ GONZALEZ ROGER",
+    "name": "FITÓ GONZALEZ ROGER",
     "birthDate": "18/02/1977",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:09.201Z"
+    "fetchedAt": "2026-12-13T05:31:57.490Z"
   },
   "11888": {
     "sidgadId": "11888",
@@ -6153,27 +6161,27 @@
   },
   "11953": {
     "sidgadId": "11953",
-    "name": "VETU SALVADOR MESAS DAVID",
+    "name": "SALVADOR MESAS DAVID",
     "birthDate": "26/04/1980",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-11-01T20:57:39.717Z"
+    "fetchedAt": "2026-12-13T05:31:57.658Z"
   },
   "11954": {
     "sidgadId": "11954",
-    "name": "VETU CREUS CIVIT EDUARD",
+    "name": "CREUS CIVIT EDUARD",
     "birthDate": "16/09/1981",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T20:57:39.917Z"
+    "fetchedAt": "2026-12-13T05:31:57.903Z"
   },
   "11956": {
     "sidgadId": "11956",
-    "name": "VETU PIÑOL TORRECILLAS JOSEP MARIA",
+    "name": "PIÑOL TORRECILLAS JOSEP MARIA",
     "birthDate": "07/09/1990",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T20:57:40.086Z"
+    "fetchedAt": "2026-12-13T05:31:58.071Z"
   },
   "11975": {
     "sidgadId": "11975",
@@ -6273,11 +6281,11 @@
   },
   "12022": {
     "sidgadId": "12022",
-    "name": "VETU PRIMS LLOREDA ALEIX",
+    "name": "PRIMS LLOREDA ALEIX",
     "birthDate": "06/03/1986",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:09.428Z"
+    "fetchedAt": "2026-12-13T05:31:58.239Z"
   },
   "12024": {
     "sidgadId": "12024",
@@ -6297,11 +6305,11 @@
   },
   "12028": {
     "sidgadId": "12028",
-    "name": "VETU FRANCH SUSANY FERRAN",
+    "name": "FRANCH SUSANY FERRAN",
     "birthDate": "09/06/1981",
-    "registeredTeam": null,
-    "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:47.961Z"
+    "registeredTeam": "VETU",
+    "isGK": true,
+    "fetchedAt": "2026-12-13T05:31:58.408Z"
   },
   "12032": {
     "sidgadId": "12032",
@@ -6553,11 +6561,11 @@
   },
   "12251": {
     "sidgadId": "12251",
-    "name": "OKL CRESPO OLIVA JAVIER",
-    "birthDate": "04/01/2002",
-    "registeredTeam": null,
+    "name": "CRESPO OLIVA JAVIER",
+    "birthDate": "16/10/1995",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:53.209Z"
+    "fetchedAt": "2026-12-13T05:31:58.655Z"
   },
   "12253": {
     "sidgadId": "12253",
@@ -6809,11 +6817,11 @@
   },
   "12481": {
     "sidgadId": "12481",
-    "name": "OKL SERVENT AZCONA IOSU",
-    "birthDate": "04/01/2002",
-    "registeredTeam": null,
+    "name": "SERVENT AZCONA IOSU",
+    "birthDate": "08/05/2001",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:53.399Z"
+    "fetchedAt": "2026-12-13T05:31:58.903Z"
   },
   "12486": {
     "sidgadId": "12486",
@@ -6889,11 +6897,11 @@
   },
   "12523": {
     "sidgadId": "12523",
-    "name": "VETU ODENA ALVAREZ ALEXANDRE",
+    "name": "ODENA ALVAREZ ALEXANDRE",
     "birthDate": "14/11/1991",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T20:57:40.254Z"
+    "fetchedAt": "2026-12-13T05:31:59.070Z"
   },
   "12526": {
     "sidgadId": "12526",
@@ -7378,10 +7386,10 @@
   "13061": {
     "sidgadId": "13061",
     "name": "LLENAS BLADE ORIOL",
-    "birthDate": "04/01/2002",
-    "registeredTeam": "CHMT",
+    "birthDate": "04/03/2002",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:53.588Z"
+    "fetchedAt": "2026-12-13T05:31:59.238Z"
   },
   "13063": {
     "sidgadId": "13063",
@@ -7427,9 +7435,9 @@
     "sidgadId": "13075",
     "name": "PUJOL SEGURA JOAN MARC",
     "birthDate": "18/03/2004",
-    "registeredTeam": "CHM",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:10.227Z"
+    "fetchedAt": "2026-12-13T05:31:59.482Z"
   },
   "13076": {
     "sidgadId": "13076",
@@ -7491,9 +7499,9 @@
     "sidgadId": "13105",
     "name": "SERRET JOVELLS JOAN RAMON",
     "birthDate": "12/12/1994",
-    "registeredTeam": "CHM",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:10.415Z"
+    "fetchedAt": "2026-12-13T05:31:59.651Z"
   },
   "13106": {
     "sidgadId": "13106",
@@ -7507,9 +7515,9 @@
     "sidgadId": "13107",
     "name": "SERRET JOVELLS MIQUEL",
     "birthDate": "12/12/1994",
-    "registeredTeam": "CHM",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:10.605Z"
+    "fetchedAt": "2026-12-13T05:31:59.819Z"
   },
   "13112": {
     "sidgadId": "13112",
@@ -7553,11 +7561,11 @@
   },
   "13132": {
     "sidgadId": "13132",
-    "name": "OKL CASALS GIMENO RICARD",
+    "name": "CASALS GIMENO RICARD",
     "birthDate": "24/10/1994",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-03T19:41:08.989Z"
+    "fetchedAt": "2026-12-13T05:31:59.988Z"
   },
   "13136": {
     "sidgadId": "13136",
@@ -7617,11 +7625,11 @@
   },
   "13170": {
     "sidgadId": "13170",
-    "name": "OKL ROJO PEREZ SERGI",
-    "birthDate": "04/01/2002",
-    "registeredTeam": null,
+    "name": "ROJO PEREZ SERGI",
+    "birthDate": "27/09/2003",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:53.779Z"
+    "fetchedAt": "2026-12-13T05:32:00.156Z"
   },
   "13172": {
     "sidgadId": "13172",
@@ -7665,11 +7673,11 @@
   },
   "13184": {
     "sidgadId": "13184",
-    "name": "VETU PI BOSCH ROBERT",
+    "name": "PI BOSCH ROBERT",
     "birthDate": "05/11/1983",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-31T23:07:19.783Z"
+    "fetchedAt": "2026-12-13T05:32:00.322Z"
   },
   "13189": {
     "sidgadId": "13189",
@@ -7753,11 +7761,11 @@
   },
   "13258": {
     "sidgadId": "13258",
-    "name": "VETB LABORI MARTI DAVID",
+    "name": "LABORI MARTI DAVID",
     "birthDate": "12/01/1985",
-    "registeredTeam": null,
+    "registeredTeam": "VETB",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:48.184Z"
+    "fetchedAt": "2026-12-13T05:32:00.489Z"
   },
   "13260": {
     "sidgadId": "13260",
@@ -7777,11 +7785,11 @@
   },
   "13262": {
     "sidgadId": "13262",
-    "name": "VETB PUNCERNAU JEREMIAS JORDI",
+    "name": "PUNCERNAU JEREMIAS JORDI",
     "birthDate": "13/03/1985",
-    "registeredTeam": null,
+    "registeredTeam": "VETB",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:48.408Z"
+    "fetchedAt": "2026-12-13T05:32:00.657Z"
   },
   "13269": {
     "sidgadId": "13269",
@@ -7809,11 +7817,11 @@
   },
   "13273": {
     "sidgadId": "13273",
-    "name": "VETB PUNCERNAU JEREMIAS ALBERT",
+    "name": "PUNCERNAU JEREMIAS ALBERT",
     "birthDate": "02/08/1980",
-    "registeredTeam": null,
+    "registeredTeam": "VETB",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:48.632Z"
+    "fetchedAt": "2026-12-13T05:32:00.823Z"
   },
   "13274": {
     "sidgadId": "13274",
@@ -7825,19 +7833,19 @@
   },
   "13275": {
     "sidgadId": "13275",
-    "name": "VETB ARROYO PIQUET CARLES",
+    "name": "ARROYO PIQUET CARLES",
     "birthDate": "08/06/1982",
-    "registeredTeam": null,
+    "registeredTeam": "VETB",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:48.854Z"
+    "fetchedAt": "2026-12-13T05:32:00.993Z"
   },
   "13276": {
     "sidgadId": "13276",
-    "name": "VETB BOADAS BAYER DIDAC",
+    "name": "BOADAS BAYER DIDAC",
     "birthDate": "27/11/1981",
-    "registeredTeam": null,
+    "registeredTeam": "VETB",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:49.077Z"
+    "fetchedAt": "2026-12-13T05:32:01.160Z"
   },
   "13277": {
     "sidgadId": "13277",
@@ -7849,11 +7857,11 @@
   },
   "13279": {
     "sidgadId": "13279",
-    "name": "VETB LABORI BAU ALEJANDRO",
+    "name": "LABORI BAU ALEJANDRO",
     "birthDate": "19/04/1980",
-    "registeredTeam": null,
+    "registeredTeam": "VETB",
     "isGK": true,
-    "fetchedAt": "2026-11-01T17:01:49.301Z"
+    "fetchedAt": "2026-12-13T05:32:01.329Z"
   },
   "13298": {
     "sidgadId": "13298",
@@ -8001,19 +8009,19 @@
   },
   "13414": {
     "sidgadId": "13414",
-    "name": "VETU MARSIÑACH BORRAS LLUIS",
+    "name": "MARSIÑACH BORRAS LLUIS",
     "birthDate": "27/12/1979",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:49.526Z"
+    "fetchedAt": "2026-12-13T05:32:01.499Z"
   },
   "13415": {
     "sidgadId": "13415",
-    "name": "VETU GAZULLA LAMELAS RUBEN",
+    "name": "GAZULLA LAMELAS RUBEN",
     "birthDate": "11/10/1973",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:49.753Z"
+    "fetchedAt": "2026-12-13T05:32:01.666Z"
   },
   "13424": {
     "sidgadId": "13424",
@@ -8066,10 +8074,10 @@
   "13451": {
     "sidgadId": "13451",
     "name": "TARRES FIGUERAS NIL",
-    "birthDate": "04/01/2002",
-    "registeredTeam": "GEG",
+    "birthDate": "28/06/1999",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:53.969Z"
+    "fetchedAt": "2026-12-13T05:32:01.832Z"
   },
   "13457": {
     "sidgadId": "13457",
@@ -8081,11 +8089,11 @@
   },
   "13458": {
     "sidgadId": "13458",
-    "name": "VETU BALDRIS ESTEBAN MARC",
+    "name": "BALDRIS ESTEBAN MARC",
     "birthDate": "28/05/1989",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:49.983Z"
+    "fetchedAt": "2026-12-13T05:32:01.999Z"
   },
   "13468": {
     "sidgadId": "13468",
@@ -8121,11 +8129,11 @@
   },
   "13480": {
     "sidgadId": "13480",
-    "name": "VETU VENDRELL CIURANA FERRAN",
+    "name": "VENDRELL CIURANA FERRAN",
     "birthDate": "05/09/1996",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T20:57:40.421Z"
+    "fetchedAt": "2026-12-13T05:32:02.166Z"
   },
   "13482": {
     "sidgadId": "13482",
@@ -8163,17 +8171,17 @@
     "sidgadId": "13511",
     "name": "GARRIDO RODRIGUEZ IGNACIO",
     "birthDate": "06/12/1991",
-    "registeredTeam": "NOIA",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:10.796Z"
+    "fetchedAt": "2026-12-13T05:32:02.333Z"
   },
   "13521": {
     "sidgadId": "13521",
-    "name": "OKL BARTÉS QUERALTÓ JAUME",
-    "birthDate": "04/01/2002",
-    "registeredTeam": null,
+    "name": "BARTÉS QUERALTÓ JAUME",
+    "birthDate": "31/03/1995",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:54.238Z"
+    "fetchedAt": "2026-12-13T05:32:02.500Z"
   },
   "13530": {
     "sidgadId": "13530",
@@ -8257,11 +8265,11 @@
   },
   "13587": {
     "sidgadId": "13587",
-    "name": "OKL PANELLA BALLELL MARC",
+    "name": "PANELLA BALLELL MARC",
     "birthDate": "23/02/1996",
-    "registeredTeam": null,
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-06T16:38:54.430Z"
+    "fetchedAt": "2026-12-13T05:32:02.666Z"
   },
   "13604": {
     "sidgadId": "13604",
@@ -8345,11 +8353,11 @@
   },
   "13688": {
     "sidgadId": "13688",
-    "name": "VETU ANFRUNS ORTIZ GENÍS",
+    "name": "ANFRUNS ORTIZ GENÍS",
     "birthDate": "10/02/1981",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-11-01T17:01:50.236Z"
+    "fetchedAt": "2026-12-13T05:32:02.836Z"
   },
   "13699": {
     "sidgadId": "13699",
@@ -8417,11 +8425,11 @@
   },
   "13734": {
     "sidgadId": "13734",
-    "name": "OKL CANAL TRUY GIL",
-    "birthDate": "23/02/1996",
-    "registeredTeam": null,
+    "name": "CANAL TRUY GIL",
+    "birthDate": "01/04/2002",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:54.621Z"
+    "fetchedAt": "2026-12-13T05:32:03.004Z"
   },
   "13739": {
     "sidgadId": "13739",
@@ -8513,27 +8521,27 @@
   },
   "13789": {
     "sidgadId": "13789",
-    "name": "VETU PEDREIRA GONZALEZ OSCAR",
+    "name": "PEDREIRA GONZALEZ OSCAR",
     "birthDate": "18/03/1974",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:50.500Z"
+    "fetchedAt": "2026-12-13T05:32:03.173Z"
   },
   "13790": {
     "sidgadId": "13790",
-    "name": "VETU PIFARRE ESTRADA MARC",
+    "name": "PIFARRE ESTRADA MARC",
     "birthDate": "15/09/1974",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:50.725Z"
+    "fetchedAt": "2026-12-13T05:32:03.342Z"
   },
   "13792": {
     "sidgadId": "13792",
-    "name": "VETU FONT BLANCH ROGER",
+    "name": "FONT BLANCH ROGER",
     "birthDate": "05/07/1974",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:50.949Z"
+    "fetchedAt": "2026-12-13T05:32:03.508Z"
   },
   "13794": {
     "sidgadId": "13794",
@@ -8593,19 +8601,19 @@
   },
   "13844": {
     "sidgadId": "13844",
-    "name": "VET PEREZ RAMOS JUAN CARLOS",
+    "name": "PEREZ RAMOS JUAN CARLOS",
     "birthDate": "23/12/1970",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-24T19:14:08.897Z"
+    "fetchedAt": "2026-12-13T05:32:03.675Z"
   },
   "13851": {
     "sidgadId": "13851",
-    "name": "VET ORTEGA GONZALEZ LORENZO",
+    "name": "ORTEGA GONZALEZ LORENZO",
     "birthDate": "13/01/1980",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:09.218Z"
+    "fetchedAt": "2026-12-13T05:32:03.842Z"
   },
   "13854": {
     "sidgadId": "13854",
@@ -8617,19 +8625,19 @@
   },
   "13855": {
     "sidgadId": "13855",
-    "name": "VETA MAÑE MARTINEZ ALEX",
+    "name": "MAÑE MARTINEZ ALEX",
     "birthDate": "29/01/1982",
-    "registeredTeam": null,
+    "registeredTeam": "VETA",
     "isGK": true,
-    "fetchedAt": "2026-10-17T14:06:13.504Z"
+    "fetchedAt": "2026-12-13T05:32:04.008Z"
   },
   "13864": {
     "sidgadId": "13864",
-    "name": "VET OLIVÉ MARÍ SANTI",
+    "name": "OLIVÉ MARÍ SANTI",
     "birthDate": "25/06/1973",
     "registeredTeam": null,
     "isGK": false,
-    "fetchedAt": "2026-09-20T19:16:02.889Z"
+    "fetchedAt": "2026-12-13T05:32:04.177Z"
   },
   "13866": {
     "sidgadId": "13866",
@@ -8689,27 +8697,27 @@
   },
   "13896": {
     "sidgadId": "13896",
-    "name": "VETU COLL ARTIGAS JAUME",
+    "name": "COLL ARTIGUES JAUME",
     "birthDate": "06/06/1977",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-11-01T17:01:51.175Z"
+    "fetchedAt": "2026-12-13T05:32:04.345Z"
   },
   "13897": {
     "sidgadId": "13897",
-    "name": "VETU DAUMAL SAURI ENRIC",
+    "name": "DAUMAL SAURI ENRIC",
     "birthDate": "16/01/1981",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:51.411Z"
+    "fetchedAt": "2026-12-13T05:32:04.513Z"
   },
   "13901": {
     "sidgadId": "13901",
-    "name": "VET NARVAEZ HE FRANCISCO",
+    "name": "NARVAEZ HE FRANCISCO",
     "birthDate": "08/03/1968",
-    "registeredTeam": null,
+    "registeredTeam": "VET+A",
     "isGK": false,
-    "fetchedAt": "2026-09-20T19:16:03.152Z"
+    "fetchedAt": "2026-12-13T05:32:04.682Z"
   },
   "13902": {
     "sidgadId": "13902",
@@ -8729,11 +8737,19 @@
   },
   "13904": {
     "sidgadId": "13904",
-    "name": "VET BASSO CANO ALEJANDRO",
+    "name": "BASSO CANO ALEJANDRO",
     "birthDate": "03/07/1968",
-    "registeredTeam": null,
+    "registeredTeam": "VET+A",
     "isGK": false,
-    "fetchedAt": "2026-09-20T19:16:03.285Z"
+    "fetchedAt": "2026-12-13T05:32:06.684Z"
+  },
+  "13906": {
+    "sidgadId": "13906",
+    "name": "SANCHEZ VILLAVECCHIA EDUARD",
+    "birthDate": "20/07/1968",
+    "registeredTeam": "VET+A",
+    "isGK": false,
+    "fetchedAt": "2026-12-13T05:32:06.853Z"
   },
   "13914": {
     "sidgadId": "13914",
@@ -8745,11 +8761,19 @@
   },
   "13920": {
     "sidgadId": "13920",
-    "name": "VETU SANTAULARIA ARBORES ORIOL",
+    "name": "SANTAULARIA ARBORES ORIOL",
     "birthDate": "04/07/1987",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:13.730Z"
+    "fetchedAt": "2026-12-13T05:32:07.022Z"
+  },
+  "13931": {
+    "sidgadId": "13931",
+    "name": "MUNSO TORRES CARLES",
+    "birthDate": "25/03/1972",
+    "registeredTeam": "VETU",
+    "isGK": false,
+    "fetchedAt": "2026-12-13T05:32:07.190Z"
   },
   "13934": {
     "sidgadId": "13934",
@@ -8777,11 +8801,11 @@
   },
   "13947": {
     "sidgadId": "13947",
-    "name": "VET CASAS PUIG JOAN",
+    "name": "CASAS PUIG JOAN",
     "birthDate": "01/04/1966",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-10-24T19:14:09.069Z"
+    "fetchedAt": "2026-12-13T05:32:07.357Z"
   },
   "13951": {
     "sidgadId": "13951",
@@ -8793,43 +8817,43 @@
   },
   "13952": {
     "sidgadId": "13952",
-    "name": "VET SERRANO RIERA ALFONS",
+    "name": "SERRANO RIERA ALFONS",
     "birthDate": "24/11/1984",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:09.387Z"
+    "fetchedAt": "2026-12-13T05:32:07.524Z"
   },
   "13954": {
     "sidgadId": "13954",
-    "name": "VETB ARNÓ BOTEY SERGI",
+    "name": "ARNÓ BOTEY SERGI",
     "birthDate": "29/05/1977",
-    "registeredTeam": null,
+    "registeredTeam": "VETB",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:51.651Z"
+    "fetchedAt": "2026-12-13T05:32:07.692Z"
   },
   "13955": {
     "sidgadId": "13955",
-    "name": "VETA LÓPEZ SOLER CARLOS",
+    "name": "LÓPEZ SOLER CARLOS",
     "birthDate": "20/08/1981",
     "registeredTeam": null,
     "isGK": false,
-    "fetchedAt": "2026-08-30T15:12:27.435Z"
+    "fetchedAt": "2026-12-13T05:32:07.858Z"
   },
   "13960": {
     "sidgadId": "13960",
-    "name": "VET FELIU CARBONELL JOAN",
+    "name": "FELIU CARBONELL JOAN",
     "birthDate": "24/06/1978",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:09.636Z"
+    "fetchedAt": "2026-12-13T05:32:08.028Z"
   },
   "13991": {
     "sidgadId": "13991",
-    "name": "VET MAQUEDA LUQUE FERRAN",
+    "name": "MAQUEDA LUQUE FERRAN",
     "birthDate": "02/06/1978",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-10-24T19:14:09.241Z"
+    "fetchedAt": "2026-12-13T05:32:08.196Z"
   },
   "13995": {
     "sidgadId": "13995",
@@ -8857,27 +8881,27 @@
   },
   "14002": {
     "sidgadId": "14002",
-    "name": "VETU ROCA LAZARO MARC",
+    "name": "ROCA LAZARO MARC",
     "birthDate": "24/09/1983",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:13.955Z"
+    "fetchedAt": "2026-12-13T05:32:08.364Z"
   },
   "14003": {
     "sidgadId": "14003",
-    "name": "VETU RUÍZ LINARES OSCAR",
+    "name": "RUÍZ LINARES OSCAR",
     "birthDate": "29/01/1979",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-08-30T15:12:27.571Z"
+    "fetchedAt": "2026-12-13T05:32:08.608Z"
   },
   "14005": {
     "sidgadId": "14005",
-    "name": "VETU CALONGE BARRIO DAVID",
+    "name": "CALONGE BARRIO DAVID",
     "birthDate": "05/06/1986",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-10-17T14:06:14.182Z"
+    "fetchedAt": "2026-12-13T05:32:08.775Z"
   },
   "14009": {
     "sidgadId": "14009",
@@ -8905,11 +8929,11 @@
   },
   "14020": {
     "sidgadId": "14020",
-    "name": "VETA FERRER FONT BORJA",
+    "name": "FERRER FONT BORJA",
     "birthDate": "18/09/1982",
-    "registeredTeam": null,
+    "registeredTeam": "VETA",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:14.409Z"
+    "fetchedAt": "2026-12-13T05:32:08.941Z"
   },
   "14023": {
     "sidgadId": "14023",
@@ -8921,43 +8945,43 @@
   },
   "14025": {
     "sidgadId": "14025",
-    "name": "VETU SALVADOR ALAÑA PERE ISAAC",
+    "name": "SALVADOR ALAÑA PERE ISAAC",
     "birthDate": "15/05/1982",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-11-01T17:01:51.875Z"
+    "fetchedAt": "2026-12-13T05:32:09.109Z"
   },
   "14048": {
     "sidgadId": "14048",
-    "name": "VETU SARRÀ FELIP ESTANISLAU",
+    "name": "SARRÀ FELIP ESTANISLAU",
     "birthDate": "16/05/1990",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T20:57:40.588Z"
+    "fetchedAt": "2026-12-13T05:32:09.275Z"
   },
   "14055": {
     "sidgadId": "14055",
-    "name": "VET+A RAIGOSO ALVAREZ JUAN CARLOS",
+    "name": "RAIGOSO ALVAREZ JUAN CARLOS",
     "birthDate": "25/05/1969",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-09-20T19:16:03.827Z"
+    "fetchedAt": "2026-12-13T05:32:09.446Z"
   },
   "14056": {
     "sidgadId": "14056",
-    "name": "VET+A VILA AMILL ALEX",
+    "name": "VILA AMILL ALEX",
     "birthDate": "17/12/1965",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-09-20T19:16:03.965Z"
+    "fetchedAt": "2026-12-13T05:32:09.613Z"
   },
   "14057": {
     "sidgadId": "14057",
-    "name": "VET DEL MORAL MARTIN JOSE",
+    "name": "DEL MORAL MARTIN JOSE",
     "birthDate": "04/03/1974",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-10-18T12:26:29.714Z"
+    "fetchedAt": "2026-12-13T05:32:09.782Z"
   },
   "14075": {
     "sidgadId": "14075",
@@ -8978,10 +9002,10 @@
   "14079": {
     "sidgadId": "14079",
     "name": "MARCÉ PUIGDEVALL TOMAS",
-    "birthDate": "11/04/2002",
-    "registeredTeam": "CHO",
+    "birthDate": "25/08/1995",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:55.001Z"
+    "fetchedAt": "2026-12-13T05:32:09.948Z"
   },
   "14082": {
     "sidgadId": "14082",
@@ -9065,11 +9089,19 @@
   },
   "14163": {
     "sidgadId": "14163",
-    "name": "VET PUEYO NAVARRO JOSÉ",
+    "name": "PUEYO NAVARRO JOSÉ",
     "birthDate": "13/09/1975",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-09-20T19:16:04.099Z"
+    "fetchedAt": "2026-12-13T05:32:10.115Z"
+  },
+  "14166": {
+    "sidgadId": "14166",
+    "name": "ESTRADA GARCIA CARLOS",
+    "birthDate": "19/07/1988",
+    "registeredTeam": "VETU",
+    "isGK": true,
+    "fetchedAt": "2026-12-13T05:32:10.281Z"
   },
   "14186": {
     "sidgadId": "14186",
@@ -9115,9 +9147,9 @@
     "sidgadId": "14205",
     "name": "PUJOL QUINTANA GERARD",
     "birthDate": "21/09/1994",
-    "registeredTeam": "CHP",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:55.386Z"
+    "fetchedAt": "2026-12-13T05:32:12.362Z"
   },
   "14212": {
     "sidgadId": "14212",
@@ -9257,11 +9289,11 @@
   },
   "14333": {
     "sidgadId": "14333",
-    "name": "VETU CABRE RODRIGUEZ JAUME",
+    "name": "CABRE RODRIGUEZ JAUME",
     "birthDate": "09/02/1975",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T20:57:40.755Z"
+    "fetchedAt": "2026-12-13T05:32:12.540Z"
   },
   "14344": {
     "sidgadId": "14344",
@@ -9281,11 +9313,11 @@
   },
   "14358": {
     "sidgadId": "14358",
-    "name": "VETU ARCOS PRÍNCEP FRANCISCO",
+    "name": "ARCOS PRÍNCEP FRANCISCO",
     "birthDate": "18/07/1984",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T20:57:40.922Z"
+    "fetchedAt": "2026-12-13T05:32:12.707Z"
   },
   "14360": {
     "sidgadId": "14360",
@@ -9329,11 +9361,11 @@
   },
   "14415": {
     "sidgadId": "14415",
-    "name": "VETU CAÑADAS PARELLADA DAVID",
+    "name": "CAÑADAS PARELLADA DAVID",
     "birthDate": "24/05/1979",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:14.635Z"
+    "fetchedAt": "2026-12-13T05:32:12.951Z"
   },
   "14419": {
     "sidgadId": "14419",
@@ -9353,11 +9385,11 @@
   },
   "14457": {
     "sidgadId": "14457",
-    "name": "VETU FEIXAS GUASCH RAIMON",
+    "name": "FEIXAS GUASCH RAIMON",
     "birthDate": "19/02/1980",
     "registeredTeam": null,
     "isGK": true,
-    "fetchedAt": "2026-11-01T17:01:52.099Z"
+    "fetchedAt": "2026-12-13T05:32:13.117Z"
   },
   "14466": {
     "sidgadId": "14466",
@@ -9449,11 +9481,11 @@
   },
   "14562": {
     "sidgadId": "14562",
-    "name": "VETU VILA LIZANDRA SANTIAGO",
+    "name": "VILA LIZANDRA SANTIAGO",
     "birthDate": "25/07/1976",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-10-17T14:06:15.166Z"
+    "fetchedAt": "2026-12-13T05:32:13.287Z"
   },
   "14576": {
     "sidgadId": "14576",
@@ -9473,35 +9505,43 @@
   },
   "14611": {
     "sidgadId": "14611",
-    "name": "VETU TORRUS PEREZ JAUME",
+    "name": "TORRUS PEREZ JAUME",
     "birthDate": "16/06/1972",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-08-30T15:12:28.693Z"
+    "fetchedAt": "2026-12-13T05:32:13.455Z"
+  },
+  "14612": {
+    "sidgadId": "14612",
+    "name": "GARCIA FERNANDEZ SERGI",
+    "birthDate": "28/07/1975",
+    "registeredTeam": "VETU",
+    "isGK": false,
+    "fetchedAt": "2026-12-13T05:32:13.623Z"
   },
   "14617": {
     "sidgadId": "14617",
-    "name": "VETU CIURANA AYORA ALEX",
+    "name": "CIURANA AYORA ALEX",
     "birthDate": "28/11/1975",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-08-30T15:12:28.842Z"
+    "fetchedAt": "2026-12-13T05:32:13.789Z"
   },
   "14619": {
     "sidgadId": "14619",
-    "name": "VETU VIVES RUIZ LLUIS",
+    "name": "VIVES RUIZ LLUIS",
     "birthDate": "06/03/1979",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-08-30T15:12:28.990Z"
+    "fetchedAt": "2026-12-13T05:32:13.955Z"
   },
   "14623": {
     "sidgadId": "14623",
-    "name": "VETU CALDERON QUILES JOEL",
+    "name": "CALDERON QUILES JOEL",
     "birthDate": "23/10/1985",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-08-30T15:12:29.142Z"
+    "fetchedAt": "2026-12-13T05:32:14.121Z"
   },
   "14640": {
     "sidgadId": "14640",
@@ -9593,19 +9633,19 @@
   },
   "14732": {
     "sidgadId": "14732",
-    "name": "OKL RAURELL VILARÓ GUILLEM",
-    "birthDate": "21/09/1994",
-    "registeredTeam": null,
+    "name": "RAURELL VILARÓ GUILLEM",
+    "birthDate": "20/09/1998",
+    "registeredTeam": "OKL",
     "isGK": true,
-    "fetchedAt": "2026-10-06T16:38:55.577Z"
+    "fetchedAt": "2026-12-13T05:32:14.288Z"
   },
   "14737": {
     "sidgadId": "14737",
-    "name": "OKL BENITO MONTERO ALBERT",
-    "birthDate": "21/09/1994",
-    "registeredTeam": null,
+    "name": "BENITO MONTERO ALBERT",
+    "birthDate": "13/01/1992",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:55.769Z"
+    "fetchedAt": "2026-12-13T05:32:14.455Z"
   },
   "14739": {
     "sidgadId": "14739",
@@ -9665,11 +9705,11 @@
   },
   "14782": {
     "sidgadId": "14782",
-    "name": "OKL SERRA MOLIST MARTÍ",
+    "name": "SERRA MOLIST MARTÍ",
     "birthDate": "05/11/1996",
-    "registeredTeam": null,
+    "registeredTeam": "0",
     "isGK": true,
-    "fetchedAt": "2026-09-28T18:04:59.729Z"
+    "fetchedAt": "2026-12-13T05:32:14.624Z"
   },
   "14797": {
     "sidgadId": "14797",
@@ -9737,19 +9777,27 @@
   },
   "14879": {
     "sidgadId": "14879",
-    "name": "VET CÁCERES CALVERA JUAN",
+    "name": "CÁCERES CALVERA JUAN",
     "birthDate": "04/02/1968",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-10-24T19:14:09.411Z"
+    "fetchedAt": "2026-12-13T05:32:14.791Z"
+  },
+  "14884": {
+    "sidgadId": "14884",
+    "name": "GUARQUE DUCH ANTONI",
+    "birthDate": "26/01/1991",
+    "registeredTeam": "VETU",
+    "isGK": false,
+    "fetchedAt": "2026-12-13T05:32:14.958Z"
   },
   "14887": {
     "sidgadId": "14887",
-    "name": "VETA PORRAS RODENES JORDI",
+    "name": "PORRAS RODENES JORDI",
     "birthDate": "15/11/1979",
-    "registeredTeam": null,
+    "registeredTeam": "VETA",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:52.322Z"
+    "fetchedAt": "2026-12-13T05:32:15.124Z"
   },
   "14893": {
     "sidgadId": "14893",
@@ -9761,27 +9809,27 @@
   },
   "14907": {
     "sidgadId": "14907",
-    "name": "VETU ANGLADA MARTINEZ OSCAR",
+    "name": "ANGLADA MARTINEZ OSCAR",
     "birthDate": "08/05/1984",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-11-01T17:01:52.548Z"
+    "fetchedAt": "2026-12-13T05:32:15.291Z"
   },
   "14913": {
     "sidgadId": "14913",
-    "name": "VETU MARTIN ESTEBAN ENRIQUE",
+    "name": "MARTIN ESTEBAN ENRIQUE",
     "birthDate": "09/09/1972",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": true,
-    "fetchedAt": "2026-11-01T17:01:52.771Z"
+    "fetchedAt": "2026-12-13T05:32:15.458Z"
   },
   "14914": {
     "sidgadId": "14914",
-    "name": "VET LLOVERAS MESEGUE XAVIER",
+    "name": "LLOVERAS MESEGUE XAVIER",
     "birthDate": "25/03/1981",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:09.811Z"
+    "fetchedAt": "2026-12-13T05:32:15.626Z"
   },
   "14920": {
     "sidgadId": "14920",
@@ -9809,11 +9857,11 @@
   },
   "14925": {
     "sidgadId": "14925",
-    "name": "VETU ALBERT ROIG JOEL",
+    "name": "ALBERT ROIG JOEL",
     "birthDate": "07/09/1994",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:15.392Z"
+    "fetchedAt": "2026-12-13T05:32:15.792Z"
   },
   "14933": {
     "sidgadId": "14933",
@@ -9881,11 +9929,11 @@
   },
   "14990": {
     "sidgadId": "14990",
-    "name": "VETU PIERA  CATOT DAVID",
+    "name": "PIERA CATOT DAVID",
     "birthDate": "24/04/1975",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:15.846Z"
+    "fetchedAt": "2026-12-13T05:32:15.960Z"
   },
   "15002": {
     "sidgadId": "15002",
@@ -9897,11 +9945,11 @@
   },
   "15029": {
     "sidgadId": "15029",
-    "name": "VET HIDALGO HURTADO ERNESTO",
+    "name": "HIDALGO HURTADO ERNESTO",
     "birthDate": "27/12/1979",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-09-20T19:16:04.770Z"
+    "fetchedAt": "2026-12-13T05:32:16.126Z"
   },
   "15030": {
     "sidgadId": "15030",
@@ -9913,11 +9961,11 @@
   },
   "15035": {
     "sidgadId": "15035",
-    "name": "VETU SELLARES PUIG RICARD",
+    "name": "SELLARES PUIG RICARD",
     "birthDate": "01/01/1979",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:16.129Z"
+    "fetchedAt": "2026-12-13T05:32:16.297Z"
   },
   "15036": {
     "sidgadId": "15036",
@@ -10047,6 +10095,14 @@
     "isGK": true,
     "fetchedAt": "2026-09-02T05:39:00.618Z"
   },
+  "15221": {
+    "sidgadId": "15221",
+    "name": "BOADA CIURANA HONORINO",
+    "birthDate": "16/11/1990",
+    "registeredTeam": "VETU",
+    "isGK": false,
+    "fetchedAt": "2026-12-13T05:32:16.463Z"
+  },
   "15243": {
     "sidgadId": "15243",
     "name": "OKL VÁZQUEZ COMPTE MARC",
@@ -10066,10 +10122,10 @@
   "15304": {
     "sidgadId": "15304",
     "name": "GONZÁLEZ ROVIROSA MARC",
-    "birthDate": "21/09/1994",
-    "registeredTeam": "HCSJ",
+    "birthDate": "04/10/2000",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:55.960Z"
+    "fetchedAt": "2026-12-13T05:32:16.629Z"
   },
   "15336": {
     "sidgadId": "15336",
@@ -10113,11 +10169,11 @@
   },
   "15354": {
     "sidgadId": "15354",
-    "name": "VETB GARCÍA PIERNATOZZI JAVIER",
+    "name": "GARCÍA PIERNATOZZI JAVIER",
     "birthDate": "04/06/1979",
-    "registeredTeam": null,
+    "registeredTeam": "VETB",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:52.997Z"
+    "fetchedAt": "2026-12-13T05:32:18.630Z"
   },
   "15360": {
     "sidgadId": "15360",
@@ -10258,10 +10314,10 @@
   "15415": {
     "sidgadId": "15415",
     "name": "PARCERISAS CUMERAS ARNAU",
-    "birthDate": "15/08/1999",
-    "registeredTeam": "VIC",
+    "birthDate": "06/05/2002",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:56.341Z"
+    "fetchedAt": "2026-12-13T05:32:18.796Z"
   },
   "15416": {
     "sidgadId": "15416",
@@ -10353,19 +10409,19 @@
   },
   "15483": {
     "sidgadId": "15483",
-    "name": "VETA SEGARRA ALBAREDA LLUIS",
+    "name": "SEGARRA ALBAREDA LLUIS",
     "birthDate": "18/07/1971",
-    "registeredTeam": null,
+    "registeredTeam": "VETA",
     "isGK": false,
-    "fetchedAt": "2026-08-30T15:12:29.865Z"
+    "fetchedAt": "2026-12-13T05:32:19.040Z"
   },
   "15491": {
     "sidgadId": "15491",
-    "name": "VET DE MOYA TORRAS JUAN RAMON",
+    "name": "DE MOYA TORRAS JUAN RAMON",
     "birthDate": "10/04/1971",
-    "registeredTeam": null,
+    "registeredTeam": "VETA",
     "isGK": true,
-    "fetchedAt": "2026-10-10T16:08:03.074Z"
+    "fetchedAt": "2026-12-13T05:32:19.209Z"
   },
   "15494": {
     "sidgadId": "15494",
@@ -10473,11 +10529,11 @@
   },
   "15586": {
     "sidgadId": "15586",
-    "name": "VETU RUIZ SANCHEZ XAVI",
+    "name": "RUIZ SANCHEZ XAVI",
     "birthDate": "29/08/1983",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:16.356Z"
+    "fetchedAt": "2026-12-13T05:32:19.455Z"
   },
   "15588": {
     "sidgadId": "15588",
@@ -10486,6 +10542,14 @@
     "registeredTeam": "PRIC",
     "isGK": false,
     "fetchedAt": "2026-11-29T23:01:51.006Z"
+  },
+  "15594": {
+    "sidgadId": "15594",
+    "name": "FERNANDEZ DE MERA LARA OSCAR",
+    "birthDate": "01/03/1973",
+    "registeredTeam": "VETU",
+    "isGK": false,
+    "fetchedAt": "2026-12-13T05:32:19.622Z"
   },
   "15623": {
     "sidgadId": "15623",
@@ -10497,11 +10561,11 @@
   },
   "15624": {
     "sidgadId": "15624",
-    "name": "VET ESQUIUS CARRERAS EDUARD",
+    "name": "ESQUIUS CARRERAS EDUARD",
     "birthDate": "26/07/1982",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-10-18T12:26:29.885Z"
+    "fetchedAt": "2026-12-13T05:32:19.789Z"
   },
   "15647": {
     "sidgadId": "15647",
@@ -10527,29 +10591,37 @@
     "isGK": false,
     "fetchedAt": "2026-12-02T07:33:02.195Z"
   },
+  "15677": {
+    "sidgadId": "15677",
+    "name": "SELVA JUANOLA ISAAC",
+    "birthDate": "02/06/1985",
+    "registeredTeam": "VETU",
+    "isGK": false,
+    "fetchedAt": "2026-12-13T05:32:19.956Z"
+  },
   "15685": {
     "sidgadId": "15685",
-    "name": "VET VIADER CODINA ALBERT",
+    "name": "VIADER CODINA ALBERT",
     "birthDate": "24/08/1969",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-10-24T19:14:09.582Z"
+    "fetchedAt": "2026-12-13T05:32:20.123Z"
   },
   "15686": {
     "sidgadId": "15686",
-    "name": "VET BANCELLS DEULOFEU JOSEP MARIA",
+    "name": "BANCELLS DEULOFEU JOSEP MARIA",
     "birthDate": "19/11/1971",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-09-20T19:16:05.167Z"
+    "fetchedAt": "2026-12-13T05:32:20.290Z"
   },
   "15696": {
     "sidgadId": "15696",
-    "name": "OKL TRECCAGNOLI ROMERO DANIEL",
-    "birthDate": "15/08/1999",
-    "registeredTeam": null,
+    "name": "TRECCAGNOLI ROMERO DANIEL",
+    "birthDate": "02/05/2003",
+    "registeredTeam": "OKL",
     "isGK": false,
-    "fetchedAt": "2026-10-06T16:38:56.532Z"
+    "fetchedAt": "2026-12-13T05:32:20.458Z"
   },
   "15699": {
     "sidgadId": "15699",
@@ -10593,19 +10665,19 @@
   },
   "15733": {
     "sidgadId": "15733",
-    "name": "OKL LÓPEZ ANGLADA NARA",
+    "name": "LÓPEZ ANGLADA NARA",
     "birthDate": "22/07/1996",
-    "registeredTeam": null,
+    "registeredTeam": "0",
     "isGK": false,
-    "fetchedAt": "2026-10-08T17:20:08.835Z"
+    "fetchedAt": "2026-12-13T05:32:20.626Z"
   },
   "15739": {
     "sidgadId": "15739",
     "name": "SALVADO MARLES ANTONI",
     "birthDate": "13/01/2002",
-    "registeredTeam": "CAT",
+    "registeredTeam": "0",
     "isGK": false,
-    "fetchedAt": "2026-10-22T15:01:20.743Z"
+    "fetchedAt": "2026-12-13T05:32:20.794Z"
   },
   "15741": {
     "sidgadId": "15741",
@@ -10635,9 +10707,9 @@
     "sidgadId": "15826",
     "name": "COSTA QUINTANA ORIOL",
     "birthDate": "18/02/2004",
-    "registeredTeam": "GEG",
+    "registeredTeam": "SEGC2",
     "isGK": false,
-    "fetchedAt": "2026-10-31T14:18:10.985Z"
+    "fetchedAt": "2026-12-13T05:32:20.961Z"
   },
   "15830": {
     "sidgadId": "15830",
@@ -10649,11 +10721,11 @@
   },
   "15838": {
     "sidgadId": "15838",
-    "name": "VET ROIG ANGLES PERE JOSEP",
+    "name": "ROIG ANGLES PERE JOSEP",
     "birthDate": "25/08/1970",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-10-18T12:26:30.055Z"
+    "fetchedAt": "2026-12-13T05:32:21.129Z"
   },
   "15840": {
     "sidgadId": "15840",
@@ -10745,51 +10817,59 @@
   },
   "15973": {
     "sidgadId": "15973",
-    "name": "VET PEREZ NARBON SERGI",
+    "name": "PEREZ NARBON SERGI",
     "birthDate": "08/12/1972",
-    "registeredTeam": null,
+    "registeredTeam": "VET",
     "isGK": false,
-    "fetchedAt": "2026-09-20T19:16:05.305Z"
+    "fetchedAt": "2026-12-13T05:32:21.296Z"
+  },
+  "15989": {
+    "sidgadId": "15989",
+    "name": "VILLAR LLAÓ MARC",
+    "birthDate": "11/07/1991",
+    "registeredTeam": "VETU",
+    "isGK": false,
+    "fetchedAt": "2026-12-13T05:32:21.464Z"
   },
   "16005": {
     "sidgadId": "16005",
-    "name": "VETU TURON BARRABES JOAQUIM",
+    "name": "TURON BARRABES JOAQUIM",
     "birthDate": "25/01/1979",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-24T14:17:10.153Z"
+    "fetchedAt": "2026-12-13T05:32:21.710Z"
   },
   "16051": {
     "sidgadId": "16051",
-    "name": "VETU PORTAS GRIMAL JOSEP",
+    "name": "PORTAS GRIMAL JOSEP",
     "birthDate": "23/10/1972",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:53.221Z"
+    "fetchedAt": "2026-12-13T05:32:23.795Z"
   },
   "16060": {
     "sidgadId": "16060",
-    "name": "VETU MUNSO TORRES JORDI",
+    "name": "MUNSO TORRES JORDI",
     "birthDate": "10/08/1970",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:16.806Z"
+    "fetchedAt": "2026-12-13T05:32:24.044Z"
   },
   "16062": {
     "sidgadId": "16062",
-    "name": "VETU LOPEZ HITA DANI",
+    "name": "LOPEZ HITA DANI",
     "birthDate": "02/09/1979",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:53.447Z"
+    "fetchedAt": "2026-12-13T05:32:24.210Z"
   },
   "16067": {
     "sidgadId": "16067",
-    "name": "VETU AYATS PRESAS JOAN",
+    "name": "AYATS PRESAS JOAN",
     "birthDate": "18/09/1964",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-11-01T17:01:53.670Z"
+    "fetchedAt": "2026-12-13T05:32:24.455Z"
   },
   "16070": {
     "sidgadId": "16070",
@@ -10855,13 +10935,21 @@
     "isGK": false,
     "fetchedAt": "2026-09-19T14:13:28.954Z"
   },
+  "16174": {
+    "sidgadId": "16174",
+    "name": "NAVARRO CARDONA BORIS",
+    "birthDate": "05/05/1988",
+    "registeredTeam": "VETU",
+    "isGK": true,
+    "fetchedAt": "2026-12-13T05:32:24.622Z"
+  },
   "16196": {
     "sidgadId": "16196",
-    "name": "VETU BERGÉ CARNÉ ROBERT",
+    "name": "BERGÉ CARNÉ ROBERT",
     "birthDate": "16/02/1977",
-    "registeredTeam": null,
+    "registeredTeam": "VETU",
     "isGK": false,
-    "fetchedAt": "2026-10-17T14:06:17.032Z"
+    "fetchedAt": "2026-12-13T05:32:24.790Z"
   },
   "16197": {
     "sidgadId": "16197",
@@ -96111,6 +96199,306 @@
     "163307",
     "163305",
     "163310",
-    "163313"
+    "163313",
+    "163314",
+    "163312",
+    "163316",
+    "163317",
+    "163311",
+    "163318",
+    "163321",
+    "163320",
+    "163319",
+    "163322",
+    "163325",
+    "163324",
+    "163330",
+    "163328",
+    "163331",
+    "163333",
+    "163326",
+    "163329",
+    "163327",
+    "163337",
+    "163339",
+    "163341",
+    "163335",
+    "163334",
+    "163336",
+    "163338",
+    "163344",
+    "163348",
+    "163342",
+    "163347",
+    "163346",
+    "163345",
+    "163343",
+    "163353",
+    "163356",
+    "163406",
+    "163407",
+    "163408",
+    "163409",
+    "163440",
+    "163438",
+    "163411",
+    "163413",
+    "163415",
+    "163417",
+    "163414",
+    "163416",
+    "163419",
+    "163421",
+    "163418",
+    "163420",
+    "163424",
+    "163425",
+    "163423",
+    "163422",
+    "163428",
+    "163427",
+    "163429",
+    "163426",
+    "163433",
+    "163430",
+    "163432",
+    "163464",
+    "163462",
+    "163465",
+    "163463",
+    "163466",
+    "163470",
+    "163514",
+    "163471",
+    "163467",
+    "163468",
+    "163472",
+    "163475",
+    "163476",
+    "163474",
+    "163473",
+    "163477",
+    "163478",
+    "163479",
+    "163480",
+    "163481",
+    "163483",
+    "163482",
+    "163529",
+    "163486",
+    "163485",
+    "163489",
+    "163490",
+    "163488",
+    "163491",
+    "163487",
+    "163493",
+    "163496",
+    "163670",
+    "163665",
+    "163669",
+    "163668",
+    "163666",
+    "163671",
+    "163674",
+    "163673",
+    "163672",
+    "163675",
+    "163676",
+    "163679",
+    "163682",
+    "163677",
+    "163681",
+    "163680",
+    "163678",
+    "163684",
+    "163688",
+    "163685",
+    "163686",
+    "163687",
+    "163689",
+    "163690",
+    "163694",
+    "163692",
+    "163691",
+    "163693",
+    "163695",
+    "163699",
+    "163698",
+    "163700",
+    "163701",
+    "163706",
+    "163705",
+    "163704",
+    "163702",
+    "163707",
+    "163711",
+    "163708",
+    "163712",
+    "163710",
+    "163980",
+    "163982",
+    "163983",
+    "163981",
+    "163984",
+    "163987",
+    "163988",
+    "163986",
+    "163992",
+    "163990",
+    "163996",
+    "163995",
+    "163994",
+    "164000",
+    "164002",
+    "164001",
+    "164004",
+    "164007",
+    "164009",
+    "164011",
+    "164017",
+    "164237",
+    "164238",
+    "164239",
+    "164242",
+    "164240",
+    "164241",
+    "164244",
+    "164243",
+    "164245",
+    "164247",
+    "164246",
+    "164248",
+    "164250",
+    "164251",
+    "164253",
+    "163801",
+    "163802",
+    "163797",
+    "163800",
+    "163809",
+    "163810",
+    "163807",
+    "163805",
+    "163806",
+    "163808",
+    "163814",
+    "163812",
+    "163815",
+    "163813",
+    "163822",
+    "163819",
+    "163821",
+    "163824",
+    "163820",
+    "163826",
+    "163830",
+    "163829",
+    "163827",
+    "163834",
+    "163835",
+    "163836",
+    "163833",
+    "163838",
+    "163841",
+    "163839",
+    "163844",
+    "163843",
+    "163842",
+    "163840",
+    "163848",
+    "163849",
+    "163856",
+    "163854",
+    "163858",
+    "163857",
+    "163855",
+    "163914",
+    "164070",
+    "164069",
+    "164071",
+    "164075",
+    "164074",
+    "164079",
+    "164078",
+    "164077",
+    "164084",
+    "164082",
+    "164083",
+    "164086",
+    "164765",
+    "164766",
+    "164767",
+    "164771",
+    "164772",
+    "164773",
+    "164768",
+    "164769",
+    "164770",
+    "164774",
+    "164775",
+    "164776",
+    "164782",
+    "164781",
+    "164780",
+    "164779",
+    "164778",
+    "164777",
+    "159979",
+    "159981",
+    "160850",
+    "160852",
+    "160851",
+    "145845",
+    "145846",
+    "145849",
+    "145850",
+    "145847",
+    "145844",
+    "145848",
+    "145855",
+    "145851",
+    "145854",
+    "145856",
+    "145857",
+    "145852",
+    "145853",
+    "145861",
+    "145863",
+    "145864",
+    "145858",
+    "145862",
+    "145860",
+    "145859",
+    "163227",
+    "163228",
+    "163229",
+    "163230",
+    "163231",
+    "163232",
+    "163245",
+    "163246",
+    "163247",
+    "163248",
+    "163237",
+    "163238",
+    "163239",
+    "163240",
+    "163241",
+    "163242",
+    "163252",
+    "163253",
+    "163254",
+    "163256",
+    "163262",
+    "163263",
+    "163264",
+    "163265",
+    "163266",
+    "163267",
+    "163268",
+    "163269",
+    "163274",
+    "163275"
   ]
 }
