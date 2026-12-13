@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T06:47:53.600Z",
+  "generatedAt": "2026-12-13T08:25:11.873Z",
   "rulesVersion": "v1",
   "summary": {
     "competitions": 209,
     "groups": 306,
-    "teams": 3184,
-    "clubs": 481,
+    "teams": 3183,
+    "clubs": 480,
     "players": 10877,
     "actes": 11821
   },
@@ -7098,7 +7098,7 @@
         "canonicalId": "team_0b142d299f7b",
         "clubCanonicalId": "club_e4e636b5002e",
         "source": "jok",
-        "sourceId": null,
+        "sourceId": "11721",
         "sourceName": "ËSC IGUALADA FEMENÍ HCP",
         "competitionCanonicalId": "cmp_66f22124e04f"
       },
@@ -7260,14 +7260,6 @@
         "source": "jok",
         "sourceId": "11344",
         "sourceName": "FUTBOL CLUB MARTINENC",
-        "competitionCanonicalId": "cmp_66f22124e04f"
-      },
-      {
-        "canonicalId": "team_44a694c052ef",
-        "clubCanonicalId": "club_2b0c17be7def",
-        "source": "jok",
-        "sourceId": "11721",
-        "sourceName": "IGUALADA FEMENÍ HCP",
         "competitionCanonicalId": "cmp_66f22124e04f"
       },
       {
@@ -31809,12 +31801,6 @@
         "source": "jok",
         "sourceId": "https://sidgad.cloud/fecapa/images/logos_clubes/474.png",
         "sourceName": "ESC IGUALADA FEMENI HCP"
-      },
-      {
-        "canonicalId": "club_2b0c17be7def",
-        "source": "jok",
-        "sourceId": null,
-        "sourceName": "IGUALADA FEMENI HCP"
       },
       {
         "canonicalId": "club_35c2f2a0c90d",
@@ -155386,7 +155372,7 @@
         "canonicalId": "acta_596c3a1ab4a4",
         "source": "jok",
         "sourceId": "159641",
-        "sourceName": "Igualada Femení Hcp vs Auto Vigatana Patí Vic",
+        "sourceName": "Ësc Igualada Femení Hcp vs Auto Vigatana Patí Vic",
         "compSourceId": "5011",
         "compName": "FEM 11 PLATA (2026-27)"
       },
@@ -155450,7 +155436,7 @@
         "canonicalId": "acta_4b6bdd040dab",
         "source": "jok",
         "sourceId": "159649",
-        "sourceName": "Club Pati Torrelles vs Igualada Femení Hcp",
+        "sourceName": "Club Pati Torrelles vs Ësc Igualada Femení Hcp",
         "compSourceId": "5011",
         "compName": "FEM 11 PLATA (2026-27)"
       },
@@ -155586,7 +155572,7 @@
         "canonicalId": "acta_c1855233db1e",
         "source": "jok",
         "sourceId": "159666",
-        "sourceName": "Igualada Femení Hcp vs Vicio Sant Cugat B",
+        "sourceName": "Ësc Igualada Femení Hcp vs Vicio Sant Cugat B",
         "compSourceId": "5011",
         "compName": "FEM 11 PLATA (2026-27)"
       },
@@ -155666,7 +155652,7 @@
         "canonicalId": "acta_645a1cf51eb5",
         "source": "jok",
         "sourceId": "159676",
-        "sourceName": "Ch Santa Perpètua vs Igualada Femení Hcp",
+        "sourceName": "Ch Santa Perpètua vs Ësc Igualada Femení Hcp",
         "compSourceId": "5011",
         "compName": "FEM 11 PLATA (2026-27)"
       },
@@ -155786,7 +155772,7 @@
         "canonicalId": "acta_482f4d2227a3",
         "source": "jok",
         "sourceId": "159691",
-        "sourceName": "Igualada Femení Hcp vs Hoquei Patins Tona",
+        "sourceName": "Ësc Igualada Femení Hcp vs Hoquei Patins Tona",
         "compSourceId": "5011",
         "compName": "FEM 11 PLATA (2026-27)"
       },
@@ -155882,7 +155868,7 @@
         "canonicalId": "acta_5b592a9e652d",
         "source": "jok",
         "sourceId": "159703",
-        "sourceName": "Hc Castellar vs Igualada Femení Hcp",
+        "sourceName": "Hc Castellar vs Ësc Igualada Femení Hcp",
         "compSourceId": "5011",
         "compName": "FEM 11 PLATA (2026-27)"
       },
@@ -155986,7 +155972,7 @@
         "canonicalId": "acta_2b852a0d6f44",
         "source": "jok",
         "sourceId": "159716",
-        "sourceName": "Igualada Femení Hcp vs Club Pati Calafell",
+        "sourceName": "Ësc Igualada Femení Hcp vs Club Pati Calafell",
         "compSourceId": "5011",
         "compName": "FEM 11 PLATA (2026-27)"
       },
@@ -156098,7 +156084,7 @@
         "canonicalId": "acta_6da648dbf0ce",
         "source": "jok",
         "sourceId": "159730",
-        "sourceName": "Cp Riudoms vs Igualada Femení Hcp",
+        "sourceName": "Cp Riudoms vs Ësc Igualada Femení Hcp",
         "compSourceId": "5011",
         "compName": "FEM 11 PLATA (2026-27)"
       },
@@ -156186,7 +156172,7 @@
         "canonicalId": "acta_72c20c848668",
         "source": "jok",
         "sourceId": "159741",
-        "sourceName": "Igualada Femení Hcp vs Unió Esportiva Dhorta",
+        "sourceName": "Ësc Igualada Femení Hcp vs Unió Esportiva Dhorta",
         "compSourceId": "5011",
         "compName": "FEM 11 PLATA (2026-27)"
       },
@@ -156314,7 +156300,7 @@
         "canonicalId": "acta_1a2f8f704b2f",
         "source": "jok",
         "sourceId": "159757",
-        "sourceName": "Club Pati Cubelles vs Igualada Femení Hcp",
+        "sourceName": "Club Pati Cubelles vs Ësc Igualada Femení Hcp",
         "compSourceId": "5011",
         "compName": "FEM 11 PLATA (2026-27)"
       },
